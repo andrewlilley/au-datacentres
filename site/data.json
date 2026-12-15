@@ -6738,8 +6738,8 @@
    "lat": -33.78084,
    "lon": 151.12728,
    "geo_note": "geocoded: address point for 17-23 Talavera Road (campus-level; not building-specific)",
-   "mw": 47.0,
-   "mw_note": "operator marketing; phase 1 fits out 6MW IT. Earlier (2021-2024) figures: 32MW IT (campus to 50MW), later campus 63-65MW",
+   "mw": 55.0,
+   "mw_note": "AFR 15 Dec 2026: IC3 has 55MW after an additional 10MW was added; contracted in full to Anthropic (sole tenant, 15-year initial term), delivered in three phases. Earlier: 47MW IT (operator marketing 2025-26, source 4/11); 32MW IT (2021-2024). Article says Macquarie Park total rose 65 -> 73MW (IC1 6 + IC2 12 + IC3 55), which implies +8MW not +10MW; phase split not stated",
    "mw_basis": "it",
    "mw_est": null,
    "mw_grid": 38.0,
@@ -6835,7 +6835,7 @@
     "status: Macquarie told DPHI (22 Jul 2026) that Stage 2 operations would commence in about a month, but the operator page (2026-11-18) still shows 'Coming Soon'/under construction and no opening announcement was found; left under_construction",
     "jobs: 610 (DPE/IPC, undefined basis) vs 1,200 (EIS/operator) vs 2,400 (operator 2025) construction figures are different measures; only the 150 peak on-site figure is defined"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
@@ -6891,6 +6891,11 @@
      "n": 11,
      "url": "https://www.macquariedatacentres.com/data-centres/sydney/macquarie-park-campus/ic3-super-west/",
      "desc": "accessed 2026-11-18 - operator page re-fetched: still 'currently under construction with the entire end-state power secured', 'will be ready for service in 2026', 'IC3 Super West - Coming Soon'; 47MW IT."
+    },
+    {
+     "n": 12,
+     "url": null,
+     "desc": "Australian Financial Review (Jenny Wiggins) - 'Anthropic inks deal with Macquarie Technology for Sydney data centre', 15 Dec 2026 - text supplied by user - supports: 55MW IT for IC3 (after +10MW), Anthropic sole tenant, 15-year initial term, three-phase delivery, fees from June 2027, $1.1bn build and fit-out cost, campus total 65 -> 73MW."
     }
    ]
   },

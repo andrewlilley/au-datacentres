@@ -45,3 +45,7 @@ Correction to source 2: the Willowtree Planning EIS (8 Nov 2021) was fetched and
 
 10. https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-24299707-PA-22%2120260723T112244.245+GMT - accessed 2026-11-18 - Macquarie letter to DPHI (Michael Gold, EGM), 22 Jul 2026, 'Commencement of Operations' (PDF read directly): under conditions A14 and A15 of SSD-24299707, 'we expect that operations of Stage 2 of the above development will commence in approximately 1 month'. Uploaded to the portal Notifications folder 23 Jul 2026.
 11. https://www.macquariedatacentres.com/data-centres/sydney/macquarie-park-campus/ic3-super-west/ - accessed 2026-11-18 - operator page re-fetched: still 'currently under construction with the entire end-state power secured', 'will be ready for service in 2026', 'IC3 Super West - Coming Soon'; 47MW IT.
+
+## Update 2026-12-15
+
+12. Australian Financial Review (Jenny Wiggins) - 'Anthropic inks deal with Macquarie Technology for Sydney data centre', 15 Dec 2026 - text supplied by user - supports: 55MW IT for IC3 (after +10MW), Anthropic sole tenant, 15-year initial term, three-phase delivery, fees from June 2027, $1.1bn build and fit-out cost, campus total 65 -> 73MW.
