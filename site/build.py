@@ -153,7 +153,19 @@ def main():
             })
 
     built = datetime.date.today().isoformat()
-    payload = {"built": built, "facilities": recs, "cancellations": cancels}
+    # Construction-jobs model: log-log fit of published peak on-site workforce
+    # against design MW (jobs = a * MW^b), used for projects with no peak figure.
+    import math
+    pts = [(r["mw"], r["jobs_c"]["value"]) for r in recs
+           if r.get("mw") and r.get("jobs_c") and r["jobs_c"].get("basis") == "peak" and r["jobs_c"].get("value")]
+    jobs_fit = None
+    if len(pts) >= 5:
+        xs = [math.log(m) for m, _ in pts]; ys = [math.log(j) for _, j in pts]
+        mx = sum(xs) / len(xs); my = sum(ys) / len(ys)
+        bb = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+        jobs_fit = {"a": round(math.exp(my - bb * mx), 2), "b": round(bb, 3), "n": len(pts),
+                    "median": sorted(j for _, j in pts)[len(pts) // 2]}
+    payload = {"built": built, "facilities": recs, "cancellations": cancels, "jobs_fit": jobs_fit}
     json.dump(payload, open(os.path.join(SITE, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     coast = open(os.path.join(SITE, "australia.json"), encoding="utf-8").read()

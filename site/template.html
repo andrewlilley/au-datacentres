@@ -236,7 +236,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
   </section>
 
   <footer class="foot">
-    <div><h4>Jobs</h4><p>Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
+    <div><h4>Jobs</h4><p>The summary tile estimates the peak construction workforce across projects under construction: the published peak figure where there is one, otherwise jobs = a × MW<sup>b</sup>, fitted to the projects that publish both (hover the tile for the current values). It is a rough estimate. Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
     <div><h4>Scope</h4><p>One row per building or phase. Completed facilities from 1 January 2016. <em>Lodged</em> means a planning application or SEARs request is in the system but undetermined; <em>announced</em> means a public announcement or land acquisition with no application found. Status reflects the latest source found.</p></div>
     <div><h4>Estimates</h4><p>Where no IT capacity is published, the register shows an estimate in italics marked <em>est.</em>. Estimates count towards totals and charts, which always say how much is estimated. In order of preference: a published campus IT figure split across its buildings; published total power or maximum demand divided by 1.43 (the median ratio of total power to IT load across 23 projects here that publish both); or full development cost divided by A$13.2m per MW (the median across 23 recent builds here). Each estimate gives its method, inputs and range in the facility record.</p></div>
     <div><h4>Data</h4><p>Source data, per-facility records and method: <a href="https://github.com/andrewlilley/au-datacentres">github.com/andrewlilley/au-datacentres</a>. Coastline from Natural Earth (public domain). Locations are geocoded address points, not building footprints.</p></div>
@@ -310,11 +310,19 @@ function renderSummary(){
     return `<div class="stat"><span class="k"><i class="dot ${s}"></i>${l}</span><span class="n">${rows.length}</span><span class="s"><span class="num">${fmtN(mw)}</span> design MW${er.length?` · incl. ~${fmtN(em)} estimated (${er.length})`:""}${miss?` · ${miss} unknown`:""}</span></div>`;
   }).join("")+(()=>{
     const live=pool.filter(f=>CORE.has(f.status));
-    const pk=live.filter(f=>f.jobs_c&&f.jobs_c.basis==="peak");
     const pipe=pool.filter(f=>f.status==="lodged"||f.status==="announced");
     const pmw=pipe.reduce((a,f)=>a+(mwOf(f)||0),0);
-    return `<div class="stat"><span class="k"><i class="dot lodged"></i>Lodged or announced</span><span class="n">${pipe.length}</span><span class="s"><span class="num">${fmtN(pmw)}</span> MW, mostly headline or estimated · not yet approved</span></div><div class="stat"><span class="k">Construction jobs</span><span class="n">${live.filter(f=>f.jobs_c).length}</span><span class="s">facilities with a figure · ${pk.length} as peak workforce</span></div>`;
+    return `<div class="stat"><span class="k"><i class="dot lodged"></i>Lodged or announced</span><span class="n">${pipe.length}</span><span class="s"><span class="num">${fmtN(pmw)}</span> MW, mostly headline or estimated · not yet approved</span></div>${jobsTile(pool)}`;
   })();
+}
+
+function jobsTile(pool){
+  const J=DATA.jobs_fit,uc=pool.filter(f=>f.status==="under_construction");
+  if(!J||!uc.length) return "";
+  let pub=0,np=0,est=0;
+  uc.forEach(f=>{ if(f.jobs_c&&f.jobs_c.basis==="peak"){pub+=f.jobs_c.value;np++;} else est+=f.mw?J.a*Math.pow(f.mw,J.b):J.median; });
+  const tot=pub+est,r=tot>=1000?Math.round(tot/1000)*1000:Math.round(tot/10)*10;
+  return `<div class="stat" title="Peak on-site construction workforce. ${np} project(s) use the peak figure from their planning documents; the other ${uc.length-np} are estimated as ${J.a} × MW^${J.b}, fitted to the ${J.n} projects that publish both a peak workforce and MW (projects with no MW get the median, ${J.median}). Not additive with operational jobs; workforces peak at different times."><span class="k">Construction jobs</span><span class="n">~${fmtN(r)}</span><span class="s">We estimate ~${fmtN(r)} construction jobs at peak across ${uc.length} projects under construction · ${np} from planning documents, rest estimated from MW</span></div>`;
 }
 
 function renderChips(){

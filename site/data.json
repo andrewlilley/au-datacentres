@@ -21459,5 +21459,11 @@
     "https://airtrunk.com/location/syd2-sydney-north/"
    ]
   }
- ]
+ ],
+ "jobs_fit": {
+  "a": 79.22,
+  "b": 0.317,
+  "n": 17,
+  "median": 250
+ }
 }
