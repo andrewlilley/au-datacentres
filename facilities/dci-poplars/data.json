@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 25.4,
     "source": 1,
-    "note": "25.4 MW per SSD description"
+    "note": "25.4 MW per SSD description",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

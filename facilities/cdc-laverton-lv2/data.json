@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 300,
     "source": 1,
-    "note": "RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building"
+    "note": "RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

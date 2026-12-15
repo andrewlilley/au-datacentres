@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 40,
     "source": 6,
-    "note": "'40+MW phase' (fifth and last SYD1 building, completed July 2022). That the fifth building is the 24 Healey Circuit building is an inference: AirTrunk bought land adjacent to SYD1 in 2019 to take it to 130+ MW (source 7); the Healey Circuit DA (approved Mar 2020) is the only SYD1 DA after the original 8-stage consent; its 10,166 sqm data hall plus the original DA's 23,080 sqm (source 12) (~33,250 sqm) is close to the campus 35,000 sqm technical space (source 8); Cordell lists a project 'AIRTRUNK SYD1 PHASE 5' that came up in a Healey Circuit search (source 10, title only)"
+    "note": "'40+MW phase' (fifth and last SYD1 building, completed July 2022). That the fifth building is the 24 Healey Circuit building is an inference: AirTrunk bought land adjacent to SYD1 in 2019 to take it to 130+ MW (source 7); the Healey Circuit DA (approved Mar 2020) is the only SYD1 DA after the original 8-stage consent; its 10,166 sqm data hall plus the original DA's 23,080 sqm (source 12) (~33,250 sqm) is close to the campus 35,000 sqm technical space (source 8); Cordell lists a project 'AIRTRUNK SYD1 PHASE 5' that came up in a Healey Circuit search (source 10, title only)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

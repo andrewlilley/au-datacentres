@@ -40,7 +40,8 @@
   "mw_it": {
     "value": null,
     "source": 9,
-    "note": "Per-building IT MW not published. Private Energy Partners (Quinbrook affiliate) states '500 MW-IT potential data centre capacity on-site' and the precinct 'is capable of hosting 500MW of capacity' - a site-potential figure, not an approved or designed load, so not entered as the value."
+    "note": "Per-building IT MW not published. Private Energy Partners (Quinbrook affiliate) states '500 MW-IT potential data centre capacity on-site' and the precinct 'is capable of hosting 500MW of capacity' - a site-potential figure, not an approved or designed load, so not entered as the value.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 800,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 20,
     "source": 7,
-    "note": "'Fyshwick 2 data centre will have 20MW of capacity' at ground-breaking Aug 2017 (iTWire, GovTechReview, Canberra Times). Alternatives: Hindmarsh project page '21MW Capacity' (source 2); Infratil Feb 2022 investor day 26 MW (master.csv lead, not re-accessed); CDC lists Fyshwick campus FY1+FY2 at 45 MW"
+    "note": "'Fyshwick 2 data centre will have 20MW of capacity' at ground-breaking Aug 2017 (iTWire, GovTechReview, Canberra Times). Alternatives: Hindmarsh project page '21MW Capacity' (source 2); Infratil Feb 2022 investor day 26 MW (master.csv lead, not re-accessed); CDC lists Fyshwick campus FY1+FY2 at 45 MW",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

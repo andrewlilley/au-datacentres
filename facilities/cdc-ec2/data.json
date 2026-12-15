@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 13,
     "source": 2,
-    "note": "13 MW per CDC Oct 2019 deck; DCD Dec 2022 gives 20 MW (source 6) - may reflect later upgrade."
+    "note": "13 MW per CDC Oct 2019 deck; DCD Dec 2022 gives 20 MW (source 6) - may reflect later upgrade.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

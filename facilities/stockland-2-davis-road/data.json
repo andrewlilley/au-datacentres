@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 170,
     "source": 1,
-    "note": "portal: 'total capacity of approx 238 MW, an IT Load of 170 MW'"
+    "note": "portal: 'total capacity of approx 238 MW, an IT Load of 170 MW'",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 238,

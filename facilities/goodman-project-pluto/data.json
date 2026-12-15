@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 68,
     "source": 2,
-    "note": "Assessment Report: 'Total power consumption of 100 MW with an IT Load of 68 MW'. Application form/EIS described 126 MW load capacity (source 3); approved scheme is 100 MW total"
+    "note": "Assessment Report: 'Total power consumption of 100 MW with an IT Load of 68 MW'. Application form/EIS described 126 MW load capacity (source 3); approved scheme is 100 MW total",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 100,

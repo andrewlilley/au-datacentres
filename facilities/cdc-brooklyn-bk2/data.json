@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 200,
     "source": 7,
-    "note": "RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build"
+    "note": "RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

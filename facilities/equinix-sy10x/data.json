@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 31.2,
     "source": 6,
-    "note": "EIS: '31.2MW (IT Load) data centre facility'; assessment report: 'operational capacity of 31.2 MW'. Equinix Jun 2022 release said 'more than 28 MW' power capacity (source 1)."
+    "note": "EIS: '31.2MW (IT Load) data centre facility'; assessment report: 'operational capacity of 31.2 MW'. Equinix Jun 2022 release said 'more than 28 MW' power capacity (source 1).",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

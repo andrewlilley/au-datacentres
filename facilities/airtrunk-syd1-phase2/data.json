@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 10,
     "source": 2,
-    "note": "iTnews 20 Sep 2017: phase 2 'will add a further 10MW' when it launches in mid-2018; CIO (source 3): 'The next phase of construction has already begun - which will add a further 10MW'"
+    "note": "iTnews 20 Sep 2017: phase 2 'will add a further 10MW' when it launches in mid-2018; CIO (source 3): 'The next phase of construction has already begun - which will add a further 10MW'",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

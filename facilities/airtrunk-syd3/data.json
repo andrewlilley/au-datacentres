@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 320,
     "source": 5,
-    "note": "AirTrunk release (fetched): '320+ MW of IT load', nine phases (Nov 2021). Community site gives 2 x 48 MW + 3 x 100 MW = 396 MW across five shells (source 3), unclear whether IT or total; consent is for 400 MW total power consumption (mw_grid)"
+    "note": "AirTrunk release (fetched): '320+ MW of IT load', nine phases (Nov 2021). Community site gives 2 x 48 MW + 3 x 100 MW = 396 MW across five shells (source 3), unclear whether IT or total; consent is for 400 MW total power consumption (mw_grid)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 400,

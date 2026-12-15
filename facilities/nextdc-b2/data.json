@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 6,
     "source": 3,
-    "note": "FDC: '6MW data centre'. May 2016: 1.5MW initial, 6MW target (source 4). FY17 AR (Aug 2017) raised B2 target to 12MW (source 6); the additional 6MW is row nextdc-b2-stage2. Passes the 5 MW floor"
+    "note": "FDC: '6MW data centre'. May 2016: 1.5MW initial, 6MW target (source 4). FY17 AR (Aug 2017) raised B2 target to 12MW (source 6); the additional 6MW is row nextdc-b2-stage2. Passes the 5 MW floor",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

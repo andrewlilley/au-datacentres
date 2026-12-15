@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 162,
     "source": 2,
-    "note": "162MW per NEXTDC approval release (19 Jan 2026) and Urban Developer; NEXTDC's June 2025 release, current M4 site page (150MW IT, 26,400 m2 technical space, 'In Planning'), Architectus and Mingtiandi say 150MW"
+    "note": "162MW per NEXTDC approval release (19 Jan 2026) and Urban Developer; NEXTDC's June 2025 release, current M4 site page (150MW IT, 26,400 m2 technical space, 'In Planning'), Architectus and Mingtiandi say 150MW",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

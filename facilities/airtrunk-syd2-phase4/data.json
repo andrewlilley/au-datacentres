@@ -39,6 +39,10 @@
   },
   "mw_it": {
     "value": 40,
+    "basis": "derived",
+    "low": null,
+    "high": null,
+    "method": "derived",
     "source": 1,
     "note": "DERIVED, not stated by any source: AirTrunk's 70 MW for 'the final two phases' (source 1) minus phase 3's 30 MW (source 3). Approximate: topping-out release said phase 3 'adds more than 30MW' (source 4). No primary source gives phase 4 / Shell C MW"
   },

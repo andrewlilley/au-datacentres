@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 30,
     "source": 3,
-    "note": "AirTrunk 29 Aug 2024: third phase 'adds an additional 30MW of custom-built capacity'. Topping-out release (source 4) said the expansion 'adds more than 30MW'"
+    "note": "AirTrunk 29 Aug 2024: third phase 'adds an additional 30MW of custom-built capacity'. Topping-out release (source 4) said the expansion 'adds more than 30MW'",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

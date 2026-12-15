@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 14.9,
     "source": 7,
-    "note": "'Alterations and additions to the existing 4MW data centre to provide for a 14.9MW data centre' (SSD-81928961 EIS Table 3, summarising 1382/2025/JP); operator/press round to 15MW; datacentermap lists 10.9MW phase"
+    "note": "'Alterations and additions to the existing 4MW data centre to provide for a 14.9MW data centre' (SSD-81928961 EIS Table 3, summarising 1382/2025/JP); operator/press round to 15MW; datacentermap lists 10.9MW phase",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

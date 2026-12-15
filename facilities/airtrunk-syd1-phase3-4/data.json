@@ -39,6 +39,10 @@
   },
   "mw_it": {
     "value": 60,
+    "basis": "derived",
+    "low": null,
+    "high": null,
+    "method": "derived",
     "source": null,
     "note": "ESTIMATE, derived, no source states it: campus 130+ MW (source 7) minus phase 1 20 MW, phase 2 10 MW and final (fifth-building) phase 40+ MW (source 9) = ~60 MW; both 130 and 40 are '+' figures so approximate. Alternative: 2017 plan of '80MW' for the original site (sources 2, 3) minus 30 MW = 50 MW. Grouped row: sources give no MW or dates for phase 3 and phase 4 separately, so no split is invented"
   },

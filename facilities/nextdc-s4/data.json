@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 250,
     "source": 1,
-    "note": "portal project description: 'six data centre buildings ... operational capacity of 250 MW'. The Assessment Report (source 8) describes the approved amended development as 'power consumption of 294 MW' (original EIS 232 MW); NEXTDC now markets S4 at 365 MW IT (source 11), which appears to include the separate Phase 2 SSD-108864209 (134.4 MW max power consumption, source 12). Multiplex says 350 MW; the 2021 ASX release targeted 300 MW"
+    "note": "portal project description: 'six data centre buildings ... operational capacity of 250 MW'. The Assessment Report (source 8) describes the approved amended development as 'power consumption of 294 MW' (original EIS 232 MW); NEXTDC now markets S4 at 365 MW IT (source 11), which appears to include the separate Phase 2 SSD-108864209 (134.4 MW max power consumption, source 12). Multiplex says 350 MW; the 2021 ASX release targeted 300 MW",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 294,

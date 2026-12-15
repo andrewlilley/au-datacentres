@@ -38,7 +38,8 @@
   "mw_it": {
     "value": 42,
     "source": 3,
-    "note": "42 MW per DCD Dec 2022 and Baxtel (source 2); CDC Oct 2019 deck reportedly 25 MW (per master.csv notes, not re-verified)."
+    "note": "42 MW per DCD Dec 2022 and Baxtel (source 2); CDC Oct 2019 deck reportedly 25 MW (per master.csv notes, not re-verified).",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

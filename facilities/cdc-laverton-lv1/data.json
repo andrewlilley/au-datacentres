@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 150,
     "source": 1,
-    "note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall"
+    "note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 7,
     "source": 2,
-    "note": "target capacity 7 MW (opening release; facility page says 7+ MW design, source 3). Groundbreaking release and Kapitol page said 8 MW (sources 1,7). Facility page shows 1MW+ built."
+    "note": "target capacity 7 MW (opening release; facility page says 7+ MW design, source 3). Groundbreaking release and Kapitol page said 8 MW (sources 1,7). Facility page shows 1MW+ built.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

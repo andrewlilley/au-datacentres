@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 39,
     "source": 12,
-    "note": "CDC Canberra page: Beard campus (BE1) 'Total capacity 39 MW'; Infratil investor day Mar 2024 lists Canberra under construction 39 MW (= BE1, source 11). Alternatives: Stantec traffic report for BE2 DA (Mar 2026) calls BE1 'a 35 MW, two storey data centre with 10 data halls' (source 9); ABC Aug 2026 says 40 MW (source 4); Infratil 2025 cites 110 MW for Beard (whole campus incl. BE2)"
+    "note": "CDC Canberra page: Beard campus (BE1) 'Total capacity 39 MW'; Infratil investor day Mar 2024 lists Canberra under construction 39 MW (= BE1, source 11). Alternatives: Stantec traffic report for BE2 DA (Mar 2026) calls BE1 'a 35 MW, two storey data centre with 10 data halls' (source 9); ABC Aug 2026 says 40 MW (source 4); Infratil 2025 cites 110 MW for Beard (whole campus incl. BE2)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

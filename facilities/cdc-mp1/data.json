@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 79,
     "source": 2,
-    "note": "EIS Figure 16 GFA table lists 'Development 1 (79MW)' and s3.1 describes 'the 79MW Data Centre building, referred to as MP1 Development - Stage 2 (MP1.S2)'. The separate 5 MW MP1.S1 building (Blacktown DA-24-00542, source 26/27) sits beside it and connects to MP01 via skybridge; MP1.S1 + MP1.S2 = 84 MW. Built's CEMP (source 28) describes all six buildings as 84 MW. CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise."
+    "note": "EIS Figure 16 GFA table lists 'Development 1 (79MW)' and s3.1 describes 'the 79MW Data Centre building, referred to as MP1 Development - Stage 2 (MP1.S2)'. The separate 5 MW MP1.S1 building (Blacktown DA-24-00542, source 26/27) sits beside it and connects to MP01 via skybridge; MP1.S1 + MP1.S2 = 84 MW. Built's CEMP (source 28) describes all six buildings as 84 MW. CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 120,

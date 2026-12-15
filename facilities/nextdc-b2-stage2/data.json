@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 6,
     "source": 8,
-    "note": "increment: B2 total power planned 12 MW with 6 MW built (FY26 results, source 8); Multiplex also says 6 MW to 12 MW (source 1). Only 2 MW of Stage 2 currently under construction."
+    "note": "increment: B2 total power planned 12 MW with 6 MW built (FY26 results, source 8); Multiplex also says 6 MW to 12 MW (source 1). Only 2 MW of Stage 2 currently under construction.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

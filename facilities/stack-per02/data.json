@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 16,
     "source": 6,
-    "note": "STACK Perth campus brochure: 'PER01, an 8MW building, and PER02, a 16MW building, for a combined total of 24MW' on a 2.2 ha campus (source 6). This record = PER02; Datacentermap calls the buildings PER01A/PER01B (source 5)"
+    "note": "STACK Perth campus brochure: 'PER01, an 8MW building, and PER02, a 16MW building, for a combined total of 24MW' on a 2.2 ha campus (source 6). This record = PER02; Datacentermap calls the buildings PER01A/PER01B (source 5)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

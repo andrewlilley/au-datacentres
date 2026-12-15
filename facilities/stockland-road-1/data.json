@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 34.3,
     "source": 3,
-    "note": "assessment report: \"49 MW (34.3 MW IT Load)\""
+    "note": "assessment report: \"49 MW (34.3 MW IT Load)\"",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 49.0,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 28,
     "source": 1,
-    "note": "'More than 28 MW' power capacity at full build; >14 MW at opening (Jun 2022). Equinix states 'power capacity' - may not be strictly IT load. datacenters.com lists 24 MW."
+    "note": "'More than 28 MW' power capacity at full build; >14 MW at opening (Jun 2022). Equinix states 'power capacity' - may not be strictly IT load. datacenters.com lists 24 MW.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

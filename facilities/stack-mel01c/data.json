@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 54,
     "source": 1,
-    "note": "STACK MEL01 page: MEL01C and MEL01D 54MW each (campus 180MW with A and B)"
+    "note": "STACK MEL01 page: MEL01C and MEL01D 54MW each (campus 180MW with A and B)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

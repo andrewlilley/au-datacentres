@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 53,
     "source": 4,
-    "note": "Assessment Report Table 1: 'Construction and operation of a 61.7 MW (53 MW IT Load) data centre containing 12 data halls over two-storeys'. EIS, application form and project page describe the proposal as ~53 MW 'power consumption/capacity' (sources 1-3); the SEARs request (source 12) gives 'IT MW capacity | approximately 53MW'."
+    "note": "Assessment Report Table 1: 'Construction and operation of a 61.7 MW (53 MW IT Load) data centre containing 12 data halls over two-storeys'. EIS, application form and project page describe the proposal as ~53 MW 'power consumption/capacity' (sources 1-3); the SEARs request (source 12) gives 'IT MW capacity | approximately 53MW'.",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 61.7,

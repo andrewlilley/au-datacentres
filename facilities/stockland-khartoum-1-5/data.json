@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 51.4,
     "source": 8,
-    "note": "Assessment Report Table 1: 'Maximum power capacity 76.4 MW (51.4 MW IT Load)'; EIS: '76.4 MVA (total power), 51.4 MW (IT Load)'"
+    "note": "Assessment Report Table 1: 'Maximum power capacity 76.4 MW (51.4 MW IT Load)'; EIS: '76.4 MVA (total power), 51.4 MW (IT Load)'",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 76.4,

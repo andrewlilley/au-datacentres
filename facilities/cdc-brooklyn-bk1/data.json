@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 155,
     "source": 1,
-    "note": "RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building"
+    "note": "RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

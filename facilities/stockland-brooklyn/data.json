@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 250.0,
     "source": 1,
-    "note": "register describes '250MVA ultimate power capacity' - the 250 figure is grid/power, not confirmed IT load"
+    "note": "register describes '250MVA ultimate power capacity' - the 250 figure is grid/power, not confirmed IT load",
+    "basis": "total"
   },
   "mw_grid": {
     "value": null,

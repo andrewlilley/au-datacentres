@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 360.0,
     "source": 5,
-    "note": "amended SEARs 15 Sep 2026: \"maximum IT load to approximately 360 megawatts\"; previously 168 MW (IDA list / DCM)"
+    "note": "amended SEARs 15 Sep 2026: \"maximum IT load to approximately 360 megawatts\"; previously 168 MW (IDA list / DCM)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

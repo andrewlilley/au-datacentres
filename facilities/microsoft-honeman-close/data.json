@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 96.0,
     "source": 5,
-    "note": "assessment report: \"IT consumption: 96 megawatts (MW)\""
+    "note": "assessment report: \"IT consumption: 96 megawatts (MW)\"",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 140.0,

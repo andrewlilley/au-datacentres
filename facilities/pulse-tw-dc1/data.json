@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 7.5,
     "source": 6,
-    "note": "Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW."
+    "note": "Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

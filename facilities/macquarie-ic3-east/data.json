@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 12,
     "source": 1,
-    "note": "current 12MW IT per operator IC3 East page (fetched 2026-09-27); Phase 1 delivered 11MW IT"
+    "note": "current 12MW IT per operator IC3 East page (fetched 2026-09-27); Phase 1 delivered 11MW IT",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

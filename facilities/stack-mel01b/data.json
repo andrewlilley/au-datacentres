@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 36,
     "source": 1,
-    "note": "STACK MEL01 page: MEL01B 36MW, South building, 12 data halls across 3 levels, onsite substation with diverse feeders; Hickory pages (sources 4,5): 36MW critical capacity, three-level, air-cooled"
+    "note": "STACK MEL01 page: MEL01B 36MW, South building, 12 data halls across 3 levels, onsite substation with diverse feeders; Hickory pages (sources 4,5): 36MW critical capacity, three-level, air-cooled",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

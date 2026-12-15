@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 29,
     "source": 4,
-    "note": "Infratil Feb 2022 (master.csv lead, not re-accessed; infratil.com returns 403). Hindmarsh project page gives '25MW total capacity' (source 2). CDC lists Hume Campus Two (HU4+HU5) at 51 MW operating (source 5)"
+    "note": "Infratil Feb 2022 (master.csv lead, not re-accessed; infratil.com returns 403). Hindmarsh project page gives '25MW total capacity' (source 2). CDC lists Hume Campus Two (HU4+HU5) at 51 MW operating (source 5)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

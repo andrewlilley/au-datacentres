@@ -39,6 +39,10 @@
   },
   "mw_it": {
     "value": 50,
+    "basis": "derived",
+    "low": null,
+    "high": null,
+    "method": "derived",
     "source": 6,
     "note": "derived: campus >120 MW (AirTrunk June 2023 release, source 13) minus 70 MW final-two-phase expansion (separate row airtrunk-syd2-expansion); phases 1 and 2 opened early 2021 and early 2023. Not stated per phase by any source. Consent (as modified) caters for 138 MW across the site (source 14); Beyond Fire gives 'designed Electrical Capacity of 130 Megawatt' (source 12)"
   },

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 6,
     "source": 4,
-    "note": "NEXTDC: 'will add a further 6 MW of capacity'; results presentations: ~6MW+ planned, ~1.5MW initial (sources 6,7)"
+    "note": "NEXTDC: 'will add a further 6 MW of capacity'; results presentations: ~6MW+ planned, ~1.5MW initial (sources 6,7)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

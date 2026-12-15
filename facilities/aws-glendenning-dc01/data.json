@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 79.2,
     "source": 13,
-    "note": "DC01 IT capacity per EIS: 'A total IT capacity of approximately 193.6MW (DC01 - 79.2MW, DC02 - 35.2MW and DC03 - 79.2MW)'; same split in Submissions Report."
+    "note": "DC01 IT capacity per EIS: 'A total IT capacity of approximately 193.6MW (DC01 - 79.2MW, DC02 - 35.2MW and DC03 - 79.2MW)'; same split in Submissions Report.",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 235,

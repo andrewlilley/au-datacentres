@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 105,
     "source": 3,
-    "note": "aggregator figure (datacentermap, not re-fetchable: HTTP 429); AirTrunk says 'over 100MW of new IT load' (source 1, verified); campus total 185MW (Aug 2024). AirTrunk's Dec 2025 MEL2 release quotes MEL1 at 276MW+ (source 7)"
+    "note": "aggregator figure (datacentermap, not re-fetchable: HTTP 429); AirTrunk says 'over 100MW of new IT load' (source 1, verified); campus total 185MW (Aug 2024). AirTrunk's Dec 2025 MEL2 release quotes MEL1 at 276MW+ (source 7)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

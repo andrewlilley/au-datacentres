@@ -38,7 +38,8 @@
   "mw_it": {
     "value": null,
     "source": null,
-    "note": "EC5+EC6 combined 108 MW ('add another 108 megawatts of capacity', ARN/IT Brief Dec 2022, verified, source 2). Per-building split not stated. ITK lists 79 MW each (per master.csv, not re-verified). The Mod-2 GHG assessment gives 'Maximum site capacity for modified business scenario 220 MW' for the whole six-building campus (source 25)."
+    "note": "EC5+EC6 combined 108 MW ('add another 108 megawatts of capacity', ARN/IT Brief Dec 2022, verified, source 2). Per-building split not stated. ITK lists 79 MW each (per master.csv, not re-verified). The Mod-2 GHG assessment gives 'Maximum site capacity for modified business scenario 220 MW' for the whole six-building campus (source 25).",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

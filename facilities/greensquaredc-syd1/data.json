@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 96,
     "source": 8,
-    "note": "EIS: 'has an IT load of 96 megawatts (MW)'; three x four-storey buildings (B, C, D). Whole campus ~110MW with 14.9MW Stage 1"
+    "note": "EIS: 'has an IT load of 96 megawatts (MW)'; three x four-storey buildings (B, C, D). Whole campus ~110MW with 14.9MW Stage 1",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 118.3,

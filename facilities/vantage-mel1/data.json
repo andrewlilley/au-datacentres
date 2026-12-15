@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 64,
     "source": 1,
-    "note": "Vantage's own campus page (fetched 2026-09-27) now states '64MW of critical IT load' across 270K sq ft / 25K m2 ('1 data center'); ITK reads 64MW as the full campus. Earlier figure 48MW (iTWire Jan 2022 quoting Vantage; Baxtel) - previous value 48 recorded here"
+    "note": "Vantage's own campus page (fetched 2026-09-27) now states '64MW of critical IT load' across 270K sq ft / 25K m2 ('1 data center'); ITK reads 64MW as the full campus. Earlier figure 48MW (iTWire Jan 2022 quoting Vantage; Baxtel) - previous value 48 recorded here",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

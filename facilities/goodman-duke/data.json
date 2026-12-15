@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 85,
     "source": 8,
-    "note": "Assessment Report Table 1: 'Total power consumption of 120 megawatts (MW), with IT load of up to 85 MW' (amended scheme)"
+    "note": "Assessment Report Table 1: 'Total power consumption of 120 megawatts (MW), with IT load of up to 85 MW' (amended scheme)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 120,

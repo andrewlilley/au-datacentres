@@ -40,7 +40,8 @@
   "mw_it": {
     "value": null,
     "source": null,
-    "note": "IT load not stated in the Assessment Report or EIS; both give total power only"
+    "note": "IT load not stated in the Assessment Report or EIS; both give total power only",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 135,

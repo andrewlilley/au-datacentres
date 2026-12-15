@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 41,
     "source": 2,
-    "note": "AR Table 2: 'Total power consumption of 45 megawatts (MW), with IT load of 41 MW'"
+    "note": "AR Table 2: 'Total power consumption of 45 megawatts (MW), with IT load of 41 MW'",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 45,

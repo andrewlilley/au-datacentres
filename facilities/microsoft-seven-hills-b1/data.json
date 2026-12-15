@@ -38,7 +38,8 @@
   "mw_it": {
     "value": 1.2,
     "source": 8,
-    "note": "EIS: 'approved data centre has a data storage capacity of 1.2MW' / 'small scale 1.2MW data centre comprising 630sqm of GFA' (Table 7 lists 1.2MW as power consumption). Below the 5MW threshold"
+    "note": "EIS: 'approved data centre has a data storage capacity of 1.2MW' / 'small scale 1.2MW data centre comprising 630sqm of GFA' (Table 7 lists 1.2MW as power consumption). Below the 5MW threshold",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

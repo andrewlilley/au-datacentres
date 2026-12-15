@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 6,
     "source": 5,
-    "note": "NEXTDC facility page 6MW; results presentations: ~6MW planned, ~1MW initial (sources 6,7)"
+    "note": "NEXTDC facility page 6MW; results presentations: ~6MW planned, ~1MW initial (sources 6,7)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

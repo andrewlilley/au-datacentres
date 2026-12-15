@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 120,
     "source": 1,
-    "note": "'up to 120MW'"
+    "note": "'up to 120MW'",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

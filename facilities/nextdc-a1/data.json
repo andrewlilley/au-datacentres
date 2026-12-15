@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 5,
     "source": 1,
-    "note": "tech specs: 'Total power planned 5MW', 'IT load target capacity of 5 MW'. Announced in Feb 2022 as up to 10 MW (source 6). FY26 results (source 9): 'Additional 2MW in progress to support AI deployment'; datacentermap now lists 6 MW."
+    "note": "tech specs: 'Total power planned 5MW', 'IT load target capacity of 5 MW'. Announced in Feb 2022 as up to 10 MW (source 6). FY26 results (source 9): 'Additional 2MW in progress to support AI deployment'; datacentermap now lists 6 MW.",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

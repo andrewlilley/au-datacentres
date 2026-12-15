@@ -30,7 +30,9 @@ when not found. Never estimate without saying so in `note`.
   },
   "builder": {"value": "Multiplex", "source": 3, "note": "head contractor"},
   "developer": {"value": "NEXTDC", "source": 1},
-  "mw_it": {"value": 300, "source": 1, "note": "IT load at full build"},
+  "mw_it": {"value": 300, "basis": "it", "source": 1, "note": "IT load at full build"},
+  // basis: it | headline | total | derived | assumed | estimate (see list_schema.md).
+  // derived/estimate may add "low", "high", "method".
   "mw_grid": {"value": null, "source": null, "note": "total facility / grid demand if stated"},
   "cost_aud_m": {"value": 1500, "source": 1, "note": "capital investment value in EIS"},
   "planning": {

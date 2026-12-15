@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 84,
     "source": 3,
-    "note": "'84MW across 12 data halls' (W.Media); generators up to 20MW"
+    "note": "'84MW across 12 data halls' (W.Media); generators up to 20MW",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 48,
     "source": 1,
-    "note": "'two 48MW buildings, with approval to expand to 150MW' (iTnews). 96MW campus over two phases (src 8, 2)"
+    "note": "'two 48MW buildings, with approval to expand to 150MW' (iTnews). 96MW campus over two phases (src 8, 2)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

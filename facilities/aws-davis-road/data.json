@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 132,
     "source": 10,
-    "note": "EIS: two buildings each 'power consumption of 80 megawatts (MW) (each with approximately 66MW IT load)' plus tape storage building 0.85 MW (~430 kW IT). Lendlease describes a 60 MW first building with provision for a second."
+    "note": "EIS: two buildings each 'power consumption of 80 megawatts (MW) (each with approximately 66MW IT load)' plus tape storage building 0.85 MW (~430 kW IT). Lendlease describes a 60 MW first building with provision for a second.",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 160.85,

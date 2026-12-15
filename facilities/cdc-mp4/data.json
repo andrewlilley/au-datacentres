@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 84,
     "source": 2,
-    "note": "EIS Figure 16 GFA table lists 'Development 4 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 4' = MP4 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise."
+    "note": "EIS Figure 16 GFA table lists 'Development 4 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 4' = MP4 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 120,

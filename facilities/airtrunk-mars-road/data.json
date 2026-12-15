@@ -40,7 +40,8 @@
   "mw_it": {
     "value": null,
     "source": null,
-    "note": ""
+    "note": "",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 140,

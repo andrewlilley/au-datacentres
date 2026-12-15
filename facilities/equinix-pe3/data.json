@@ -39,6 +39,10 @@
   },
   "mw_it": {
     "value": 5,
+    "basis": "assumed",
+    "low": null,
+    "high": null,
+    "method": "assumed",
     "source": null,
     "note": "ASSUMED, not sourced: set to 5 MW by project decision 2026-09-27 so PE3 stays in scope. Equinix publishes no MW (press release gives only cabinets/m2). DC Atlas estimates ~3 MW live (source 6). Full build per IPS: 12,000 m2 GFA, 1,720 cabinets across 6 data halls; press release says 1,650 cabinets / >10,600 m2 colocation"
   },

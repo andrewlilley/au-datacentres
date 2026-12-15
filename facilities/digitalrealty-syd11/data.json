@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 17.4,
     "source": 1,
-    "note": "17.4 MW critical IT power per Nov 2018 opening release. Alternatives: 19 MW (datacentermap/baxtel), 14 MW (A W Edwards)."
+    "note": "17.4 MW critical IT power per Nov 2018 opening release. Alternatives: 19 MW (datacentermap/baxtel), 14 MW (A W Edwards).",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

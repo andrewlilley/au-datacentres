@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 252,
     "source": 1,
-    "note": "STACK MEL02 page (fetched): 252MW critical capacity, 1 building, 21,000 m2 technical space, 3,000 m2 office/storage, 14 acres (5.6ha)"
+    "note": "STACK MEL02 page (fetched): 252MW critical capacity, 1 building, 21,000 m2 technical space, 3,000 m2 office/storage, 14 acres (5.6ha)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

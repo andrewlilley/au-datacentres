@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 54,
     "source": 4,
-    "note": "54 MW per DCD Dec 2022; RenewMap lists 78 MW (per master.csv, not re-verified). CEMP (Sept 2020) describes Hindmarsh's four-building scope as '150MW capacity' (source 18). The planning documents give no per-building IT MW."
+    "note": "54 MW per DCD Dec 2022; RenewMap lists 78 MW (per master.csv, not re-verified). CEMP (Sept 2020) describes Hindmarsh's four-building scope as '150MW capacity' (source 18). The planning documents give no per-building IT MW.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

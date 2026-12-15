@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 20,
     "source": 2,
-    "note": "20 MW design capacity, 10,000 sqm technical space (source 2; source 8 '20MW hyperscale'). Multiplex 2022 fit-out gave 3.9 MW initial IT capacity with 3.5 MW reserved (source 3, search extract); NEXTDC 1H26 release: further 4 MW 'continues to be progressed' at P2 at 31 Dec 2025 (source 10)"
+    "note": "20 MW design capacity, 10,000 sqm technical space (source 2; source 8 '20MW hyperscale'). Multiplex 2022 fit-out gave 3.9 MW initial IT capacity with 3.5 MW reserved (source 3, search extract); NEXTDC 1H26 release: further 4 MW 'continues to be progressed' at P2 at 31 Dec 2025 (source 10)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

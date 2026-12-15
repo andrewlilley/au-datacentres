@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 7.6,
     "source": 1,
-    "note": "Icon: '7.6MW installed', 'ultimate designed capacity of 18MW' (whether the 18 MW is for Stage 2 or the whole site is unclear). Press coverage calls it a new '8MW hyper-scale facility' (source 3, snippet). The original 2012 Melbourne2 building supported up to 12 MW (source 2) and is out of scope."
+    "note": "Icon: '7.6MW installed', 'ultimate designed capacity of 18MW' (whether the 18 MW is for Stage 2 or the whole site is unclear). Press coverage calls it a new '8MW hyper-scale facility' (source 3, snippet). The original 2012 Melbourne2 building supported up to 12 MW (source 2) and is out of scope.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

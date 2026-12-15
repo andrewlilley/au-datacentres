@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 40,
     "source": 9,
-    "note": "portal description: 'data centre with a capacity of 40 MW'; IT vs total not specified. Baxtel/DCD also report 40 MW"
+    "note": "portal description: 'data centre with a capacity of 40 MW'; IT vs total not specified. Baxtel/DCD also report 40 MW",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 13.5,
     "source": 1,
-    "note": "ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress"
+    "note": "ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

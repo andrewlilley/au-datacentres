@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 200,
     "source": 3,
-    "note": "SSD scoping figure; replaces the 150 MW announcement figure"
+    "note": "SSD scoping figure; replaces the 150 MW announcement figure",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 10,
     "source": 11,
-    "note": "Stages 1 and 2 merged into one row (decision 2026-09-27) because Stage 1 alone (~4 MW, derived) is below the 5 MW floor. NEXTDC FY20 deck: M2 'Installed capacity 10MW' at 30 Jun 2020 (source 11) = Stage 1 + Stage 2 (Stage 2 'added an additional 6MW', source 6). Earlier figures are whole-site targets: 2MW initial / 25MW planned (May 2016, source 1); 40MW target (FY17 AR, source 3). Later stages are separate rows: nextdc-m2-stage4 (18MW), -stage5 (15MW), -stage6 (8MW), -stage9-11 (60MW, under construction); campus now marketed as 120MW+ (source 7)"
+    "note": "Stages 1 and 2 merged into one row (decision 2026-09-27) because Stage 1 alone (~4 MW, derived) is below the 5 MW floor. NEXTDC FY20 deck: M2 'Installed capacity 10MW' at 30 Jun 2020 (source 11) = Stage 1 + Stage 2 (Stage 2 'added an additional 6MW', source 6). Earlier figures are whole-site targets: 2MW initial / 25MW planned (May 2016, source 1); 40MW target (FY17 AR, source 3). Later stages are separate rows: nextdc-m2-stage4 (18MW), -stage5 (15MW), -stage6 (8MW), -stage9-11 (60MW, under construction); campus now marketed as 120MW+ (source 7)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

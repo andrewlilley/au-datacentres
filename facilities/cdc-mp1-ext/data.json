@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 7.5,
     "source": 2,
-    "note": "SEE Table 3 'Total Power Consumption 7.5MW' and s4.3: 'The Proposal would have a total power consumption of 7.5MW' (used to show it is below the 15 MW SSD threshold). Risk screening (source 3): 'change the use of the MP1.EXT extension from Warehouse to a Data Centre with capacity of 7.5 MW'; CEMP drawings: 'DEVELOPMENT 01 MP1.EXT 7.5MW PORTION'. Not labelled as IT load; the SEE wording ('total power consumption') could mean facility power, in which case IT load is below 7.5 MW. Recorded here as the only capacity figure, consistent with how the 5 MW MP1.S1 figure is treated."
+    "note": "SEE Table 3 'Total Power Consumption 7.5MW' and s4.3: 'The Proposal would have a total power consumption of 7.5MW' (used to show it is below the 15 MW SSD threshold). Risk screening (source 3): 'change the use of the MP1.EXT extension from Warehouse to a Data Centre with capacity of 7.5 MW'; CEMP drawings: 'DEVELOPMENT 01 MP1.EXT 7.5MW PORTION'. Not labelled as IT load; the SEE wording ('total power consumption') could mean facility power, in which case IT load is below 7.5 MW. Recorded here as the only capacity figure, consistent with how the 5 MW MP1.S1 figure is treated.",
+    "basis": "total"
   },
   "mw_grid": {
     "value": null,

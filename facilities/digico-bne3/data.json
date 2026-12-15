@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 19.6,
     "source": 4,
-    "note": "PDS (Dec 2024), where the site was called BNE4: 'greenfield development estimated to deliver 19.6MW of IT Capacity and 2,496 approximately racks across on 9,786 square metres of land', tier 4. FY25 results (Aug 2025, source 5), after renaming to BNE3: '~10,000sqm ... expected to deliver 20MW of IT Capacity'."
+    "note": "PDS (Dec 2024), where the site was called BNE4: 'greenfield development estimated to deliver 19.6MW of IT Capacity and 2,496 approximately racks across on 9,786 square metres of land', tier 4. FY25 results (Aug 2025, source 5), after renaming to BNE3: '~10,000sqm ... expected to deliver 20MW of IT Capacity'.",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

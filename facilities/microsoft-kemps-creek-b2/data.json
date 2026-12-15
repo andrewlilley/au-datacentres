@@ -39,7 +39,8 @@
   "mw_it": {
     "value": null,
     "source": null,
-    "note": "per-building IT MW not stated. Assessment Report (source 2) gives 'two data storage buildings with an operational capacity of 190 Megawatts (MW)' for the whole campus (total, not IT, and not split per building); 60 x 3MW data-hall generators. Press figure ~96MW initial (source 7) unverified"
+    "note": "per-building IT MW not stated. Assessment Report (source 2) gives 'two data storage buildings with an operational capacity of 190 Megawatts (MW)' for the whole campus (total, not IT, and not split per building); 60 x 3MW data-hall generators. Press figure ~96MW initial (source 7) unverified",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 47,
     "source": 4,
-    "note": "operator marketing; phase 1 fits out 6MW IT. Earlier (2021-2024) figures: 32MW IT (campus to 50MW), later campus 63-65MW"
+    "note": "operator marketing; phase 1 fits out 6MW IT. Earlier (2021-2024) figures: 32MW IT (campus to 50MW), later campus 63-65MW",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 38,

@@ -37,11 +37,17 @@ def jobs(obj):
     return {k: obj.get(k) for k in ("value", "basis", "scope", "note", "source")}
 
 
-def est(obj):
-    """Estimated IT MW (only used where no published IT figure exists)."""
-    if not isinstance(obj, dict) or obj.get("value") is None:
+EST_BASES = ("estimate", "derived", "assumed")
+
+
+def est_range(obj, row):
+    """Range and method for estimated figures (mw_basis estimate/derived/assumed)."""
+    if (row.get("mw_basis") or "") not in EST_BASES:
         return None
-    return {k: obj.get(k) for k in ("value", "low", "high", "method", "note")}
+    obj = obj if isinstance(obj, dict) else {}
+    return {"low": num(obj.get("low") if obj.get("low") is not None else row.get("mw_est_low")),
+            "high": num(obj.get("high") if obj.get("high") is not None else row.get("mw_est_high")),
+            "method": obj.get("method") or row.get("mw_est_method") or row.get("mw_basis")}
 
 
 def date(obj):
@@ -98,7 +104,8 @@ def main():
             "geo_note": vn(loc.get("lat")),
             "mw": num(v(d.get("mw_it"))) if d else num(row["mw_it"]),
             "mw_note": vn(d.get("mw_it")),
-            "mw_est": est(d.get("mw_it_estimate")),
+            "mw_basis": row.get("mw_basis") or None,
+            "mw_est": est_range(d.get("mw_it"), row),
             "mw_grid": num(v(d.get("mw_grid"))),
             "mw_grid_note": vn(d.get("mw_grid")),
             "cost": num(v(d.get("cost_aud_m"))),
@@ -138,8 +145,8 @@ def main():
                 "name": row["name"], "operator": row["operator"],
                 "state": row["state"], "suburb": row["suburb"],
                 "mw": num(row["mw_it"]),
-                "mw_est": ({"value": num(row.get("mw_it_est")), "note": row.get("mw_est_note") or ""}
-                           if num(row.get("mw_it_est")) is not None else None),
+                "mw_basis": row.get("mw_basis") or None,
+                "mw_note": row.get("mw_est_note") or "",
                 "stage": row["stage_reached"], "outcome": row["outcome"],
                 "date": row["date"] or None, "reason": row["reason"],
                 "sources": [u for u in row["sources"].split(";") if u.strip()],

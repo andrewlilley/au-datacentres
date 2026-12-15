@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 354,
     "source": 1,
-    "note": "AirTrunk: 'Over 354MW capacity' (source 1, verified) / 'total capacity of 354+MW' (source 10); not explicitly stated as IT load"
+    "note": "AirTrunk: 'Over 354MW capacity' (source 1, verified) / 'total capacity of 354+MW' (source 10); not explicitly stated as IT load",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

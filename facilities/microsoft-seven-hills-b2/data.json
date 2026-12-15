@@ -38,7 +38,8 @@
   "mw_it": {
     "value": 19.2,
     "source": 10,
-    "note": "CTMP: 'data-storage capacity of 19.2 megawatts'; EIS (source 8) describes the same 19.2MW as 'Total power consumption capacity up to 19.2 MW', so it may be total load rather than IT"
+    "note": "CTMP: 'data-storage capacity of 19.2 megawatts'; EIS (source 8) describes the same 19.2MW as 'Total power consumption capacity up to 19.2 MW', so it may be total load rather than IT",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 225,
     "source": 1,
-    "note": "current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)"
+    "note": "current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 35.2,
     "source": 11,
-    "note": "EIS s3.2.1: 'The data centre would deliver capacity for approximately 35.2 megawatts of IT equipment'; the same 35.2 MW is also described as 'total power demand ... when fully operational' (EIS) and 'Power Consumption 35.2 MW' (assessment report). Taylor site says 'up to 35 MW of IT load'"
+    "note": "EIS s3.2.1: 'The data centre would deliver capacity for approximately 35.2 megawatts of IT equipment'; the same 35.2 MW is also described as 'total power demand ... when fully operational' (EIS) and 'Power Consumption 35.2 MW' (assessment report). Taylor site says 'up to 35 MW of IT load'",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 80,
     "source": 1,
-    "note": "realestatesource (23 Sep 2026): 'With an 80-megawatt capacity, it will contain 43,357 square metres'; PGIM (Laughlin): 'the initial 80 megawatts that we have planned', more subject to power"
+    "note": "realestatesource (23 Sep 2026): 'With an 80-megawatt capacity, it will contain 43,357 square metres'; PGIM (Laughlin): 'the initial 80 megawatts that we have planned', more subject to power",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

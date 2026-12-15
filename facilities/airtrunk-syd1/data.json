@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 20,
     "source": 3,
-    "note": "phase 1 only: 'The first phase boasts 20MW of capacity' (iTnews 20 Sep 2017; Richard Crookes: 8 data halls, 20MW). Later phases are separate rows: airtrunk-syd1-phase2 (10MW, due mid-2018), airtrunk-syd1-phase3-4 (grouped, ~60MW derived) and airtrunk-syd1-healey (24 Healey Circuit, fifth building, 40+MW, July 2022). 2017 master plan >80MW over four phases; campus now 130MW+ across five buildings / 42 data halls (sources 5, 6)"
+    "note": "phase 1 only: 'The first phase boasts 20MW of capacity' (iTnews 20 Sep 2017; Richard Crookes: 8 data halls, 20MW). Later phases are separate rows: airtrunk-syd1-phase2 (10MW, due mid-2018), airtrunk-syd1-phase3-4 (grouped, ~60MW derived) and airtrunk-syd1-healey (24 Healey Circuit, fifth building, 40+MW, July 2022). 2017 master plan >80MW over four phases; campus now 130MW+ across five buildings / 42 data halls (sources 5, 6)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

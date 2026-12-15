@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 1400.0,
     "source": 1,
-    "note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load"
+    "note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

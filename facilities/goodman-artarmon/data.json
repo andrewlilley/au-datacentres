@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 61,
     "source": 3,
-    "note": "61MW IT across five 12.2MW data halls (Goodman, Mar 2026). The SSD Assessment Report Table 1 lists 'IT Power consumption 80 MW' for the original consent - that figure is the feeder/total capacity (80MVA) and the modified consent (MOD 2) increased feeder capacity to 90MVA"
+    "note": "61MW IT across five 12.2MW data halls (Goodman, Mar 2026). The SSD Assessment Report Table 1 lists 'IT Power consumption 80 MW' for the original consent - that figure is the feeder/total capacity (80MVA) and the modified consent (MOD 2) increased feeder capacity to 90MVA",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 90,

@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 600,
     "source": 2,
-    "note": "'approximately 600 MW of IT load'; ~50 MW IT blocks every ~6 months, 2029-2035"
+    "note": "'approximately 600 MW of IT load'; ~50 MW IT blocks every ~6 months, 2029-2035",
+    "basis": "it"
   },
   "mw_grid": {
     "value": 900,

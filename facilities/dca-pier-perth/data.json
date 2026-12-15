@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 8,
     "source": 1,
-    "note": "'up to 8MW' per Datacentermap/RenewMap listings (aggregators, not read in full). ECD Oct 2017 (read in full) gives no MW figure, only 1000 racks and >2500 m2. Other listings: 6 MW ICT load (Inflect), 2 MW (datacenterHawk)."
+    "note": "'up to 8MW' per Datacentermap/RenewMap listings (aggregators, not read in full). ECD Oct 2017 (read in full) gives no MW figure, only 1000 racks and >2500 m2. Other listings: 6 MW ICT load (Inflect), 2 MW (datacenterHawk).",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

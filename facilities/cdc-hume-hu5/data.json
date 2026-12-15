@@ -39,6 +39,10 @@
   },
   "mw_it": {
     "value": 22,
+    "basis": "derived",
+    "low": null,
+    "high": null,
+    "method": "derived",
     "source": 2,
     "note": "Infratil Feb 2022 (master.csv lead, not re-accessed; infratil.com returns 403); = Hume Campus Two 51 MW (CDC, source 11) minus HU4 29 MW"
   },

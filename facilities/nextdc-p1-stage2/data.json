@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 6,
     "source": 1,
-    "note": "incremental IT capacity: Multiplex project page (source 1, search extract only; page blocks automated fetch) says Stage 2 doubles P1 long-term IT capacity from 6 MW to 12 MW with a new 1,069 sqm data hall; press releases read in full say it will 'double the data centre's current IT capacity' (sources 3, 7). NEXTDC 1H26 ASX release lists 2 MW 'continues to be progressed' at P1 Perth at 31 Dec 2025 (source 8) - likely the initial fit-out tranche, not total stage capacity. DAP presentation: six-storey building, approx. 6,670 sqm floor area, data halls on floors 1-3 (source 6)"
+    "note": "incremental IT capacity: Multiplex project page (source 1, search extract only; page blocks automated fetch) says Stage 2 doubles P1 long-term IT capacity from 6 MW to 12 MW with a new 1,069 sqm data hall; press releases read in full say it will 'double the data centre's current IT capacity' (sources 3, 7). NEXTDC 1H26 ASX release lists 2 MW 'continues to be progressed' at P1 Perth at 31 Dec 2025 (source 8) - likely the initial fit-out tranche, not total stage capacity. DAP presentation: six-storey building, approx. 6,670 sqm floor area, data halls on floors 1-3 (source 6)",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

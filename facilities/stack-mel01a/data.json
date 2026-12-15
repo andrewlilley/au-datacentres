@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 36,
     "source": 1,
-    "note": "STACK MEL01 page: MEL01A 36MW, North building, 9 data halls across 3 floors; confirmed by Hickory project page (source 3)"
+    "note": "STACK MEL01 page: MEL01A 36MW, North building, 9 data halls across 3 floors; confirmed by Hickory project page (source 3)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

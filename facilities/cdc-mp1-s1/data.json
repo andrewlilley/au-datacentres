@@ -39,7 +39,8 @@
   "mw_it": {
     "value": 5,
     "source": 1,
-    "note": "Panel/DA description: 'Construction of a 5-megawatt data centre facility'; SSD EIS Table 4: 'two (2) data halls with a capacity of 5MW' (source 5); Built CEMP: 'single storey data centre building with 2 data halls a capacity of 5-megawatts' (source 6). Treated as IT capacity because the campus 504 MW IT total = 79 MW (MP1.S2) + 5 x 84 MW + 5 MW (this building); sources do not label the 5 MW explicitly as IT load. CEMP drawings also show an adjoining 'MP1.EXT 7.5MW PORTION' (not part of this DA)."
+    "note": "Panel/DA description: 'Construction of a 5-megawatt data centre facility'; SSD EIS Table 4: 'two (2) data halls with a capacity of 5MW' (source 5); Built CEMP: 'single storey data centre building with 2 data halls a capacity of 5-megawatts' (source 6). Treated as IT capacity because the campus 504 MW IT total = 79 MW (MP1.S2) + 5 x 84 MW + 5 MW (this building); sources do not label the 5 MW explicitly as IT load. CEMP drawings also show an adjoining 'MP1.EXT 7.5MW PORTION' (not part of this DA).",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

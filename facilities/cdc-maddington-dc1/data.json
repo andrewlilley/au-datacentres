@@ -40,7 +40,8 @@
   "mw_it": {
     "value": null,
     "source": null,
-    "note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.1 has 4 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~25MW of 150MW - estimate only, not recorded as value. DC1 assumed to correspond to DA building MA.1."
+    "note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.1 has 4 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~25MW of 150MW - estimate only, not recorded as value. DC1 assumed to correspond to DA building MA.1.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

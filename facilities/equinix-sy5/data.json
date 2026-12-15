@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 54,
     "source": 4,
-    "note": "Stated as 'designed electrical capacity 54 MW' at full build (9,220-9,225 cabinets) - may be total electrical rather than IT load"
+    "note": "Stated as 'designed electrical capacity 54 MW' at full build (9,220-9,225 cabinets) - may be total electrical rather than IT load",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

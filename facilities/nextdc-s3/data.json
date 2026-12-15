@@ -38,7 +38,8 @@
   "mw_it": {
     "value": 80,
     "source": 1,
-    "note": "ultimate capacity; fit-out phased (about 60 MW built at 1H26 per master.csv notes)"
+    "note": "ultimate capacity; fit-out phased (about 60 MW built at 1H26 per master.csv notes)",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

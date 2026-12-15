@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 2160.0,
     "source": 5,
-    "note": "2.16 GW ultimate: the HDR Infrastructure Services Report in the DA designs the electrical supply for six 360 MW data buildings (2.16 GW IT). The DA buildings applied for are four x 360 MW = 1.44 GW (w.media). Headline figure; not per-facility verified"
+    "note": "2.16 GW ultimate: the HDR Infrastructure Services Report in the DA designs the electrical supply for six 360 MW data buildings (2.16 GW IT). The DA buildings applied for are four x 360 MW = 1.44 GW (w.media). Headline figure; not per-facility verified",
+    "basis": "it"
   },
   "mw_grid": {
     "value": null,

@@ -38,7 +38,8 @@
   },
   "mw_it": {
     "value": 30,
-    "source": 1
+    "source": 1,
+    "basis": "headline"
   },
   "mw_grid": {
     "value": null,

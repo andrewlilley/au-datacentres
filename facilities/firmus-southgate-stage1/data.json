@@ -40,7 +40,8 @@
   "mw_it": {
     "value": 90,
     "source": 1,
-    "note": "w.media (read in full): 'Stage 1 ... will deliver a combined 90MW of AI infrastructure ... beginning with 44MW in Stage 1a and expanding to 90MW in Stage 1b. A further 300MW is planned in a future second stage, subject to approvals.' The source does not say whether this is IT or grid MW. The council agenda gives no MW figure."
+    "note": "w.media (read in full): 'Stage 1 ... will deliver a combined 90MW of AI infrastructure ... beginning with 44MW in Stage 1a and expanding to 90MW in Stage 1b. A further 300MW is planned in a future second stage, subject to approvals.' The source does not say whether this is IT or grid MW. The council agenda gives no MW figure.",
+    "basis": "headline"
   },
   "mw_grid": {
     "value": 104,
