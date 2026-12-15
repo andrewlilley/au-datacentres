@@ -132,6 +132,14 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .srcs .sd{color:var(--muted);display:block;margin-top:2px}
 .srcs li:target{background:var(--sunk)}
 
+.cx{margin-top:36px}
+.cx h2{font:700 22px/1.2 var(--f-disp);margin:0 0 4px}
+.cx .lede2{color:var(--muted);font-size:14px;margin:0 0 12px;max-width:72ch}
+.cx .cxsum{font:500 13px var(--f-mono);color:var(--muted);margin:0 0 10px}
+.cx td.reason{font-size:13px;color:var(--muted);max-width:46ch}
+.cx td.reason a{font:500 11px var(--f-mono);margin-left:4px}
+.cx tr[data-id]{cursor:pointer}
+.cx th{padding:10px}
 .foot{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));font-size:13px;color:var(--muted)}
 .foot h4{font:600 12px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 6px}
 .foot p{margin:0}
@@ -179,6 +187,18 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
       </table>
     </div>
   </div>
+
+  <section class="cx" id="cancellations" aria-labelledby="cxh">
+    <h2 id="cxh">Cancellations</h2>
+    <p class="lede2">Projects withdrawn, refused, dropped or left to lapse before construction. They are listed here because the pipeline totals above no longer count them. Stage reached is how far the project got before it stopped: an announcement, a lodged application or a planning approval.</p>
+    <p class="cxsum" id="cxsum"></p>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Project</th><th>State</th><th class="r">Design MW</th><th>Stage reached</th><th>Outcome</th><th>Date</th><th>Reason and sources</th></tr></thead>
+        <tbody id="cxbody"></tbody>
+      </table>
+    </div>
+  </section>
 
   <footer class="foot">
     <div><h4>Jobs</h4><p>Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
@@ -366,9 +386,16 @@ function closeDetail(){
 }
 
 /* ---------- wiring ---------- */
+function renderCancels(){
+  const C=(DATA.cancellations||[]).filter(c=>st.state==="ALL"||c.state===st.state).slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))||a.name.localeCompare(b.name));
+  const mw=C.reduce((a,c)=>a+(c.mw||0),0);
+  $("#cxsum").textContent=`${C.length} project${C.length===1?"":"s"} · ${fmtN(mw)} design MW${C.some(c=>c.mw==null)?" (some without a figure)":""}`;
+  const STG={announced:"Announced",lodged:"Application lodged","SEARs issued":"SEARs issued",approved:"Approved"};
+  $("#cxbody").innerHTML=C.length?C.map(c=>`<tr${c.id&&F.some(f=>f.id===c.id)?` data-id="${esc(c.id)}" tabindex="0"`:""}><td><div class="fname">${esc(c.name)}</div><div class="fsub">${esc(c.operator)} · ${esc(c.suburb)}</div></td><td>${esc(c.state)}</td><td class="r num">${fmtMW(c.mw)??nil}</td><td>${esc(STG[c.stage]||c.stage)}</td><td><span class="pill withdrawn">${esc(c.outcome)}</span></td><td class="num">${c.date?esc(c.date):nil}</td><td class="reason">${esc(c.reason)}${c.sources.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">[${i+1}]</a>`).join("")}</td></tr>`).join(""):`<tr><td colspan="7" class="empty">No cancellations recorded for this state.</td></tr>`;
+}
 function render(all=true){
   const list=sorted(F.filter(matches));
-  if(all){renderSummary();renderChips()}
+  if(all){renderSummary();renderChips();renderCancels()}
   renderTable(list);renderMap(list);
   $("#count").textContent=`${list.length} of ${F.length}`;
 }
@@ -378,6 +405,8 @@ $("#q").addEventListener("input",e=>{st.q=e.target.value.trim();render(false)});
 $("#state").addEventListener("change",e=>{st.state=e.target.value;st.view=st.state==="ALL"?"au":"fit";render()});
 $("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=b.dataset.s;st.status.has(s)?st.status.delete(s):st.status.add(s);render()});
 $("#thead").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;st.sort=st.sort.k===k?{k,d:-st.sort.d}:{k,d:["name","state","status"].includes(k)?1:-1};render(false)});
+$("#cxbody").addEventListener("click",e=>{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)});
+$("#cxbody").addEventListener("keydown",e=>{if(e.key==="Enter"){const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)}});
 $("#tbody").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)});
 $("#tbody").addEventListener("keydown",e=>{if(e.key==="Enter"){const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)}});
 $("#mapbar").addEventListener("click",e=>{const b=e.target.closest("button[data-view]");if(!b)return;st.view=b.dataset.view;render(false)});

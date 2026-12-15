@@ -1,5 +1,5 @@
 {
- "built": "2026-11-18",
+ "built": "2026-12-15",
  "facilities": [
   {
    "id": "cdc-beard-be1",
@@ -19911,6 +19911,160 @@
      "url": "https://www.theurbandeveloper.com/articles/keppel-10-billion-hazelwood-data-centre-victoria",
      "desc": "The Urban Developer, 'Australia's largest AI campus revealed for Hazelwood site' (2 Feb 2026) — accessed 2026-11-18 — supports: Keppel, 123 ha near Morwell, 720 MW, $10bn, no permit"
     }
+   ]
+  }
+ ],
+ "cancellations": [
+  {
+   "id": "aws-smeaton-grange-station",
+   "name": "AWS Smeaton Grange (SSD-60185233)",
+   "operator": "Amazon Web Services",
+   "state": "NSW",
+   "suburb": "Smeaton Grange",
+   "mw": 40.0,
+   "stage": "SEARs issued",
+   "outcome": "withdrawn",
+   "date": "2023-07",
+   "reason": "SSD application withdrawn after SEARs; AWS moved to Gregory Hills (aws-gregory-hills)",
+   "sources": [
+    "https://baxtel.com/data-centers/amazon-aws"
+   ]
+  },
+  {
+   "id": "greensquaredc-wai1-b1",
+   "name": "GreenSquareDC WAi1 building 1",
+   "operator": "GreenSquareDC",
+   "state": "WA",
+   "suburb": "Belmont",
+   "mw": 48.0,
+   "stage": "approved",
+   "outcome": "lapsed",
+   "date": null,
+   "reason": "JDAP approval (17 Oct 2022) never acted on; Baxtel lists it as cancelled before construction; formal lapse not confirmed",
+   "sources": [
+    "https://w.media/greensquaredcs-da-for-aud1b-sustainable-data-center-has-been-approved/"
+   ]
+  },
+  {
+   "id": "greensquaredc-wai1-b2",
+   "name": "GreenSquareDC WAi1 building 2",
+   "operator": "GreenSquareDC",
+   "state": "WA",
+   "suburb": "Belmont",
+   "mw": 48.0,
+   "stage": "approved",
+   "outcome": "lapsed",
+   "date": null,
+   "reason": "Same as building 1",
+   "sources": [
+    "https://w.media/greensquaredcs-da-for-aud1b-sustainable-data-center-has-been-approved/"
+   ]
+  },
+  {
+   "id": "stack-per01a",
+   "name": "STACK PER01A Wangara",
+   "operator": "STACK Infrastructure",
+   "state": "WA",
+   "suburb": "Wangara",
+   "mw": 8.0,
+   "stage": "approved",
+   "outcome": "lapsed",
+   "date": null,
+   "reason": "DA2022/157 (approved Apr 2022) never commenced; site since approved for storage units and warehouses",
+   "sources": [
+    "https://www.stackinfra.com/about/news-press/press-releases/stack-infrastructure-expands-apac-footprint-with-perth-data-centre/"
+   ]
+  },
+  {
+   "id": "stack-per02",
+   "name": "STACK PER02 (PER01B) Wangara",
+   "operator": "STACK Infrastructure",
+   "state": "WA",
+   "suburb": "Wangara",
+   "mw": 16.0,
+   "stage": "approved",
+   "outcome": "lapsed",
+   "date": null,
+   "reason": "Same as PER01A",
+   "sources": [
+    "https://www.datacentermap.com/australia/perth/stack-infrastructure-per01b/"
+   ]
+  },
+  {
+   "id": "goodman-project-mars",
+   "name": "Goodman Project Mars",
+   "operator": "Goodman",
+   "state": "NSW",
+   "suburb": "Lane Cove West",
+   "mw": 81.0,
+   "stage": "lodged",
+   "outcome": "withdrawn",
+   "date": "2026-09-28",
+   "reason": "SSD-82052708 withdrawn by Goodman letter; part of the 230 MW Lane Cove West plans Goodman and AirTrunk scrapped (Startup Daily 14 Dec 2026)",
+   "sources": [
+    "https://urbandigest.com.au/ssd-82052708-project-mars-data-centre/",
+    "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/power-play-nsw-government-bills-data-centres-200000-per-megawatt-for-grid-upgrades/"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Microsoft Lane Cove",
+   "operator": "Microsoft",
+   "state": "NSW",
+   "suburb": "Lane Cove",
+   "mw": 40.0,
+   "stage": "lodged",
+   "outcome": "refused",
+   "date": "2023",
+   "reason": "Abandoned after council refusal",
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/microsoft-confirms-plans-for-one-data-center-campus-in-sydney-drops-plans-for-another/"
+   ]
+  },
+  {
+   "id": null,
+   "name": "GreenSquareDC Hazelmere (Stirling Crescent)",
+   "operator": "GreenSquareDC",
+   "state": "WA",
+   "suburb": "Hazelmere",
+   "mw": 120.0,
+   "stage": "lodged",
+   "outcome": "withdrawn",
+   "date": "2026-05-14",
+   "reason": "DA-6/2026 withdrawn before determination; officers had recommended refusal",
+   "sources": [
+    "https://swanengage.swan.wa.gov.au/da-62026-data-centre"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Centuria Clayton (1816-1832 Dandenong Road)",
+   "operator": "Centuria Industrial REIT",
+   "state": "VIC",
+   "suburb": "Clayton",
+   "mw": 38.0,
+   "stage": "lodged",
+   "outcome": "refused",
+   "date": "2026-09-29",
+   "reason": "Refused by Monash Council (officers had recommended approval); separate from the 40 MW centuria-dandenong-road application",
+   "sources": [
+    "https://w.media/monash-rejects-centuria-data-centre-plans-as-victoria-tightens-planning-rules/"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Cooks River AI data centre (former Kogarah Golf Club)",
+   "operator": "Stockland / John Boyd Properties",
+   "state": "NSW",
+   "suburb": "Arncliffe",
+   "mw": null,
+   "stage": "announced",
+   "outcome": "dropped",
+   "date": "2026-11-08",
+   "reason": "Data centre dropped from the amended masterplan after community opposition; never reached a planning application",
+   "sources": [
+    "https://w.media/?p=45231",
+    "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/power-play-nsw-government-bills-data-centres-200000-per-megawatt-for-grid-upgrades/"
    ]
   }
  ]

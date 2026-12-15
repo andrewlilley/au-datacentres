@@ -120,8 +120,22 @@ def main():
             "sources": sources(os.path.join(ROOT, "facilities", fid, "sources.md")),
         })
 
+    cancels = []
+    cp = os.path.join(ROOT, "list", "cancellations.csv")
+    if os.path.exists(cp):
+        for row in csv.DictReader(open(cp, encoding="utf-8")):
+            cancels.append({
+                "id": row["id"] or None,
+                "name": row["name"], "operator": row["operator"],
+                "state": row["state"], "suburb": row["suburb"],
+                "mw": num(row["mw_it"]),
+                "stage": row["stage_reached"], "outcome": row["outcome"],
+                "date": row["date"] or None, "reason": row["reason"],
+                "sources": [u for u in row["sources"].split(";") if u.strip()],
+            })
+
     built = datetime.date.today().isoformat()
-    payload = {"built": built, "facilities": recs}
+    payload = {"built": built, "facilities": recs, "cancellations": cancels}
     json.dump(payload, open(os.path.join(SITE, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     coast = open(os.path.join(SITE, "australia.json"), encoding="utf-8").read()

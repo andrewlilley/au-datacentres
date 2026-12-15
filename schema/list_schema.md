@@ -29,3 +29,20 @@ Columns (candidate files use the same columns)
 | confidence | high / medium / low that it belongs on the list |
 | sources | semicolon-separated URLs |
 | notes | anything useful (campus, phase, parent project, ambiguity) |
+
+# Cancellations (list/cancellations.csv)
+
+Added 2026-12-15. One row per project that stopped before construction: application withdrawn, refused, approval lapsed or surrendered, or an announced project publicly dropped. It feeds the "Cancellations" section of the site.
+
+| column | notes |
+|---|---|
+| id | master.csv id if the project has a master row (status `withdrawn`), else blank (the project is in excluded.csv or appears only here) |
+| name, operator, state, suburb | as in master.csv |
+| mw_it | design IT MW if published, else blank |
+| stage_reached | `announced` / `SEARs issued` / `lodged` / `approved`: furthest stage before it stopped |
+| outcome | `withdrawn` / `refused` / `lapsed` / `dropped` |
+| date | date of the withdrawal, refusal or announcement (YYYY, YYYY-MM or YYYY-MM-DD); blank if unknown |
+| reason | short explanation with the evidence |
+| sources | semicolon-separated URLs |
+
+Rule: a row goes here only on evidence (a planning portal status, an operator statement, or a news report naming the project). Paused or delayed projects stay in master.csv with their current status and a note.
