@@ -191,7 +191,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     <div id="bbody"></div>
     <p class="bnote" id="bnote"></p>
   </section>
-  <p class="caveat">Capacity is <strong>design IT capacity</strong> at full build for each building or phase, as stated in planning or operator documents. It is not the load energised today, which for part-built campuses can be far lower. Totals exclude withdrawn projects and rows with no published figure. Lodged and announced projects (hollow dots, off by default) carry the headline figure from the announcement or application, often a whole campus or grid connection, and have not had per-facility research.</p>
+  <p class="caveat">Capacity is <strong>design IT capacity</strong> at full build for each building or phase, as stated in planning or operator documents. It is not the load energised today, which for part-built campuses can be far lower. Totals exclude cancelled projects and rows with no published figure. Lodged and announced projects (hollow dots, off by default) carry the headline figure from the announcement or application, often a whole campus or grid connection, and have not had per-facility research.</p>
 
   <div class="controls">
     <label class="search"><span hidden>Search</span><input id="q" type="search" placeholder="Search facility, operator, suburb, builder or planning ref" autocomplete="off"></label>
@@ -249,7 +249,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 const DATA=/*__DATA__*/null;
 const COAST=/*__COAST__*/null;
 const F=DATA.facilities;
-const STATUS=[["operational","Operational"],["under_construction","Under construction"],["approved","Approved"],["lodged","Lodged"],["announced","Announced"],["withdrawn","Withdrawn"]];
+const STATUS=[["operational","Operational"],["under_construction","Under construction"],["approved","Approved"],["lodged","Lodged"],["announced","Announced"],["withdrawn","Cancelled"]];
 const CORE=new Set(["operational","under_construction","approved"]);
 const SLABEL=Object.fromEntries(STATUS);
 const STATES=["NSW","VIC","QLD","WA","SA","TAS","ACT","NT","EXT"];
