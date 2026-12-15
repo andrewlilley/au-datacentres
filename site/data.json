@@ -18922,7 +18922,7 @@
    },
    "year": null,
    "confidence": "low",
-   "review": "",
+   "review": "check whether CAN01A is built (MLQ/Baxtel say operational)",
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
@@ -21120,6 +21120,78 @@
      "n": 2,
      "url": "https://www.khaleejtimes.com/business/tech/google-planning-powerful-ai-data-centre-on-tiny-australian-indian-ocean-outpost",
      "desc": "Khaleej Times (Reuters), Google planning AI data centre on Australian Indian Ocean outpost (Nov 2025) — accessed 2026-12-15 — supports: Department of Infrastructure confirmed proposal; 7 MW energy supply request; subsea cable to Darwin"
+    }
+   ]
+  },
+  {
+   "id": "keppel-minchinbury",
+   "name": "Keppel DC Minchinbury (Keppel DC Sydney 3?)",
+   "operator": "Keppel DC",
+   "state": "NSW",
+   "suburb": "Minchinbury",
+   "status": "announced",
+   "address": "",
+   "postcode": "2770",
+   "lat": -33.787,
+   "lon": 150.829,
+   "geo_note": "Minchinbury suburb centroid (approximate); exact site not published",
+   "mw": null,
+   "mw_note": "",
+   "mw_basis": null,
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": null,
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "MW, address and planning pathway unknown; confirm MLQ \"under construction\" claim",
+   "paused": "",
+   "questions": [
+    "MW, address and planning reference unknown",
+    "status: MLQ.ai says under construction, Baxtel says planning"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://baxtel.com/data-center/keppel-minchinbury-nsw",
+     "desc": "Baxtel, Keppel: Minchinbury, NSW — accessed 2026-12-15 — supports: ~5 acres, planning stage, planned 2027 (search snippet)"
+    },
+    {
+     "n": 2,
+     "url": "https://www.datacenterdynamics.com/en/news/keppel-acquires-land-sydney-australia-new-data-center/",
+     "desc": "DCD, Keppel acquires land in Sydney for new data center — accessed 2026-12-15 — supports: land acquisition (search snippet)"
+    },
+    {
+     "n": 3,
+     "url": "https://mlq.ai/data-centers/australia/",
+     "desc": "MLQ.ai, Data centers in Australia — page text pasted by user 2026-12-15 — supports: \"Keppel DC Sydney 3\", under construction, no MW"
     }
    ]
   }
