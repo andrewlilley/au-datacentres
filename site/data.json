@@ -17805,8 +17805,8 @@
    "lat": -27.1137,
    "lon": 150.8936,
    "geo_note": "approximate: centroid of Kogan QLD (postcode 4406) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": 1440.0,
-   "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
+   "mw": 2160.0,
+   "mw_note": "2.16 GW ultimate: the HDR Infrastructure Services Report in the DA designs the electrical supply for six 360 MW data buildings (2.16 GW IT). The DA buildings applied for are four x 360 MW = 1.44 GW (w.media). Headline figure; not per-facility verified",
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -17865,6 +17865,16 @@
      "n": 4,
      "url": "https://renewmap.com.au/resources/projects/qld/datacentre/",
      "desc": ""
+    },
+    {
+     "n": 5,
+     "url": "https://www.techrepublic.com/article/news-anthropic-apac-australia-queensland-data-center/",
+     "desc": "accessed 2026-12-15 — supports: 2.16 GW peak planned capacity"
+    },
+    {
+     "n": 6,
+     "url": "https://www.datacenterdynamics.com/en/news/zerra-dc-files-plans-for-large-data-center-campus-in-queensland-australia/",
+     "desc": "accessed 2026-12-15 — supports: HDR report electrical design for six 360 MW buildings (2.16 GW) vs four in DA"
     }
    ]
   },
