@@ -9,7 +9,7 @@ interchangeable.
 17 projects publish both a peak on-site construction workforce and a design
 MW. A log-log least-squares fit gives
 
-    peak on-site workforce ≈ 79 × MW^0.32      (n = 17)
+    peak on-site workforce ≈ 80 × MW^0.3      (n = 17; fitted a = 79.2, b = 0.317)
 
 so workforce grows much more slowly than MW: about 280 at 50 MW, 460 at
 250 MW. The median is 4.9 peak workers per MW, falling with size. NEXTDC S4
