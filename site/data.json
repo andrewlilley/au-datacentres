@@ -17325,7 +17325,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
-   "paused": "",
+   "paused": "2026-11-09: NEXTDC paused M3 expansion and all uncontracted projects",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "planning decision on PA2604231 not expected until 2027 (NEXTDC 21 Oct 2026)"
@@ -20095,6 +20095,258 @@
      "desc": "The Urban Developer, 'Australia's largest AI campus revealed for Hazelwood site' (2 Feb 2026) — accessed 2026-11-18 — supports: Keppel, 123 ha near Morwell, 720 MW, $10bn, no permit"
     }
    ]
+  },
+  {
+   "id": "stack-mel03",
+   "name": "STACK MEL03 Tarneit",
+   "operator": "STACK Infrastructure",
+   "state": "VIC",
+   "suburb": "Tarneit",
+   "status": "under_construction",
+   "address": "1005 Boundary Road, Tarneit VIC 3029",
+   "postcode": "3029",
+   "lat": -37.8050766,
+   "lon": 144.6775985,
+   "geo_note": "geocoded with ArcGIS World Geocoder from \"1005 Boundary Road, Tarneit VIC 3029\" (match \"1005 Boundary Road, Tarneit, Melbourne, Victoria, 3029\", score 100)",
+   "mw": null,
+   "mw_note": "",
+   "mw_grid": 864.0,
+   "mw_grid_note": "4 x 216 MW per loan reporting; IT vs total not stated",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": null,
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": "Wyndham City Council permit (number not found), approved Jun 2026",
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": "2028",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://baxtel.com/data-center/stack-mel03",
+     "desc": "Baxtel, STACK MEL03 profile — accessed 2026-12-15 — supports: permit approved Jun 2026, construction started, 4 buildings"
+    },
+    {
+     "n": 2,
+     "url": "https://ionanalytics.com/insights/debtwire/",
+     "desc": "ION Analytics / Debtwire (Oct 2026), A$8.585bn green loan — accessed 2026-12-15 — supports: 4 x 216 MW campus financing"
+    }
+   ]
+  },
+  {
+   "id": "dci-poplars",
+   "name": "DCI Poplars Data Centre (CBR01/CBR02)",
+   "operator": "DCI Data Centers",
+   "state": "NSW",
+   "suburb": "Jerrabomberra",
+   "status": "approved",
+   "address": "2 Wolsley Way, Jerrabomberra NSW 2619",
+   "postcode": "2619",
+   "lat": -35.3810366,
+   "lon": 149.1929734,
+   "geo_note": "APPROXIMATE: ArcGIS World Geocoder has no Wolsley Way (new Poplars precinct road); point is its match \"2 Wolseley Place, Jerrabomberra\" (score 95). Verify against the SSD site plan",
+   "mw": 25.4,
+   "mw_note": "25.4 MW per SSD description",
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": null,
+   "planning": {
+    "authority": "NSW Department of Planning",
+    "pathway": "State significant development",
+    "ref": "SSD-64287712",
+    "lodged": null,
+    "determined": "2025-11-06",
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/dci-poplars-data-centre-project-0"
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done",
+    "location approximate: geocoder could not find 2 Wolsley Way"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/dci-poplars-data-centre-project-0",
+     "desc": "NSW Planning Portal, SSD-64287712 DCI Poplars Data Centre Project — accessed 2026-12-15 — supports: 25.4 MW, approved 06/11/2025"
+    }
+   ]
+  },
+  {
+   "id": "dcg-lucca-road",
+   "name": "Lucca Road Data Centre, Wyong",
+   "operator": "DCG Admin (applicant)",
+   "state": "NSW",
+   "suburb": "Wyong",
+   "status": "lodged",
+   "address": "30 Lucca Road, Wyong NSW 2259",
+   "postcode": "2259",
+   "lat": -33.2612946,
+   "lon": 151.447938,
+   "geo_note": "geocoded with ArcGIS World Geocoder from \"30 Lucca Road, Wyong NSW 2259\" (match \"30 Lucca Road, Wyong, Central Coast, New South Wales, 2259\", score 100)",
+   "mw": null,
+   "mw_note": "",
+   "mw_grid": 96.0,
+   "mw_grid_note": "\"load capacity of 96 MW\"; IT vs total not stated",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": null,
+   "planning": {
+    "authority": "NSW Department of Planning",
+    "pathway": "State significant development",
+    "ref": "SSD-148199991",
+    "lodged": null,
+    "determined": null,
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/lucca-road-data-centre-wyong"
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/lucca-road-data-centre-wyong",
+     "desc": "NSW Planning Portal, Lucca Road Data Centre Wyong — accessed 2026-12-15 — supports: SSD-148199991, Prepare EIS, 96 MW load capacity"
+    },
+    {
+     "n": 2,
+     "url": "https://www.newcastleherald.com.au/story/9367512/plans-for-a-15-billion-data-centre-at-wyong-have-been-unveiled-by-dcg-admin/",
+     "desc": "Newcastle Herald, DCG Admin Wyong data centre — accessed 2026-12-15 — supports: applicant, cost"
+    }
+   ]
+  },
+  {
+   "id": "insite-tarneit",
+   "name": "Insite DC Tarneit campus",
+   "operator": "Insite DC",
+   "state": "VIC",
+   "suburb": "Tarneit",
+   "status": "lodged",
+   "address": "1235-1265 Boundary Road, Tarneit VIC 3029",
+   "postcode": "3029",
+   "lat": -37.8020958,
+   "lon": 144.6679914,
+   "geo_note": "geocoded with ArcGIS World Geocoder from \"1265 Boundary Road, Tarneit VIC 3029\" (match \"1265 Boundary Road, Tarneit, Melbourne, Victoria, 3029\", score 100)",
+   "mw": null,
+   "mw_note": "",
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": null,
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": "DFP ministerial permit application received 29 Oct 2026 (PA number not retrieved)",
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/edaf01ac-24d3-f111-a05b-70a8a5563f95",
+     "desc": "VIC ministerial permits register entry (1265 Boundary Rd) — accessed 2026-12-15 — supports: received 29/10/2026; not fetched, register blocks automated access"
+    },
+    {
+     "n": 2,
+     "url": "https://datacenterdynamics.com/en/news/insite-dc-files-for-four-building-data-center-campus-outside-melbourne-australia/",
+     "desc": "DCD, Insite DC files for four-building data center campus outside Melbourne — accessed 2026-12-15 — supports: operator, address"
+    }
+   ]
   }
  ],
  "cancellations": [
@@ -20280,6 +20532,22 @@
    "sources": [
     "https://www.abc.net.au/news/2026-12-03/new-hazelmere-data-centre-project-rejected-amid-protest/107456086",
     "https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre/"
+   ]
+  },
+  {
+   "id": null,
+   "name": "AirTrunk Augusta Street (original SYD3 proposal)",
+   "operator": "AirTrunk",
+   "state": "NSW",
+   "suburb": "Blacktown",
+   "mw": null,
+   "stage": "lodged",
+   "outcome": "withdrawn",
+   "date": null,
+   "reason": "SSD-10469 (A$472m; 16 data halls; exhibited Oct 2020) shows Withdrawn on the NSW portal (date not posted); AirTrunk built SYD3 at Huntingwood instead",
+   "sources": [
+    "https://www.planningportal.nsw.gov.au/major-projects/projects/augusta-street-data-centre",
+    "https://www.theurbandeveloper.com/articles/airtrunk-plans-472m-augusta-street-data-centre"
    ]
   }
  ]

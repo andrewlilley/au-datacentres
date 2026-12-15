@@ -1,0 +1,109 @@
+{
+  "id": "dcg-lucca-road",
+  "name": "Lucca Road Data Centre, Wyong",
+  "operator": "DCG Admin (applicant)",
+  "status": "lodged",
+  "location": {
+    "address": {
+      "value": "30 Lucca Road, Wyong NSW 2259",
+      "source": 1,
+      "note": ""
+    },
+    "suburb": "Wyong",
+    "state": "NSW",
+    "postcode": {
+      "value": "2259",
+      "source": 1,
+      "note": ""
+    },
+    "lat": {
+      "value": -33.2612946,
+      "source": null,
+      "note": "geocoded with ArcGIS World Geocoder from \"30 Lucca Road, Wyong NSW 2259\" (match \"30 Lucca Road, Wyong, Central Coast, New South Wales, 2259\", score 100)"
+    },
+    "lon": {
+      "value": 151.447938,
+      "source": null,
+      "note": "see lat"
+    }
+  },
+  "builder": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "developer": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "mw_it": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "mw_grid": {
+    "value": 96,
+    "source": 1,
+    "note": "\"load capacity of 96 MW\"; IT vs total not stated"
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "planning": {
+    "authority": {
+      "value": "NSW Department of Planning",
+      "source": 1,
+      "note": ""
+    },
+    "pathway": {
+      "value": "State significant development",
+      "source": 1,
+      "note": ""
+    },
+    "reference": {
+      "value": "SSD-148199991",
+      "source": 1,
+      "note": ""
+    },
+    "lodged": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "determined": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/lucca-road-data-centre-wyong"
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "last_checked": "2026-12-15",
+  "open_questions": [
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+  ]
+}

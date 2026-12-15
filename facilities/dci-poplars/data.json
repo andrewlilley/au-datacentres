@@ -1,0 +1,110 @@
+{
+  "id": "dci-poplars",
+  "name": "DCI Poplars Data Centre (CBR01/CBR02)",
+  "operator": "DCI Data Centers",
+  "status": "approved",
+  "location": {
+    "address": {
+      "value": "2 Wolsley Way, Jerrabomberra NSW 2619",
+      "source": 1,
+      "note": ""
+    },
+    "suburb": "Jerrabomberra",
+    "state": "NSW",
+    "postcode": {
+      "value": "2619",
+      "source": 1,
+      "note": ""
+    },
+    "lat": {
+      "value": -35.3810366,
+      "source": null,
+      "note": "APPROXIMATE: ArcGIS World Geocoder has no Wolsley Way (new Poplars precinct road); point is its match \"2 Wolseley Place, Jerrabomberra\" (score 95). Verify against the SSD site plan"
+    },
+    "lon": {
+      "value": 149.1929734,
+      "source": null,
+      "note": "see lat"
+    }
+  },
+  "builder": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "developer": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "mw_it": {
+    "value": 25.4,
+    "source": 1,
+    "note": "25.4 MW per SSD description"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "planning": {
+    "authority": {
+      "value": "NSW Department of Planning",
+      "source": 1,
+      "note": ""
+    },
+    "pathway": {
+      "value": "State significant development",
+      "source": 1,
+      "note": ""
+    },
+    "reference": {
+      "value": "SSD-64287712",
+      "source": 1,
+      "note": ""
+    },
+    "lodged": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "determined": {
+      "value": "2025-11-06",
+      "source": 1,
+      "note": "approved"
+    },
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/dci-poplars-data-centre-project-0"
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "last_checked": "2026-12-15",
+  "open_questions": [
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done",
+    "location approximate: geocoder could not find 2 Wolsley Way"
+  ]
+}
