@@ -173,6 +173,15 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .bars .bnote{font-size:12px;color:var(--muted);margin:8px 0 0}
 .btip{position:absolute;z-index:3;background:var(--ink);color:var(--surface);font-size:12.5px;padding:6px 9px;border-radius:4px;pointer-events:none;white-space:nowrap;transform:translate(-50%,-100%);margin-top:-6px}
 @media (max-width:560px){.brow{grid-template-columns:110px 1fr}.btrack{padding-right:120px}.bv{margin-right:-120px;font-size:12px}.bve{display:block}}
+.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;padding:2px 0}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary h2{display:inline-flex;align-items:center;gap:10px}
+.fold>summary h2::before{content:"";width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s;flex:none;margin-right:2px}
+.fold[open]>summary h2::before{transform:rotate(45deg)}
+.fold>summary:hover h2{color:var(--accent)}
+.fold>summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.fbrief{font:500 13px var(--f-mono);color:var(--muted)}
+.fold[open]>summary{margin-bottom:8px}
 .cx{margin-top:36px}
 .cx h2{font:700 22px/1.2 var(--f-disp);margin:0 0 4px}
 .cx .lede2{color:var(--muted);font-size:14px;margin:0 0 12px;max-width:72ch}
@@ -181,8 +190,8 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .cx td.reason a{font:500 11px var(--f-mono);margin-left:4px}
 .cx tr[data-id]{cursor:pointer}
 .cx th{padding:10px}
-.jobs{background:var(--surface);border:1px solid var(--line);padding:16px;margin:28px 0 0}
-.jobs h2{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.jobs{margin:36px 0 0}
+.jobs h2{font:700 22px/1.2 var(--f-disp);margin:0 0 4px}
 .jobs h3{margin:0 0 4px}
 .jobs .lede2{color:var(--muted);font-size:14px;margin:0 0 14px;max-width:80ch}
 .jtiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-bottom:16px}
@@ -193,12 +202,15 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .jgrid{display:grid;gap:22px;grid-template-columns:1fr}
 @media (min-width:980px){.jgrid{grid-template-columns:1fr 1fr}}
 .jnote{font-size:12.5px;color:var(--muted);margin:6px 0 0;max-width:80ch}
+.jleg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--muted);margin:2px 0 6px}
+.jleg span{display:inline-flex;align-items:center;gap:6px}
 #jsc{width:100%;height:auto;display:block;overflow:visible}
 #jsc .ax{stroke:var(--line);stroke-width:1}
 #jsc .tk{font:11px var(--f-mono);fill:var(--muted)}
 #jsc .al{font:12px var(--f-body);fill:var(--muted)}
 #jsc .fit{stroke:var(--ink);stroke-width:2;fill:none}
 #jsc .ref{stroke:var(--faint);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+#jsc .ref.avg{stroke-dasharray:2 4}
 #jsc .lab{font:12px var(--f-body);fill:var(--ink)}
 #jsc .lab.m{fill:var(--muted)}
 #jsc circle{fill:var(--accent);stroke:var(--surface);stroke-width:2}
@@ -288,8 +300,8 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     </div>
   </div>
 
-  <section class="cx" id="cancellations" aria-labelledby="cxh">
-    <h2 id="cxh">Cancellations</h2>
+  <details class="cx fold" id="cancellations">
+    <summary><h2 id="cxh">Cancellations</h2><span class="fbrief" id="cxbrief"></span></summary>
     <p class="lede2">Projects withdrawn, refused, dropped or left to lapse before construction. They are listed here because the pipeline totals above no longer count them. Stage reached is how far the project got before it stopped: an announcement, a lodged application or a planning approval.</p>
     <p class="cxsum" id="cxsum"></p>
     <div class="tablebox">
@@ -298,15 +310,16 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
         <tbody id="cxbody"></tbody>
       </table>
     </div>
-  </section>
+  </details>
 
-  <section class="jobs" id="jobs" aria-labelledby="jh">
-    <h2 id="jh">Construction jobs</h2>
+  <details class="jobs fold" id="jobs">
+    <summary><h2 id="jh">Construction jobs</h2><span class="fbrief" id="jbrief"></span></summary>
     <p class="lede2">How many people build these data centres, and in which trades. Estimates use this register's planning documents plus published industry research. The sources measure different things (peak on-site workers, average on-site workers, jobs supported across the supply chain), and these are never added together.</p>
     <div class="jtiles" id="jtiles"></div>
     <div class="jgrid">
       <div>
         <h3>Workforce grows more slowly than MW</h3>
+        <div class="jleg"><span><svg width="22" height="10"><circle cx="5" cy="5" r="4.5" fill="var(--accent)"/></svg>Project (planning documents)</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--ink)" stroke-width="2"/></svg>Fit used for the estimate</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>US peak, 10 per MW</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="2 4"/></svg>US average, 6 per MW</span></div>
         <svg id="jsc" viewBox="0 0 560 330" role="img" aria-label="Peak construction workforce against design MW, log scales"></svg>
         <p class="jnote" id="jscnote"></p>
       </div>
@@ -321,7 +334,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     <h3 style="margin-top:22px">Where the jobs sit in the supply chain</h3>
     <div class="tablebox"><table class="jt"><thead><tr><th>Segment (Mandala/DCA, building the 1.6 GW to date)</th><th class="r">Jobs supported</th><th class="r">Share</th></tr></thead><tbody id="jseg"></tbody></table></div>
     <p class="jnote">Direct and supply-chain jobs supported (headcount including part-time, not FTE), from an input-output model. Full method and sources: <a href="https://github.com/andrewlilley/au-datacentres/blob/main/research/construction_jobs.md">research/construction_jobs.md</a>.</p>
-  </section>
+  </details>
 
   <footer class="foot">
     <div><h4>Map</h4><p>Zoomed-in coastline and suburb boundaries: Australian Bureau of Statistics, ASGS Edition 3 Suburbs and Localities 2021 (CC BY 4.0), simplified to about 60–100 m.</p></div><div><h4>Jobs</h4><p>The summary tile estimates the peak construction workforce across projects under construction: the published peak figure where there is one, otherwise jobs = a × MW<sup>b</sup>, fitted to the projects that publish both (hover the tile for the current values). It is a rough estimate. Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
@@ -548,6 +561,7 @@ const r2=x=>x>=1000?Math.round(x/1000)*1000:Math.round(x/10)*10;
 function renderJobs(pool){
   const J=DATA.jobs_fit;if(!J){$("#jobs").hidden=true;return}
   const E=jobsEstimate(pool),lo=r2(E.tot),hi=r2(E.mw*6);
+  $("#jbrief").textContent=`~${fmtN(lo)}–${fmtN(hi)} on site · trades, benchmarks, sources`;
   $("#jtiles").innerHTML=`
    <div class="jtile"><span class="k">This register's estimate</span><span class="n">~${fmtN(lo)}</span><span class="s">peak on-site workers across ${E.n} projects under construction, from planning documents</span></div>
    <div class="jtile"><span class="k">US craft-hours benchmark</span><span class="n">~${fmtN(hi)}</span><span class="s">on site on average: ${fmtN(Math.round(E.mw))} MW under construction × ~6 per MW (SemiAnalysis)</span></div>
@@ -558,7 +572,7 @@ function renderJobs(pool){
   // benchmarks
   const B=[
    ["This register",null,"Peak on-site workforce stated in planning documents (17 projects)",`${J.a} × MW<sup>${J.b}</sup>; ~280 at 50 MW, ~460 at 250 MW`,"5 (median, falls with size)"],
-   ["SemiAnalysis (2026)",SEMI,"On-site craft labour, US AI-era builds","~22,400 craft hours per MW (5k–35k across sites) ≈ 8 worker-years over ~15 months","~6 average, ~10 peak"],
+   ["SemiAnalysis (2026)",SEMI,"On-site craft labour, US AI-era builds","~22,400 craft hours per MW (5k–35k across sites) = ~8 worker-years of labour in total. Spread over a ~15-month build, that is ~6 workers on site per MW on average and ~10 at the peak","Workers on site: ~6 average, ~10 peak. Total: ~8 worker-years"],
    ["Older rules of thumb",SEMI,"Construction jobs per MW, as cited by SemiAnalysis (which calls them out of date)","","1.5–3.5"],
    ["Mandala for DCA (2026)",MAND,"Jobs supported to date, direct + supply chain, headcount not FTE","9,130 for the 1.6 GW built (4,190 direct)","5.7 (2.6 direct)"],
    ["Mandala for DCA (2026)",MAND,"Jobs supported building the 2026–2030 pipeline","18,930 for 2.3 GW","8.2"],
@@ -578,11 +592,11 @@ function renderScatter(){
   [50,100,200,500,1000,2000,5000].forEach(v=>{s+=`<line class="ax" x1="${ml}" x2="${Wd-mr}" y1="${Y(v)}" y2="${Y(v)}" opacity=".5"/><text class="tk" x="${ml-6}" y="${Y(v)+4}" text-anchor="end">${fmtN(v)}</text>`});
   s+=`<text class="al" x="${(ml+Wd-mr)/2}" y="${Hd-6}" text-anchor="middle">Design MW (log scale)</text><text class="al" transform="translate(11 ${(mt+Hd-mb)/2}) rotate(-90)" text-anchor="middle">Peak workers (log)</text>`;
   const line=(fn,cls)=>{let d="";for(let i=0;i<=40;i++){const m=Math.pow(10,x0+(x1-x0)*i/40),v=fn(m);if(v<50||v>5000)continue;d+=(d?"L":"M")+X(m).toFixed(1)+","+Y(v).toFixed(1)}return `<path class="${cls}" d="${d}"/>`};
-  s+=line(m=>10*m,"ref")+line(m=>J.a*Math.pow(m,J.b),"fit");
-  s+=`<text class="lab m" x="${X(330)}" y="${Y(10*330)-8}" text-anchor="end">US benchmark, 10 per MW at peak</text><text class="lab" x="${X(480)}" y="${Y(J.a*Math.pow(480,J.b))+20}" text-anchor="end">Planning-document fit</text>`;
+  s+=line(m=>10*m,"ref")+line(m=>6*m,"ref avg")+line(m=>J.a*Math.pow(m,J.b),"fit");
+  s+=``;
   s+=P.map(f=>`<circle data-id="${f.id}" cx="${X(f.mw).toFixed(1)}" cy="${Y(f.jobs_c.value).toFixed(1)}" r="6"/>`).join("");
   $("#jsc").innerHTML=s;
-  $("#jscnote").innerHTML=`Each dot is a project whose planning documents state a peak construction workforce (${P.length} projects; several CDC Marsden Park buildings share one point). The solid line is the fit used for the estimate (workers = ${J.a} × MW<sup>${J.b}</sup>): doubling MW adds only about ${Math.round((Math.pow(2,J.b)-1)*100)}% more workers. Big campuses are built in phases, so planning documents state the workforce for one phase at a time. The dashed line is SemiAnalysis's US peak benchmark. Most Australian projects sit well below it, so the register's ~10,000 is probably at the low end.`;
+  $("#jscnote").innerHTML=`Each dot is a project whose planning documents state a peak construction workforce (${P.length} projects; several CDC Marsden Park buildings share one point). The solid line is the fit used for the estimate (workers = ${J.a} × MW<sup>${J.b}</sup>): doubling MW adds only about ${Math.round((Math.pow(2,J.b)-1)*100)}% more workers. Big campuses are built in phases, so planning documents state the workforce for one phase at a time. The dashed lines are SemiAnalysis's US benchmarks for workers on site at once: about 10 per MW at the peak of the build and about 6 per MW averaged over it. Both are headcounts on site at a time, not worker-years. The total labour is about 8 worker-years per MW, spread over a build of about 15 months. Most Australian projects sit well below the peak line, so the register's ~10,000 is probably at the low end.`;
 }
 let jt=null;
 document.addEventListener("mouseover",e=>{const c=e.target.closest("#jsc circle");if(!c){if(jt)jt.hidden=true;return}const f=F.find(x=>x.id===c.dataset.id);if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}const r=c.getBoundingClientRect();jt.innerHTML=`${esc(f.name)}<br>${fmtMW(f.mw)} MW · ${fmtN(f.jobs_c.value)} peak workers`;jt.style.left=(r.left+r.width/2)+"px";jt.style.top=r.top+"px";jt.hidden=false});
@@ -658,6 +672,7 @@ function renderBars(){
 function renderCancels(){
   const C=(DATA.cancellations||[]).filter(c=>st.state==="ALL"||c.state===st.state).slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))||a.name.localeCompare(b.name));
   const mw=C.reduce((a,c)=>a+(c.mw||0),0),ce=C.filter(isEst),em=ce.reduce((a,c)=>a+c.mw,0);
+  $("#cxbrief").textContent=`${C.length} project${C.length===1?"":"s"} · ${fmtN(mw)} MW`;
   $("#cxsum").textContent=`${C.length} project${C.length===1?"":"s"} · ${fmtN(mw)} design MW${ce.length?`, incl. ~${fmtN(em)} estimated (${ce.length})`:""}${C.some(c=>c.mw==null)?" · some unknown":""}`;
   const STG={announced:"Announced",lodged:"Application lodged","SEARs issued":"SEARs issued",approved:"Approved"};
   $("#cxbody").innerHTML=C.length?C.map(c=>`<tr${c.id&&F.some(f=>f.id===c.id)?` data-id="${esc(c.id)}" tabindex="0"`:""}><td><div class="fname">${esc(c.name)}</div><div class="fsub">${esc(c.operator)} · ${esc(c.suburb)}</div></td><td>${esc(c.state)}</td><td class="r num">${mwCell(c)}</td><td>${esc(STG[c.stage]||c.stage)}</td><td><span class="pill withdrawn">${esc(c.outcome)}</span></td><td class="num">${c.date?esc(c.date):nil}</td><td class="reason">${esc(c.reason)}${c.sources.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">[${i+1}]</a>`).join("")}</td></tr>`).join(""):`<tr><td colspan="7" class="empty">No cancellations recorded for this state.</td></tr>`;
@@ -739,6 +754,9 @@ $("#scrim").addEventListener("click",closeDetail);
 $("#drawer").addEventListener("click",e=>{if(e.target.id==="close")closeDetail();const a=e.target.closest("a[data-src]");if(a){e.preventDefault();const t=document.getElementById("src-"+a.dataset.src);if(t){t.scrollIntoView({block:"center"});t.style.background="var(--sunk)";setTimeout(()=>t.style.background="",1400)}}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#drawer").hidden)closeDetail()});
 let rt;window.addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>render(false),150)});
-render();
+function openFold(){const id=(location.hash||"").slice(1),d=id&&document.getElementById(id);if(d&&d.tagName==="DETAILS"&&!d.open){d.open=true;d.scrollIntoView()}}
+window.addEventListener("hashchange",openFold);
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a){const d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true}});
+render();openFold();
 const h=(location.hash||"").slice(1);if(h&&F.some(f=>f.id===h))openDetail(h,false);
 </script>

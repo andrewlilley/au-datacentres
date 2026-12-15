@@ -22,7 +22,7 @@ under construction (published peak where there is one), it gives about
 
 | Source | Measure | Figure |
 |---|---|---|
-| SemiAnalysis, "Is the US running out of people to build datacenters?" (2026) | on-site craft labour, US AI-era multi-MW builds | ~22,400 craft hours per IT MW (5k–35k across benchmarked sites) ≈ 8 worker-years per MW over a ~15-month build: ~6 on site per MW on average, ~10 at peak |
+| SemiAnalysis, "Is the US running out of people to build datacenters?" (2026) | on-site craft labour, US AI-era multi-MW builds | ~22,400 craft hours per IT MW (5k–35k across benchmarked sites) = ~8 worker-years of labour per MW in total; over a ~15-month build that is ~6 workers on site per MW on average and ~10 at peak (headcounts at a time, not worker-years) |
 | SemiAnalysis (same piece) | older rules of thumb it calls obsolete | 1.5–3.5 construction jobs per MW |
 | Mandala for Data Centres Australia, "The Economic Contribution of the Data Centre Industry in Australia" (Aug 2026) | jobs supported (headcount incl. part-time, not FTE), direct + supply chain, input-output model | 9,130 jobs for the 1.6 GW built to date (4,190 direct, 4,940 indirect) ≈ 5.7 per MW (2.6 direct); 18,930 for the 2.3 GW pipeline 2026–2030 ≈ 8.2 per MW |
 | Erilyan (contractor), quoted in the Mandala report | workforce for next Melbourne and Sydney rollouts | 3,500 workers, up to 2,000 electricians (57%) |
