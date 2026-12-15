@@ -12062,7 +12062,7 @@
    "operator": "Vantage Data Centers",
    "state": "VIC",
    "suburb": "Truganina",
-   "status": "under_construction",
+   "status": "withdrawn",
    "address": "Leakes Road, Truganina VIC 3029",
    "postcode": "3029",
    "lat": null,
@@ -12103,7 +12103,7 @@
    },
    "year": "2027",
    "confidence": "low",
-   "review": "Baxtel now lists MEL-C 'In Doubt'; Aljasser Group bought 185 Leakes Rd site Feb 2026; Vantage plans unconfirmed - under_construction unsupported, consider removing from scope; site sold Feb 2026, Baxtel \"In Doubt\": status under_construction unsupported",
+   "review": "",
    "paused": "",
    "questions": [
     "scope: existence unverified - only Baxtel lists MEL-C ('Under Construction / Planned', 2 floors, Year Planned 2027); Vantage's own site shows only MEL1 (Tullamarine); no Vantage Truganina land deal or permit found",
@@ -21254,6 +21254,24 @@
    "sources": [
     "https://www.planningportal.nsw.gov.au/major-projects/projects/augusta-street-data-centre",
     "https://www.theurbandeveloper.com/articles/airtrunk-plans-472m-augusta-street-data-centre"
+   ]
+  },
+  {
+   "id": "vantage-mel-c",
+   "name": "Vantage MEL-C (Truganina)",
+   "operator": "Vantage Data Centers",
+   "state": "VIC",
+   "suburb": "Truganina",
+   "mw": null,
+   "mw_basis": null,
+   "mw_note": "",
+   "stage": "announced",
+   "outcome": "dropped",
+   "date": "2026-02",
+   "reason": "Site at 185 Leakes Rd sold to Aljasser Group (Feb 2026, A$36.6m) and earmarked for warehouses; Baxtel lists MEL-C \"In Doubt\"; no Vantage statement. Marked cancelled by register decision 2026-12-15",
+   "sources": [
+    "https://baxtel.com/data-center/vantage-melbourne-mel-c",
+    "https://www.commercialrealestate.com.au/news/offshore-capital-targets-melbournes-west-in-36-6m-truganina-industrial-land-deal-1486569"
    ]
   }
  ]
