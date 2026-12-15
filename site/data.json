@@ -8101,11 +8101,11 @@
    "lon": 151.12468,
    "geo_note": "geocoded: address point for 1 Khartoum Road (site is 1-5)",
    "mw": 51.4,
-   "mw_note": "Assessment Report Table 1: 'Maximum power capacity 76.4 MW (51.4 MW IT Load)'; EIS: '76.4 MVA (total power), 51.4 MW (IT Load)'",
+   "mw_note": "Assessment Report Table 1: 'Maximum power capacity 76.4 MW (51.4 MW IT Load)'; EIS: '76.4 MVA (total power), 51.4 MW (IT Load)'. Re-verified 2026-12-15 from the Assessment Report PDF (Table 1: \"Maximum power capacity 76.4 MW (51.4 MW IT Load)\"; development summary \"a 76.4 MW data centre containing 24 data halls over six-storeys\") and the EIS (\"76.4 MVA (total power), 51.4 MW (IT Load)\")",
    "mw_basis": "it",
    "mw_est": null,
    "mw_grid": 76.4,
-   "mw_grid_note": "total power capacity; 24 data halls, 28 x 3MW generators. The portal description still reads 'capacity of 35 MW' (apparently outdated)",
+   "mw_grid_note": "total power capacity; 24 data halls, 28 x 3MW generators. The portal's short description (\"a 5 storey data centre ... capacity of 35 MW\") is outdated: neither the EIS nor the Assessment Report (which the consent adopts) contains a 35 MW figure, and both describe 76.4 MW total / 51.4 MW IT over six storeys (checked 2026-12-15). Probably the pre-EIS (SEARs request) description",
    "cost": 718.26,
    "cost_note": "estimated development cost $718,259,656 (Assessment Report). The Notice of Decision says 'investment of $781 million' - apparently a transposition of $718m",
    "builder": null,
@@ -8168,7 +8168,7 @@
     "builder and construction start not announced",
     "related: separate SSD-80814238 'Road 1 Data Centre' (Stockland, 34.3MW, 10 storeys, directly south on the same lot) is a different building still under assessment (More Information Required) - not a duplicate; add to list if approved"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
