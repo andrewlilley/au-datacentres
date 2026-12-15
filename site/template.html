@@ -181,6 +181,58 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .cx td.reason a{font:500 11px var(--f-mono);margin-left:4px}
 .cx tr[data-id]{cursor:pointer}
 .cx th{padding:10px}
+.jobs{background:var(--surface);border:1px solid var(--line);padding:16px;margin:28px 0 0}
+.jobs h2{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.jobs h3{margin:0 0 4px}
+.jobs .lede2{color:var(--muted);font-size:14px;margin:0 0 14px;max-width:80ch}
+.jtiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-bottom:16px}
+.jtile{border:1px solid var(--line);padding:10px 12px;border-radius:4px}
+.jtile .n{font:600 24px/1.1 var(--f-mono);display:block;margin:4px 0}
+.jtile .k{font:600 11.5px/1.2 var(--f-disp);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.jtile .s{font-size:12.5px;color:var(--muted)}
+.jgrid{display:grid;gap:22px;grid-template-columns:1fr}
+@media (min-width:980px){.jgrid{grid-template-columns:1fr 1fr}}
+.jnote{font-size:12.5px;color:var(--muted);margin:6px 0 0;max-width:80ch}
+#jsc{width:100%;height:auto;display:block;overflow:visible}
+#jsc .ax{stroke:var(--line);stroke-width:1}
+#jsc .tk{font:11px var(--f-mono);fill:var(--muted)}
+#jsc .al{font:12px var(--f-body);fill:var(--muted)}
+#jsc .fit{stroke:var(--ink);stroke-width:2;fill:none}
+#jsc .ref{stroke:var(--faint);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+#jsc .lab{font:12px var(--f-body);fill:var(--ink)}
+#jsc .lab.m{fill:var(--muted)}
+#jsc circle{fill:var(--accent);stroke:var(--surface);stroke-width:2}
+#jsc circle:hover{stroke:var(--ink)}
+.jtip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);font:500 12px/1.35 var(--f-body);padding:5px 8px;border-radius:3px;z-index:20;transform:translate(-50%,-125%);white-space:nowrap}
+.trow{display:grid;grid-template-columns:minmax(150px,210px) 1fr 118px;gap:10px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.trow .tl{font-size:13.5px;line-height:1.25}
+.trow .tl small{display:block;color:var(--muted);font-size:11.5px}
+.ttrack{position:relative;height:16px}
+.tbar{position:absolute;left:0;top:2px;height:12px;background:var(--accent);border-radius:0 4px 4px 0}
+.trng{position:absolute;top:7px;height:2px;background:var(--ink);opacity:.45}
+.trng::before,.trng::after{content:"";position:absolute;top:-4px;width:1.5px;height:10px;background:var(--ink)}
+.trng::before{left:0}.trng::after{right:0}
+.tv{font:500 13px var(--f-mono);text-align:right;white-space:nowrap}
+.tv small{display:block;color:var(--muted);font-size:11px}
+.jt{width:100%;border-collapse:collapse;font-size:13px}
+.jt th{position:static;background:none;font:600 11.5px/1.2 var(--f-disp);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+.jt td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.jt td.r,.jt th.r{text-align:right;font-family:var(--f-mono);white-space:nowrap}
+.jt a{word-break:normal}
+.jt{min-width:620px}
+@media (max-width:640px){
+  .trow{grid-template-columns:1fr 104px;row-gap:4px}
+  .trow .tl{grid-column:1/-1}
+  .jgrid h3{margin-top:6px}
+  .jt{min-width:0}
+  .jt thead{display:none}
+  .jt,.jt tbody,.jt tr,.jt td{display:block;width:auto}
+  .jt tr{padding:8px 10px;border-bottom:1px solid var(--line)}
+  .jt td{border:0;padding:2px 0}
+  .jt td.r{text-align:left}
+  .jt td[data-l]::before{content:attr(data-l) ": ";color:var(--muted);font:600 11px var(--f-disp);letter-spacing:.05em;text-transform:uppercase}
+  .jt td:first-child{font-weight:600}
+}
 .foot{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));font-size:13px;color:var(--muted)}
 .foot h4{font:600 12px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 6px}
 .foot p{margin:0}
@@ -246,6 +298,29 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
         <tbody id="cxbody"></tbody>
       </table>
     </div>
+  </section>
+
+  <section class="jobs" id="jobs" aria-labelledby="jh">
+    <h2 id="jh">Construction jobs</h2>
+    <p class="lede2">How many people build these data centres, and in which trades. Estimates use this register's planning documents plus published industry research. The sources measure different things (peak on-site workers, average on-site workers, jobs supported across the supply chain), and these are never added together.</p>
+    <div class="jtiles" id="jtiles"></div>
+    <div class="jgrid">
+      <div>
+        <h3>Workforce grows more slowly than MW</h3>
+        <svg id="jsc" viewBox="0 0 560 330" role="img" aria-label="Peak construction workforce against design MW, log scales"></svg>
+        <p class="jnote" id="jscnote"></p>
+      </div>
+      <div>
+        <h3>Estimated on-site jobs by trade</h3>
+        <div id="jtrades"></div>
+        <p class="jnote">Share of on-site craft labour hours, which approximates share of the average on-site workforce. Bars are central estimates, whiskers the published range. Counts apply the share to the estimate above. Excludes management, design and off-site manufacturing. Combines SemiAnalysis (2026: electrical about 40% of site hours, mechanical 23%) with Cortex Construct's typical distribution (2026). No Australian trade split is published. Median pay is from the Mandala/DCA report (Jobs and Skills Australia, ABS). The Australian median is $75k.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:22px">Published benchmarks</h3>
+    <div class="tablebox"><table class="jt"><thead><tr><th>Source</th><th>What it measures</th><th>Figure</th><th class="r">Per MW</th></tr></thead><tbody id="jbench"></tbody></table></div>
+    <h3 style="margin-top:22px">Where the jobs sit in the supply chain</h3>
+    <div class="tablebox"><table class="jt"><thead><tr><th>Segment (Mandala/DCA, building the 1.6 GW to date)</th><th class="r">Jobs supported</th><th class="r">Share</th></tr></thead><tbody id="jseg"></tbody></table></div>
+    <p class="jnote">Direct and supply-chain jobs supported (headcount including part-time, not FTE), from an input-output model. Full method and sources: <a href="https://github.com/andrewlilley/au-datacentres/blob/main/research/construction_jobs.md">research/construction_jobs.md</a>.</p>
   </section>
 
   <footer class="foot">
@@ -335,7 +410,7 @@ function jobsTile(pool){
   let pub=0,np=0,est=0;
   uc.forEach(f=>{ if(f.jobs_c&&f.jobs_c.basis==="peak"){pub+=f.jobs_c.value;np++;} else est+=f.mw?J.a*Math.pow(f.mw,J.b):J.median; });
   const tot=pub+est,r=tot>=1000?Math.round(tot/1000)*1000:Math.round(tot/10)*10;
-  return `<div class="stat" title="Peak on-site construction workforce. ${np} project(s) use the peak figure from their planning documents; the other ${uc.length-np} are estimated as ${J.a} × MW^${J.b}, fitted to the ${J.n} projects that publish both a peak workforce and MW (projects with no MW get the median, ${J.median}). Not additive with operational jobs; workforces peak at different times."><span class="k">Construction jobs</span><span class="n">~${fmtN(r)}</span><span class="s">We estimate ~${fmtN(r)} construction jobs at peak across ${uc.length} projects under construction · ${np} from planning documents, rest estimated from MW</span></div>`;
+  return `<div class="stat" title="Peak on-site construction workforce. ${np} project(s) use the peak figure from their planning documents; the other ${uc.length-np} are estimated as ${J.a} × MW^${J.b}, fitted to the ${J.n} projects that publish both a peak workforce and MW (projects with no MW get the median, ${J.median}). Not additive with operational jobs; workforces peak at different times."><span class="k">Construction jobs</span><span class="n">~${fmtN(r)}</span><span class="s">We estimate ~${fmtN(r)} construction jobs at peak across ${uc.length} projects under construction · ${np} from planning documents, rest estimated from MW · <a href="#jobs">trades and benchmarks</a></span></div>`;
 }
 
 function renderChips(){
@@ -450,6 +525,69 @@ function renderMap(list){
   document.querySelectorAll("#mapbar button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===st.view));
 }
 
+
+/* ---------- construction jobs section ---------- */
+const TRADES=[
+ ["Electrical","Electricians, apprentices, cable jointers",34,30,40,"$114k"],
+ ["Mechanical and cooling","AC and refrigeration mechanics, mechanical plumbers, pipefitters, sheet metal",20,15,25,"$109–128k"],
+ ["Structural steel and precast","Steel erectors, welders, riggers, crane operators",11,8,15,"$136k"],
+ ["General labour and site support","Labourers, traffic control, hoist and plant operators",10,10,15,""],
+ ["Concrete and civil","Concreters, formworkers, earthmoving operators",8,5,12,""],
+ ["Data cabling and low voltage","Data cablers, electronic equipment trades, security systems",6,5,10,"$128k"],
+ ["Finishes and other specialty","Roofing, cladding, plasterboard, painting",5,5,10,""],
+ ["Fire protection","Sprinkler fitters, gas suppression",3,3,5,""],
+ ["Controls, BMS and commissioning","Building and engineering technicians, BMS, commissioning",3,2,5,"$154k"]];
+const SEGS=[["Build-out (shell, electrical, plumbing)",6670],["Cooling systems",1090],["IT infrastructure (excl. GPUs)",540],["Planning and design",280],["Energy supply (substations, backup)",260],["Facilities management",230],["Engineering and procurement",60]];
+const SEMI="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",MAND="https://datacentres.org.au/wp-content/uploads/2026/08/2026-08_DCA-Mandala-The-Economic-Contribution-of-the-Data-Centre-Industry-in-Australia-digital.pdf",DII="https://digitalinfrastructureinstitute.org/how-data-centre-jobs-are-counted/";
+function jobsEstimate(pool){
+  const J=DATA.jobs_fit,uc=pool.filter(f=>f.status==="under_construction");let pub=0,np=0,est=0,mw=0;
+  uc.forEach(f=>{mw+=f.mw||0;if(f.jobs_c&&f.jobs_c.basis==="peak"){pub+=f.jobs_c.value;np++}else est+=f.mw?J.a*Math.pow(f.mw,J.b):J.median});
+  return {tot:pub+est,np,n:uc.length,mw};
+}
+const r2=x=>x>=1000?Math.round(x/1000)*1000:Math.round(x/10)*10;
+function renderJobs(pool){
+  const J=DATA.jobs_fit;if(!J){$("#jobs").hidden=true;return}
+  const E=jobsEstimate(pool),lo=r2(E.tot),hi=r2(E.mw*6);
+  $("#jtiles").innerHTML=`
+   <div class="jtile"><span class="k">This register's estimate</span><span class="n">~${fmtN(lo)}</span><span class="s">peak on-site workers across ${E.n} projects under construction, from planning documents</span></div>
+   <div class="jtile"><span class="k">US craft-hours benchmark</span><span class="n">~${fmtN(hi)}</span><span class="s">on site on average: ${fmtN(Math.round(E.mw))} MW under construction × ~6 per MW (SemiAnalysis)</span></div>
+   <div class="jtile"><span class="k">Industry forecast 2026–30</span><span class="n">18,930</span><span class="s">jobs supported, including supply chain, by building the next 2.3 GW (Mandala/DCA)</span></div>
+   <div class="jtile"><span class="k">Electricians</span><span class="n">~${fmtN(r2(lo*.34))}–${fmtN(r2(hi*.34))}</span><span class="s">about a third of on-site workers, the largest trade</span></div>`;
+  // trades
+  $("#jtrades").innerHTML=TRADES.map(([n,o,p,l,h,pay])=>`<div class="trow"><div class="tl">${n}<small>${o}</small></div><div class="ttrack" title="${p}% (range ${l}–${h}%)"><span class="tbar" style="width:${p/40*100}%"></span><span class="trng" style="left:${l/40*100}%;width:${(h-l)/40*100}%"></span></div><div class="tv">${p}%<small>~${fmtN(r2(lo*p/100))}${pay?` · ${pay}`:""}</small></div></div>`).join("");
+  // benchmarks
+  const B=[
+   ["This register",null,"Peak on-site workforce stated in planning documents (17 projects)",`${J.a} × MW<sup>${J.b}</sup>; ~280 at 50 MW, ~460 at 250 MW`,"5 (median, falls with size)"],
+   ["SemiAnalysis (2026)",SEMI,"On-site craft labour, US AI-era builds","~22,400 craft hours per MW (5k–35k across sites) ≈ 8 worker-years over ~15 months","~6 average, ~10 peak"],
+   ["Older rules of thumb",SEMI,"Construction jobs per MW, as cited by SemiAnalysis (which calls them out of date)","","1.5–3.5"],
+   ["Mandala for DCA (2026)",MAND,"Jobs supported to date, direct + supply chain, headcount not FTE","9,130 for the 1.6 GW built (4,190 direct)","5.7 (2.6 direct)"],
+   ["Mandala for DCA (2026)",MAND,"Jobs supported building the 2026–2030 pipeline","18,930 for 2.3 GW","8.2"],
+   ["Erilyan, in Mandala/DCA",MAND,"One contractor's next Melbourne and Sydney rollouts","3,500 workers, up to 2,000 electricians (57%)",""],
+   ["Operations, for contrast",DII,"Ongoing jobs once running","Firmus ~0.5 FTE per MW; 35–40 operators per 100 MW elsewhere","0.35–0.5"]];
+  $("#jbench").innerHTML=B.map(([s,u,m,f,pm])=>`<tr><td>${u?`<a href="${u}" target="_blank" rel="noopener">${s}</a>`:s}</td><td>${m}</td>${f?`<td data-l="Figure">${f}</td>`:"<td></td>"}${pm?`<td class="r" data-l="Per MW">${pm}</td>`:"<td></td>"}</tr>`).join("");
+  const tot=SEGS.reduce((a,s)=>a+s[1],0);
+  $("#jseg").innerHTML=SEGS.map(([n,v])=>`<tr><td>${n}</td><td class="r" data-l="Jobs">${fmtN(v)}</td><td class="r" data-l="Share">${Math.round(v/tot*100)}%</td></tr>`).join("")+`<tr><td><strong>Total</strong></td><td class="r"><strong>${fmtN(tot)}</strong></td><td class="r"></td></tr>`;
+  renderScatter();
+}
+function renderScatter(){
+  const J=DATA.jobs_fit,P=F.filter(f=>f.mw&&f.jobs_c&&f.jobs_c.basis==="peak"&&f.jobs_c.value);
+  const Wd=560,Hd=330,ml=60,mr=16,mt=14,mb=44,x0=Math.log10(10),x1=Math.log10(500),y0=Math.log10(50),y1=Math.log10(5000);
+  const X=v=>ml+(Math.log10(v)-x0)/(x1-x0)*(Wd-ml-mr),Y=v=>mt+(1-(Math.log10(v)-y0)/(y1-y0))*(Hd-mt-mb);
+  let s="";
+  [10,20,50,100,200,500].forEach(v=>{s+=`<line class="ax" x1="${X(v)}" x2="${X(v)}" y1="${mt}" y2="${Hd-mb}" opacity=".5"/><text class="tk" x="${X(v)}" y="${Hd-mb+16}" text-anchor="middle">${v}</text>`});
+  [50,100,200,500,1000,2000,5000].forEach(v=>{s+=`<line class="ax" x1="${ml}" x2="${Wd-mr}" y1="${Y(v)}" y2="${Y(v)}" opacity=".5"/><text class="tk" x="${ml-6}" y="${Y(v)+4}" text-anchor="end">${fmtN(v)}</text>`});
+  s+=`<text class="al" x="${(ml+Wd-mr)/2}" y="${Hd-6}" text-anchor="middle">Design MW (log scale)</text><text class="al" transform="translate(11 ${(mt+Hd-mb)/2}) rotate(-90)" text-anchor="middle">Peak workers (log)</text>`;
+  const line=(fn,cls)=>{let d="";for(let i=0;i<=40;i++){const m=Math.pow(10,x0+(x1-x0)*i/40),v=fn(m);if(v<50||v>5000)continue;d+=(d?"L":"M")+X(m).toFixed(1)+","+Y(v).toFixed(1)}return `<path class="${cls}" d="${d}"/>`};
+  s+=line(m=>10*m,"ref")+line(m=>J.a*Math.pow(m,J.b),"fit");
+  s+=`<text class="lab m" x="${X(330)}" y="${Y(10*330)-8}" text-anchor="end">US benchmark, 10 per MW at peak</text><text class="lab" x="${X(480)}" y="${Y(J.a*Math.pow(480,J.b))+20}" text-anchor="end">Planning-document fit</text>`;
+  s+=P.map(f=>`<circle data-id="${f.id}" cx="${X(f.mw).toFixed(1)}" cy="${Y(f.jobs_c.value).toFixed(1)}" r="6"/>`).join("");
+  $("#jsc").innerHTML=s;
+  $("#jscnote").innerHTML=`Each dot is a project whose planning documents state a peak construction workforce (${P.length} projects; several CDC Marsden Park buildings share one point). The solid line is the fit used for the estimate (workers = ${J.a} × MW<sup>${J.b}</sup>): doubling MW adds only about ${Math.round((Math.pow(2,J.b)-1)*100)}% more workers. Big campuses are built in phases, so planning documents state the workforce for one phase at a time. The dashed line is SemiAnalysis's US peak benchmark. Most Australian projects sit well below it, so the register's ~10,000 is probably at the low end.`;
+}
+let jt=null;
+document.addEventListener("mouseover",e=>{const c=e.target.closest("#jsc circle");if(!c){if(jt)jt.hidden=true;return}const f=F.find(x=>x.id===c.dataset.id);if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}const r=c.getBoundingClientRect();jt.innerHTML=`${esc(f.name)}<br>${fmtMW(f.mw)} MW · ${fmtN(f.jobs_c.value)} peak workers`;jt.style.left=(r.left+r.width/2)+"px";jt.style.top=r.top+"px";jt.hidden=false});
+document.addEventListener("click",e=>{const c=e.target.closest("#jsc circle");if(c)openDetail(c.dataset.id)});
+
 /* ---------- detail ---------- */
 function sup(n,f){return n&&f.sources.some(s=>s.n===n)?`<sup><a href="#src-${n}" data-src="${n}">[${n}]</a></sup>`:""}
 function jobsLine(j,f){
@@ -526,7 +664,7 @@ function renderCancels(){
 }
 function render(all=true){
   const list=sorted(F.filter(matches));
-  if(all){renderSummary();renderChips();renderCancels();renderBars()}
+  if(all){renderSummary();renderChips();renderCancels();renderBars();renderJobs(F.filter(f=>st.state==="ALL"||f.state===st.state))}
   renderTable(list);renderMap(list);
   $("#count").textContent=`${list.length} of ${F.length}`;
 }

@@ -1,0 +1,95 @@
+# Construction jobs: public estimates and trade breakdown
+
+Research note behind the "Construction jobs" section of the site
+(2026-12-15). Each source measures something different; the figures are not
+interchangeable.
+
+## 1. This register's own figures (planning documents)
+
+17 projects publish both a peak on-site construction workforce and a design
+MW. A log-log least-squares fit gives
+
+    peak on-site workforce ≈ 79 × MW^0.32      (n = 17)
+
+so workforce grows much more slowly than MW: about 280 at 50 MW, 460 at
+250 MW. The median is 4.9 peak workers per MW, falling with size. NEXTDC S4
+(250 MW, 1,800 peak) is the outlier at 7.2 per MW. `site/build.py` refits this
+on every build (`jobs_fit` in `site/data.json`). Applied to the 30 projects
+under construction (published peak where there is one), it gives about
+10,000 at peak. That is the figure on the summary tile.
+
+## 2. Public benchmarks
+
+| Source | Measure | Figure |
+|---|---|---|
+| SemiAnalysis, "Is the US running out of people to build datacenters?" (2026) | on-site craft labour, US AI-era multi-MW builds | ~22,400 craft hours per IT MW (5k–35k across benchmarked sites) ≈ 8 worker-years per MW over a ~15-month build: ~6 on site per MW on average, ~10 at peak |
+| SemiAnalysis (same piece) | older rules of thumb it calls obsolete | 1.5–3.5 construction jobs per MW |
+| Mandala for Data Centres Australia, "The Economic Contribution of the Data Centre Industry in Australia" (Aug 2026) | jobs supported (headcount incl. part-time, not FTE), direct + supply chain, input-output model | 9,130 jobs for the 1.6 GW built to date (4,190 direct, 4,940 indirect) ≈ 5.7 per MW (2.6 direct); 18,930 for the 2.3 GW pipeline 2026–2030 ≈ 8.2 per MW |
+| Erilyan (contractor), quoted in the Mandala report | workforce for next Melbourne and Sydney rollouts | 3,500 workers, up to 2,000 electricians (57%) |
+| Digital Infrastructure Institute, "How data centre jobs are counted" | ongoing operations, not construction | Firmus ~0.5 FTE per MW; 35–40 operators per 100 MW elsewhere |
+
+Applying SemiAnalysis's ~6 on site per MW on average to the ~3,400 MW
+under construction gives about 20,000. This register's planning-document
+curve gives about 10,000. A reasonable range for the on-site construction
+workforce at any one time is therefore 10,000–20,000. Projects do not all
+peak at once, so 10/MW × total MW overstates it.
+
+## 3. Where construction jobs sit in the supply chain (Mandala/DCA)
+
+Jobs supported by building the 1.6 GW to date (direct + indirect):
+
+| Segment | Jobs | Share |
+|---|---|---|
+| Build-out (shell, electrical, plumbing) | 6,670 | 73% |
+| Cooling systems | 1,090 | 12% |
+| IT infrastructure (excl. GPUs) | 540 | 6% |
+| Planning and design | 280 | 3% |
+| Energy supply (substations, backup) | 260 | 3% |
+| Facilities management | 230 | 3% |
+| Engineering and procurement | 60 | 1% |
+| **Total** | **9,130** | |
+
+## 4. Estimated breakdown of on-site construction jobs by trade
+
+No Australian source publishes a trade split. This estimate combines:
+
+- SemiAnalysis (2026): electrical trade ~40% of site hours (electricians
+  ~31% of workers at peak, the rest helpers and other electrical roles);
+  mechanical ~23%.
+- Cortex Construct, "How many workers does it take to build a data center?"
+  (Mar 2026), typical distribution of labour hours: electricians 30–40%,
+  mechanical 15–25%, ironworkers/structural 10–15%, general labour 10–15%,
+  concrete/civil 5–10%, low voltage/cabling 5–10%, fire protection 3–5%,
+  controls/BMS 2–5%, other specialty 5–10%.
+
+Central values are the Cortex midpoints rescaled to 100%, with electrical
+and mechanical moved slightly toward SemiAnalysis. Shares are of craft labour
+hours, which approximate shares of the average on-site workforce. They
+exclude management and supervision, design, and off-site manufacturing.
+
+| Trade group | Share (range) | Typical Australian occupations | Median pay (Mandala, JSA/ABS) |
+|---|---|---|---|
+| Electrical | 34% (30–40) | Electricians, apprentices, cable jointers | $114k |
+| Mechanical and cooling | 20% (15–25) | AC and refrigeration mechanics, mechanical services plumbers, pipefitters, sheet-metal workers | $109k–$128k |
+| Structural steel and precast | 11% (8–15) | Steel erectors, welders, riggers, crane operators, metal fitters | $136k (metal fitters) |
+| General labour and site support | 10% (10–15) | Labourers, traffic control, hoist and plant operators | |
+| Concrete and civil | 8% (5–12) | Concreters, formworkers, earthmoving operators | |
+| Data cabling and low voltage | 6% (5–10) | Data cablers, electronic equipment trades, security systems | $128k |
+| Finishes and other specialty | 5% (5–10) | Roofing, cladding, plasterboard, painting, glazing | |
+| Fire protection | 3% (3–5) | Sprinkler fitters, gas suppression | |
+| Controls, BMS and commissioning | 3% (2–5) | Building and engineering technicians, BMS integrators, commissioning agents | $154k |
+
+Workforce over a typical ~22-month build (Cortex): months 1–3 site work and
+foundations at 10–20% of peak (civil, concrete, labour); months 4–8
+structure and envelope at 30–50%; months 8–16 MEP rough-in at 80–100%
+(electrical and mechanical peak); months 16–22 trim and commissioning at
+60–80% then tapering.
+
+## Sources
+
+- SemiAnalysis (2026), Is the US running out of people to build datacenters? https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to
+- Mandala for Data Centres Australia (Aug 2026), The Economic Contribution of the Data Centre Industry in Australia. https://datacentres.org.au/wp-content/uploads/2026/08/2026-08_DCA-Mandala-The-Economic-Contribution-of-the-Data-Centre-Industry-in-Australia-digital.pdf
+- Cortex Construct (Mar 2026), How many workers does it take to build a data center? https://www.cortexconstruct.com/blog/how-many-workers-to-build-data-center
+- Cortex Construct, Skilled trades for data center construction. https://www.cortexconstruct.com/trades
+- Digital Infrastructure Institute, How data centre jobs are counted. https://digitalinfrastructureinstitute.org/how-data-centre-jobs-are-counted/
+- ZRG Partners (Jul 2026), The data center talent supply chain (cost shares: electrical 40–45%, mechanical ~20%, via Dgtl Infra). https://www.zrgpartners.com/insights/the-data-center-talent-supply-chain
