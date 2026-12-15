@@ -37,6 +37,13 @@ def jobs(obj):
     return {k: obj.get(k) for k in ("value", "basis", "scope", "note", "source")}
 
 
+def est(obj):
+    """Estimated IT MW (only used where no published IT figure exists)."""
+    if not isinstance(obj, dict) or obj.get("value") is None:
+        return None
+    return {k: obj.get(k) for k in ("value", "low", "high", "method", "note")}
+
+
 def date(obj):
     if not isinstance(obj, dict):
         return None
@@ -91,6 +98,7 @@ def main():
             "geo_note": vn(loc.get("lat")),
             "mw": num(v(d.get("mw_it"))) if d else num(row["mw_it"]),
             "mw_note": vn(d.get("mw_it")),
+            "mw_est": est(d.get("mw_it_estimate")),
             "mw_grid": num(v(d.get("mw_grid"))),
             "mw_grid_note": vn(d.get("mw_grid")),
             "cost": num(v(d.get("cost_aud_m"))),
@@ -130,6 +138,8 @@ def main():
                 "name": row["name"], "operator": row["operator"],
                 "state": row["state"], "suburb": row["suburb"],
                 "mw": num(row["mw_it"]),
+                "mw_est": ({"value": num(row.get("mw_it_est")), "note": row.get("mw_est_note") or ""}
+                           if num(row.get("mw_it_est")) is not None else None),
                 "stage": row["stage_reached"], "outcome": row["outcome"],
                 "date": row["date"] or None, "reason": row["reason"],
                 "sources": [u for u in row["sources"].split(";") if u.strip()],
