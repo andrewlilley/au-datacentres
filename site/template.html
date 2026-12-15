@@ -77,6 +77,8 @@ select{font:14px var(--f-body);padding:8px 10px;border:1px solid var(--line);bac
 .pt{stroke:var(--surface);stroke-width:1;cursor:pointer;fill-opacity:.85;vector-effect:non-scaling-stroke}
 .pt.operational{fill:var(--op)}.pt.under_construction{fill:var(--uc)}.pt.approved{fill:var(--ap)}.pt.withdrawn{fill:var(--wd)}.pt.lodged,.pt.announced{fill:var(--surface);fill-opacity:.55;stroke-width:1.8}.pt.lodged{stroke:var(--lg)}.pt.announced{stroke:var(--an);stroke-dasharray:3 2}
 .pt:hover,.pt.sel{stroke:var(--ink);stroke-width:2.4;fill-opacity:1;stroke-dasharray:none}
+.sub{fill:none;stroke:var(--land-edge);stroke-width:.6;vector-effect:non-scaling-stroke;opacity:.75}
+.sublab{font:500 10px var(--f-body);fill:var(--muted);paint-order:stroke;stroke:var(--land);stroke-width:3px;stroke-linejoin:round}
 .city{font:500 11px var(--f-disp);letter-spacing:.06em;text-transform:uppercase;fill:var(--faint)}
 .mapbar{display:flex;flex-wrap:wrap;gap:6px;padding:8px;border-top:1px solid var(--line);align-items:center}
 .mapbar button{font:500 13px var(--f-body);padding:6px 10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:4px;cursor:pointer}
@@ -236,7 +238,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
   </section>
 
   <footer class="foot">
-    <div><h4>Jobs</h4><p>The summary tile estimates the peak construction workforce across projects under construction: the published peak figure where there is one, otherwise jobs = a × MW<sup>b</sup>, fitted to the projects that publish both (hover the tile for the current values). It is a rough estimate. Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
+    <div><h4>Map</h4><p>Zoomed-in coastline and suburb boundaries: Australian Bureau of Statistics, ASGS Edition 3 Suburbs and Localities 2021 (CC BY 4.0), simplified to about 60–100 m.</p></div><div><h4>Jobs</h4><p>The summary tile estimates the peak construction workforce across projects under construction: the published peak figure where there is one, otherwise jobs = a × MW<sup>b</sup>, fitted to the projects that publish both (hover the tile for the current values). It is a rough estimate. Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
     <div><h4>Scope</h4><p>One row per building or phase. Completed facilities from 1 January 2016. <em>Lodged</em> means a planning application or SEARs request is in the system but undetermined; <em>announced</em> means a public announcement or land acquisition with no application found. Status reflects the latest source found.</p></div>
     <div><h4>Estimates</h4><p>Where no IT capacity is published, the register shows an estimate in italics marked <em>est.</em>. Estimates count towards totals and charts, which always say how much is estimated. In order of preference: a published campus IT figure split across its buildings; published total power or maximum demand divided by 1.43 (the median ratio of total power to IT load across 23 projects here that publish both); or full development cost divided by A$13.2m per MW (the median across 23 recent builds here). Each estimate gives its method, inputs and range in the facility record.</p></div>
     <div><h4>Data</h4><p>Source data, per-facility records and method: <a href="https://github.com/andrewlilley/au-datacentres">github.com/andrewlilley/au-datacentres</a>. Coastline from Natural Earth (public domain). Locations are geocoded address points, not building footprints.</p></div>
@@ -362,7 +364,7 @@ function makeProj(b){
   let w=(lo1-lo0)*kx,h=la1-la0;
   if(w/h>W/H){const nh=w*H/W,d=(nh-h)/2;la0-=d;la1+=d;h=nh}else{const nw=h*W/H,d=(nw-w)/2/kx;lo0-=d;lo1+=d;w=nw}
   const s=W/w;
-  return {x:lo=>(lo-lo0)*kx*s,y:la=>(la1-la)*s,s};
+  return {x:lo=>(lo-lo0)*kx*s,y:la=>(la1-la)*s,s,b:[la0,la1,lo0,lo1]};
 }
 function fitBounds(list){
   const p=list.filter(f=>f.lat!=null&&f.lon!=null);
@@ -372,17 +374,60 @@ function fitBounds(list){
   return [la0-pad,la1+pad,lo0-pad,lo1+pad];
 }
 const CITIES=[["Sydney",-33.87,151.21],["Melbourne",-37.81,144.96],["Brisbane",-27.47,153.03],["Perth",-31.95,115.86],["Adelaide",-34.93,138.6],["Canberra",-35.28,149.13],["Hobart",-42.88,147.33],["Darwin",-12.46,130.84],["Launceston",-41.44,147.14]];
+/* Zoomed-in layer (site/detail.json): detailed coast, suburb boundaries and
+   suburb label points from ABS Suburbs and Localities 2021. Fetched on first zoom. */
+let DETAIL=null,detailState="idle",lastList=[];
+function decodeLines(arr){
+  return arr.map(a=>{const n=a.length/2,xs=new Float64Array(n),ys=new Float64Array(n);let x=0,y=0,x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+    for(let i=0;i<n;i++){x+=a[2*i];y+=a[2*i+1];const X=x/1e4,Y=y/1e4;xs[i]=X;ys[i]=Y;if(X<x0)x0=X;if(X>x1)x1=X;if(Y<y0)y0=Y;if(Y>y1)y1=Y}
+    return {xs,ys,bb:[x0,x1,y0,y1]};});
+}
+function loadDetail(){
+  if(detailState!=="idle")return;detailState="loading";
+  fetch("detail.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+    DETAIL={land:decodeLines(d.land),lines:decodeLines(d.lines),labels:d.labels};detailState="ready";renderMap(lastList);
+  }).catch(()=>{detailState="failed"});
+}
+function pathOf(rs,b,close){
+  const [la0,la1,lo0,lo1]=b,mx=(lo1-lo0)*.05,my=(la1-la0)*.05;let s="";
+  for(const r of rs){const q=r.bb;if(q[1]<lo0-mx||q[0]>lo1+mx||q[3]<la0-my||q[2]>la1+my)continue;
+    s+="M";for(let i=0;i<r.xs.length;i++)s+=(i?"L":"")+proj.x(r.xs[i]).toFixed(1)+","+proj.y(r.ys[i]).toFixed(1);if(close)s+="Z";}
+  return s;
+}
 function renderMap(list){
+  lastList=list;
   const b=st.view==="fit"?fitBounds(list):VIEWS[st.view];
   proj=makeProj(b);
   const svg=$("#svg");svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-  const land=COAST.map(r=>"M"+r.map(([lo,la])=>proj.x(lo).toFixed(1)+","+proj.y(la).toFixed(1)).join("L")+"Z").join("");
+  const span=proj.b[3]-proj.b[2];          // longitude span on screen
+  const wantDetail=st.view!=="au"&&span<8;
+  if(wantDetail&&detailState==="idle")loadDetail();
+  const det=wantDetail&&DETAIL;
+  const land=det?pathOf(DETAIL.land,proj.b,true):COAST.map(r=>"M"+r.map(([lo,la])=>proj.x(lo).toFixed(1)+","+proj.y(la).toFixed(1)).join("L")+"Z").join("");
+  const subs=det&&span<3.5?`<path class="sub" d="${pathOf(DETAIL.lines,proj.b,false)}"/>`:"";
   const k=W/Math.max(280,svg.clientWidth||600);  // viewBox units per screen px
   const zoomed=st.view!=="au";
   const pts=list.filter(f=>f.lat!=null&&f.lon!=null).sort((a,b)=>(b.mw||0)-(a.mw||0));
-  const cities=CITIES.map(([n,la,lo])=>{const x=proj.x(lo),y=proj.y(la);return x>20&&x<W-60&&y>14&&y<H-6?`<text class="city" style="font-size:${(10.5*k).toFixed(1)}px" x="${(x+9*k).toFixed(0)}" y="${(y+14*k).toFixed(0)}">${n}</text>`:""}).join("");
-  svg.innerHTML=`<path class="land" d="${land}"/>${cities}`+pts.map(f=>{
-    const r=(2.5+Math.sqrt(mwOf(f)||4)*(zoomed?.55:.38))*k;
+  const dotR=f=>(2.5+Math.sqrt(mwOf(f)||4)*(zoomed?.55:.38))*k;
+  const boxes=pts.map(f=>{const r=dotR(f),x=proj.x(f.lon),y=proj.y(f.lat);return [x-r,y+r,2*r,2*r]});
+  const fits=(x,y,w,h)=>{if(x<4||x+w>W-4||y-h<4||y>H-4)return false;if(boxes.some(q=>x<q[0]+q[2]&&x+w>q[0]&&y-h<q[1]&&y>q[1]-q[3]))return false;boxes.push([x,y,w,h]);return true};
+  const cities=CITIES.map(([n,la,lo])=>{const x=proj.x(lo),y=proj.y(la);return x>20&&x<W-60&&y>14&&y<H-6?(boxes.push([x+9*k,y+14*k,n.length*8*k,12*k]),`<text class="city" style="font-size:${(10.5*k).toFixed(1)}px" x="${(x+9*k).toFixed(0)}" y="${(y+14*k).toFixed(0)}">${n}</text>`):""}).join("");
+  // suburb names: the suburbs that hold the facilities on screen, biggest first, skipping overlaps
+  let labs="";
+  if(det&&span<2.5){
+    const seen=new Set(),fs=10*k;
+    for(const f of pts){
+      const nm=(f.suburb||"").split(/[\/(,]/)[0].trim();if(!nm||seen.has(nm.toLowerCase()))continue;seen.add(nm.toLowerCase());
+      let best=null,bd=.09;
+      for(const L of DETAIL.labels){if(L[0].toLowerCase()!==nm.toLowerCase())continue;const d=Math.hypot(L[1]-f.lon,L[2]-f.lat);if(d<bd){bd=d;best=L}}
+      const w=nm.length*fs*.58,cx=proj.x(f.lon),cy=proj.y(f.lat),r=dotR(f)+3*k;
+      const cand=[];if(best)cand.push([proj.x(best[1]),proj.y(best[2])+fs*.35]);
+      cand.push([cx,cy+r+fs],[cx,cy-r-2*k],[cx+r+w/2,cy+fs*.35],[cx-r-w/2,cy+fs*.35]);
+      for(const [lx,ly] of cand){if(fits(lx-w/2,ly,w,fs)){labs+=`<text class="sublab" style="font-size:${fs.toFixed(1)}px;stroke-width:${(3*k).toFixed(1)}px" x="${lx.toFixed(0)}" y="${ly.toFixed(0)}" text-anchor="middle">${esc(nm)}</text>`;break}}
+    }
+  }
+  svg.innerHTML=`<path class="land" d="${land}"/>${subs}${labs}${cities}`+pts.map(f=>{
+    const r=dotR(f);
     return `<circle class="pt ${f.status}${st.sel===f.id?" sel":""}" data-id="${f.id}" cx="${proj.x(f.lon).toFixed(1)}" cy="${proj.y(f.lat).toFixed(1)}" r="${r.toFixed(1)}"><title>${esc(f.name)}</title></circle>`;
   }).join("");
   document.querySelectorAll("#mapbar button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===st.view));
