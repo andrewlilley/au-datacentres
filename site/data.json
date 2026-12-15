@@ -20357,6 +20357,71 @@
      "desc": "DCD, Insite DC files for four-building data center campus outside Melbourne — accessed 2026-12-15 — supports: operator, address"
     }
    ]
+  },
+  {
+   "id": "google-christmas-island",
+   "name": "Google Christmas Island data hub",
+   "operator": "Google",
+   "state": "EXT",
+   "suburb": "Christmas Island",
+   "status": "announced",
+   "address": "",
+   "postcode": "6798",
+   "lat": -10.4217,
+   "lon": 105.6791,
+   "geo_note": "APPROXIMATE: Flying Fish Cove settlement centroid; site not published",
+   "mw": null,
+   "mw_note": "",
+   "mw_grid": 7.0,
+   "mw_grid_note": "energy supply requested for a 7 MW data centre; IT vs total not stated",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Google",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "7 MW is an energy request; IT MW may be < 5",
+   "paused": "",
+   "questions": [
+    "discovery record only (sweep 2026-12-15)",
+    "scope: 7 MW is an energy request; IT load may be below the 5 MW floor"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://thenightly.com.au/politics/australia/remote-christmas-island-in-wa-tipped-to-host-googles-connectivity-hub-in-transformational-tech-project--c-20754802",
+     "desc": "The Nightly, Remote Christmas Island tipped to host Google's connectivity hub (Mar 2026) — accessed 2026-12-15 — supports: still in planning; Shire assessing"
+    },
+    {
+     "n": 2,
+     "url": "https://www.khaleejtimes.com/business/tech/google-planning-powerful-ai-data-centre-on-tiny-australian-indian-ocean-outpost",
+     "desc": "Khaleej Times (Reuters), Google planning AI data centre on Australian Indian Ocean outpost (Nov 2025) — accessed 2026-12-15 — supports: Department of Infrastructure confirmed proposal; 7 MW energy supply request; subsea cable to Darwin"
+    }
+   ]
   }
  ],
  "cancellations": [

@@ -1,7 +1,7 @@
 # Master list schema (list/master.csv)
 
 Scope
-- Australian data centre facilities, >= 5 MW IT capacity (design/ultimate for that building or phase).
+- Australian data centre facilities (states, mainland territories and external territories), >= 5 MW IT capacity (design/ultimate for that building or phase).
 - One row per building or phase (e.g. NextDC S1, S2, S3 are separate rows).
 - Status in scope:
   - `operational` — completed/commissioned on or after 2016-01-01 (cutoff moved from 2018-09-01 on 2026-09-27)
@@ -19,7 +19,7 @@ Columns (candidate files use the same columns)
 | id | slug: `operator-sitecode`, lowercase, hyphens, e.g. `nextdc-s3`, `airtrunk-syd1-phase2` |
 | name | public facility name |
 | operator | owner/operator brand |
-| state | NSW, VIC, QLD, WA, SA, TAS, ACT, NT |
+| state | NSW, VIC, QLD, WA, SA, TAS, ACT, NT, or EXT for external territories (Christmas Island, Cocos (Keeling) Islands, Norfolk Island; in scope from 2026-12-15) |
 | suburb | |
 | address | street address if public |
 | status | operational / under_construction / approved / lodged / announced / withdrawn |

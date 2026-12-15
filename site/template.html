@@ -246,7 +246,8 @@ const F=DATA.facilities;
 const STATUS=[["operational","Operational"],["under_construction","Under construction"],["approved","Approved"],["lodged","Lodged"],["announced","Announced"],["withdrawn","Withdrawn"]];
 const CORE=new Set(["operational","under_construction","approved"]);
 const SLABEL=Object.fromEntries(STATUS);
-const STATES=["NSW","VIC","QLD","WA","SA","TAS","ACT","NT"];
+const STATES=["NSW","VIC","QLD","WA","SA","TAS","ACT","NT","EXT"];
+const STATE_LABEL={EXT:"External territories"};
 const BASIS={peak:"peak",average:"avg",fte_years:"FTE-yrs",total_headcount:"total",ongoing_headcount:"",unstated:"n/s"};
 const VIEWS={au:[-44,-9.5,112,154.5],syd:[-34.15,-33.65,150.55,151.3],mel:[-38.05,-37.55,144.55,145.25]};
 const st={q:"",status:new Set(["operational","under_construction","approved"]),state:"ALL",sort:{k:"mw",d:-1},sel:null,view:"au"};
@@ -447,7 +448,7 @@ function render(all=true){
   $("#count").textContent=`${list.length} of ${F.length}`;
 }
 $("#built").innerHTML=`Data built ${esc(DATA.built)}<br>${F.length} records`;
-$("#state").innerHTML=`<option value="ALL">All states</option>`+STATES.filter(s=>F.some(f=>f.state===s)).map(s=>`<option>${s}</option>`).join("");
+$("#state").innerHTML=`<option value="ALL">All states</option>`+STATES.filter(s=>F.some(f=>f.state===s)).map(s=>`<option value="${s}">${STATE_LABEL[s]||s}</option>`).join("");
 $("#q").addEventListener("input",e=>{st.q=e.target.value.trim();render(false)});
 $("#state").addEventListener("change",e=>{st.state=e.target.value;st.view=st.state==="ALL"?"au":"fit";render()});
 $("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=b.dataset.s;st.status.has(s)?st.status.delete(s):st.status.add(s);render()});
