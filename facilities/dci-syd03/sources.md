@@ -21,3 +21,4 @@ Note: sources 1-8 were first recorded from WebSearch snippets when direct fetche
 ## Refresh pass 2026-11-18
 
 16. https://www.linesight.com/projects/supporting-delivery-of-dcis-64mw-syd02-hyperscale-data-centre-in-sydney/ - accessed 2026-11-18 - Linesight project page (undated; fetched): '64MW SYD02', '30,000 sqm across 5 storeys'; 'Early works on the main building commenced in 2025, with main construction scheduled to begin in mid-2026 and completion expected in early 2028'.
+17. ESD Energy & GHG Assessment Report, DCI SYD02, 90 Peter Brock Drive, Eastern Creek (Mod 2 Appendix J, SSD-21342738-Mod-2, lodged Jan 2026) — https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-21342738-MOD-2%2120260120T003952.053+GMT — accessed 2026-12-15 — supports: it MW figure

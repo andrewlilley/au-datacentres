@@ -38,9 +38,10 @@
     "note": "SSD applicant NineZero DC Sub TC I Pty Ltd (source 1); NineZero DC entities are DCI/Brookfield (source 5)"
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": "planning documents state power consumption only (see mw_grid); no IT figure. Listings' ~36 MW relates to the superseded 2020 Council-approved SYD02 design. Linesight (source 16) describes 'DCI's 64MW SYD02 hyperscale data centre', '30,000 sqm across 5 storeys'; not stated whether IT or total"
+    "value": 63,
+    "basis": "it",
+    "source": 17,
+    "note": "ESD Energy & GHG report (Mod 2, App J, SSD-21342738-Mod-2): \"a revised data centre design of 63MW IT capacity\"; halls 4x4.5 + 4x9 + 2x4.5 MW. Approved original design was 32 MW IT. Planning documents call the building SYD02 (90 Peter Brock Dr); staging 9 MW Q3 2027 + 54 MW Q4 2027"
   },
   "mw_grid": {
     "value": 63,

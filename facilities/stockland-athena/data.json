@@ -38,9 +38,10 @@
     "note": "applicant/owner. Operator/tenant is AWS: the approved operational complaints procedure is titled 'AWS Stockland Complaints Management Procedure' (Nov 2023) and routes complaints to Amazon (source 11)"
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": "IT MW not stated in planning documents. AECOM operational noise compliance report (Sep 2025): 'the cooling load capacity of the Data Centre is 32 MW' (measured cooling load 7.6-8.5 MW at 50% floor occupancy); 18 x 2.4MW + 1 x 0.6MW back-up generators approved. Clearly >= 5 MW"
+    "value": 32,
+    "basis": "derived",
+    "source": 14,
+    "note": "AECOM GHG report (EIS App M, SSD-10467): at full load \"311,315 MWh per annum, of which 280,320 MWh is attributed to IT equipment\"; 280,320 MWh / 8,760 h = 32.0 MW IT. Matches the 32 MW cooling load capacity (AECOM noise report)"
   },
   "mw_grid": {
     "value": null,

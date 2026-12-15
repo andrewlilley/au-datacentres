@@ -213,3 +213,13 @@ stack-mel03,sweep-2026-12,,new (discovery),2026-12-15
 dci-poplars,sweep-2026-12,,new (discovery; was excluded as DCI Canberra 01),2026-12-15
 dcg-lucca-road,sweep-2026-12,,new (discovery),2026-12-15
 insite-tarneit,sweep-2026-12,,new (discovery),2026-12-15
+microsoft-kemps-creek-b1,mw-sweep-2026-12,mw_it,mw_it 96 IT (Arup EIS App 22),2026-12-15
+microsoft-kemps-creek-b2,mw-sweep-2026-12,mw_it,mw_it 48 IT; previous 96 misattributed,2026-12-15
+dci-syd03,mw-sweep-2026-12,mw_it,mw_it 63 IT (Mod 2 ESD report),2026-12-15
+stockland-athena,mw-sweep-2026-12,mw_it,mw_it 32 derived from IT energy,2026-12-15
+hyperdc-mbl1,mw-sweep-2026-12,mw_it,mw_it 480 IT,2026-12-15
+energynorth-project-ares,mw-sweep-2026-12,mw_it,mw_it 1000 IT,2026-12-15
+firmus-tailem-bend,mw-sweep-2026-12,mw_it,mw_it 1000 IT (basis inferred),2026-12-15
+firmus-port-augusta,mw-sweep-2026-12,mw_it,mw_it 1300 IT (basis inferred),2026-12-15
+resetdata-ai-f1,mw-sweep-2026-12,mw_it,1.1 MW total: below 5 MW floor,2026-12-15
+(32 rows),mw-sweep-2026-12,mw_it estimate,see mw_basis=estimate in master.csv,2026-12-15

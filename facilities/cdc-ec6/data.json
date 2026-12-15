@@ -36,10 +36,13 @@
     "source": 2
   },
   "mw_it": {
-    "value": null,
+    "value": 54,
+    "basis": "estimate",
+    "low": null,
+    "high": null,
+    "method": "campus figure split",
     "source": null,
-    "note": "EC5+EC6 combined 108 MW ('add another 108 megawatts of capacity', ARN/IT Brief Dec 2022, verified, source 2). Per-building split not stated. ITK lists 79 MW each (per master.csv, not re-verified). The Mod-2 GHG assessment gives 'Maximum site capacity for modified business scenario 220 MW' for the whole six-building campus (source 25).",
-    "basis": "headline"
+    "note": "ESTIMATE, not a published figure. Same as cdc-ec5: 108 MW IT combined, split evenly; 79 MW per building is reportedly nameplate MVA."
   },
   "mw_grid": {
     "value": null,
@@ -127,7 +130,8 @@
     "mw_it per building not stated (108 MW combined with EC5; ITK 79 MW each)",
     "cost is a combined EC5+EC6 figure; jobs figures are SSD-10330 totals for Buildings 4-6",
     "construction start date not confirmed",
-    "status: operational on CDC website ('six operational data centres') plus Infratil Jun-2026 quarter ('became operational at the Eastern Creek' campus); exact completion date per building not published"
+    "status: operational on CDC website ('six operational data centres') plus Infratil Jun-2026 quarter ('became operational at the Eastern Creek' campus); exact completion date per building not published",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
   ],
   "last_checked": "2026-11-18"
 }

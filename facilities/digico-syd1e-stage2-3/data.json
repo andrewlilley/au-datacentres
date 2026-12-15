@@ -38,9 +38,13 @@
     "note": "developed by Global Switch; campus sold to HMC Capital / DigiCo in 2024"
   },
   "mw_it": {
-    "value": null,
+    "value": 13.5,
+    "basis": "estimate",
+    "low": 12.9,
+    "high": 14.7,
+    "method": "campus figure split",
     "source": null,
-    "note": "Stage 2/3 IT MW not found. Icon (source 8) gives a 'total I.T. electrical load of 21.375MW' for the six-storey East building ('delivered over three separate stages'); Stage 1 share unknown. Stages 2-3 added 18,894 m2 of the East building's 31,226 m2 (source 1). Campus total 83 MVA utility (source 2)."
+    "note": "ESTIMATE, not a published figure. Icon gives the whole SYD1 East building a \"total I.T. electrical load of 21.375MW\"; Stages 2-3 added 18,894 of 31,226 m2 (12.9 MW pro rata). iTnews: ~22 MW contractable, Stage One \"about a third\" (so stages 2-3 ~14.7 MW)."
   },
   "mw_grid": {
     "value": null,
@@ -113,6 +117,7 @@
   "open_questions": [
     "IT MW for stages 2-3 not found (East building total 21.375 MW IT per Icon; stages 2-3 = 18,894 of 31,226 m2)",
     "completion: Hutchies says 2017; EIS heritage section says remaining portion completed 2020",
-    "planning determining authority inferred from Part 3A reference MP08_0222"
+    "planning determining authority inferred from Part 3A reference MP08_0222",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
   ]
 }

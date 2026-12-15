@@ -37,10 +37,10 @@
     "note": "SSD applicant was Arup Pty Ltd on behalf of the end user (Microsoft asset numbers SYD05, SYD06, SYD07)"
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": "per-building IT MW not stated. Assessment Report (source 2) gives 'two data storage buildings with an operational capacity of 190 Megawatts (MW)' for the whole campus (total, not IT, and not split per building); 60 x 3MW data-hall generators. Press figure ~96MW initial (source 7) unverified",
-    "basis": "headline"
+    "value": 48,
+    "basis": "it",
+    "source": 10,
+    "note": "Same Arup assessment: Building 2 is SYD07, the third 48 MW IT data centre (\"future build\"). Previous 96 MW headline (operators file) appears misattributed: the planning documents put 96 MW in Building 1. 2021 design figures; SYD07 may since have been redesigned"
   },
   "mw_grid": {
     "value": null,

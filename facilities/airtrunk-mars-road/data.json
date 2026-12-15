@@ -38,10 +38,10 @@
     "note": "SEARs request lodged by Willowtree Planning (source 2); local news and Lane Cove Council describe it as an AirTrunk precinct extension (source 3)"
   },
   "mw_it": {
-    "value": null,
+    "value": 140,
+    "basis": "headline",
     "source": null,
-    "note": "",
-    "basis": "headline"
+    "note": "\"140-megawatt data centre\" (NSW planning portal, SSD-108835458); IT vs total not stated"
   },
   "mw_grid": {
     "value": 140,

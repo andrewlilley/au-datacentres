@@ -2850,10 +2850,14 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
-   "mw": null,
-   "mw_note": "EC5+EC6 combined 108 MW ('add another 108 megawatts of capacity', ARN/IT Brief Dec 2022, verified, source 2). Per-building split not stated. ITK lists 79 MW each (per master.csv, not re-verified). The Mod-2 GHG assessment gives 'Maximum site capacity for modified business scenario 220 MW' for the whole six-building campus (source 25).",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 54.0,
+   "mw_note": "ESTIMATE, not a published figure. CDC discloses EC5 + EC6 together as 108 MW IT load (ITK); split evenly. The 79 MW per building previously listed (headline, operators file) is described by ITK as nameplate/connected MVA, not IT.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "EIS: additional demand for Buildings 4, 5 and 6 'approximately 100MVA' combined (source 18), pre-Mod-1.",
    "cost": 1000.0,
@@ -2919,7 +2923,8 @@
     "mw_it per building not stated (108 MW combined with EC6; ITK 79 MW each)",
     "cost is a combined EC5+EC6 figure; jobs figures are SSD-10330 totals for Buildings 4-6",
     "construction start date not confirmed",
-    "status: operational on CDC website ('six operational data centres') plus Infratil Jun-2026 quarter ('became operational at the Eastern Creek' campus); exact completion date per building not published"
+    "status: operational on CDC website ('six operational data centres') plus Infratil Jun-2026 quarter ('became operational at the Eastern Creek' campus); exact completion date per building not published",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -3087,10 +3092,14 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
-   "mw": null,
-   "mw_note": "EC5+EC6 combined 108 MW ('add another 108 megawatts of capacity', ARN/IT Brief Dec 2022, verified, source 2). Per-building split not stated. ITK lists 79 MW each (per master.csv, not re-verified). The Mod-2 GHG assessment gives 'Maximum site capacity for modified business scenario 220 MW' for the whole six-building campus (source 25).",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 54.0,
+   "mw_note": "ESTIMATE, not a published figure. Same as cdc-ec5: 108 MW IT combined, split evenly; 79 MW per building is reportedly nameplate MVA.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "EIS: additional demand for Buildings 4, 5 and 6 'approximately 100MVA' combined (source 18), pre-Mod-1.",
    "cost": 1000.0,
@@ -3156,7 +3165,8 @@
     "mw_it per building not stated (108 MW combined with EC5; ITK 79 MW each)",
     "cost is a combined EC5+EC6 figure; jobs figures are SSD-10330 totals for Buildings 4-6",
     "construction start date not confirmed",
-    "status: operational on CDC website ('six operational data centres') plus Infratil Jun-2026 quarter ('became operational at the Eastern Creek' campus); exact completion date per building not published"
+    "status: operational on CDC website ('six operational data centres') plus Infratil Jun-2026 quarter ('became operational at the Eastern Creek' campus); exact completion date per building not published",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -5235,9 +5245,9 @@
    "lat": -33.80506,
    "lon": 150.88637,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 90 PETER BROCK DRIVE EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
-   "mw": null,
-   "mw_note": "planning documents state power consumption only (see mw_grid); no IT figure. Listings' ~36 MW relates to the superseded 2020 Council-approved SYD02 design. Linesight (source 16) describes 'DCI's 64MW SYD02 hyperscale data centre', '30,000 sqm across 5 storeys'; not stated whether IT or total",
-   "mw_basis": null,
+   "mw": 63.0,
+   "mw_note": "ESD Energy & GHG report (Mod 2, App J, SSD-21342738-Mod-2): \"a revised data centre design of 63MW IT capacity\"; halls 4x4.5 + 4x9 + 2x4.5 MW. Approved original design was 32 MW IT. Planning documents call the building SYD02 (90 Peter Brock Dr); staging 9 MW Q3 2027 + 54 MW Q4 2027",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": 63.0,
    "mw_grid_note": "power consumption of the expansion: 32 MW as approved 1 Sep 2023 (AR, source 10: existing 7.2 MW + 32 MW = 39.2 MW site total), increased to 63 MW by Mod 2 (determined 5 Aug 2026) via 'greater rack densities within the approved SYD02 building'; portal describes Mod 2 as overall power consumption 70.2 MW (site total incl. SYD01)",
@@ -5385,6 +5395,11 @@
      "n": 16,
      "url": "https://www.linesight.com/projects/supporting-delivery-of-dcis-64mw-syd02-hyperscale-data-centre-in-sydney/",
      "desc": "accessed 2026-11-18 - Linesight project page (undated; fetched): '64MW SYD02', '30,000 sqm across 5 storeys'; 'Early works on the main building commenced in 2025, with main construction scheduled to begin in mid-2026 and completion expected in early 2028'."
+    },
+    {
+     "n": 17,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-21342738-MOD-2%2120260120T003952.053+GMT",
+     "desc": "ESD Energy & GHG Assessment Report, DCI SYD02, 90 Peter Brock Drive, Eastern Creek (Mod 2 Appendix J, SSD-21342738-Mod-2, lodged Jan 2026) — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -6881,9 +6896,9 @@
    "lat": -33.83591,
    "lon": 150.77442,
    "geo_note": "centroid of Lot 2 DP 1293204 (NSW cadastre), the lot containing the 769 Mamre Rd address point on the west side of Mamre Rd; matches Assessment Report (The Yards fronts Mamre Rd on its east and adjoins South Creek to the west; site = southernmost Lot 2). The 706-752 Mamre Rd address point (-33.83458,150.78671) falls in Lot 10 DP 1280592 on the east side and was rejected. Campus-level, not building-specific",
-   "mw": null,
-   "mw_note": "per-building IT MW not stated. Assessment Report (source 2) gives 'two data storage buildings with an operational capacity of 190 Megawatts (MW)' for the whole campus (total, not IT, and not split per building); 60 x 3MW data-hall generators. Press figure ~96MW initial (source 7) unverified",
-   "mw_basis": null,
+   "mw": 96.0,
+   "mw_note": "Arup Services Infrastructure Assessment (EIS App 22, SSD-10101987): \"three data centres for a total of (3 x 48MW) 144MW capacity\"; Table 5 \"IT Load 144 MW; Total Load 187 MW; PUE 1.3\". EIS places SYD05 and SYD06 in the northern-most building (this row), so 2 x 48 MW IT. 2021 design figures. Replaces the 190 MW campus \"operational capacity\" reading",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "campus total 190MW 'operational capacity' (source 2) - not split per building",
@@ -6988,6 +7003,11 @@
      "n": 9,
      "url": "https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Cadastre/MapServer/9",
      "desc": "NSW Spatial Services - NSW Cadastre MapServer layer 9 (lot 2//DP1293204 polygon, centroid) and Address_Location service (769 and 706-752 Mamre Road address points). ; https://maps.six.nsw.gov.au/services/public/Address_Location - queried 2026-09-27. Supports: lat/lon, current lot description."
+    },
+    {
+     "n": 10,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10101987%2120210914T054855.091+GMT",
+     "desc": "Arup, Services Infrastructure Assessment (EIS Appendix 22, SSD-10101987, Sep 2021), s2.2.2 and Table 5; building mapping from EIS s3.2 (SSD-10101987, Sep 2021) — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -7003,9 +7023,9 @@
    "lat": -33.83591,
    "lon": 150.77442,
    "geo_note": "centroid of Lot 2 DP 1293204 (NSW cadastre), the lot containing the 769 Mamre Rd address point on the west side of Mamre Rd; matches Assessment Report (The Yards fronts Mamre Rd on its east and adjoins South Creek to the west; site = southernmost Lot 2). The 706-752 Mamre Rd address point (-33.83458,150.78671) falls in Lot 10 DP 1280592 on the east side and was rejected. Campus-level, not building-specific",
-   "mw": null,
-   "mw_note": "per-building IT MW not stated. Assessment Report (source 2) gives 'two data storage buildings with an operational capacity of 190 Megawatts (MW)' for the whole campus (total, not IT, and not split per building); 60 x 3MW data-hall generators. Press figure ~96MW initial (source 7) unverified",
-   "mw_basis": "headline",
+   "mw": 48.0,
+   "mw_note": "Same Arup assessment: Building 2 is SYD07, the third 48 MW IT data centre (\"future build\"). Previous 96 MW headline (operators file) appears misattributed: the planning documents put 96 MW in Building 1. 2021 design figures; SYD07 may since have been redesigned",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "campus total 190MW 'operational capacity' (source 2) - not split per building",
@@ -7110,6 +7130,11 @@
      "n": 9,
      "url": "https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Cadastre/MapServer/9",
      "desc": "NSW Spatial Services - NSW Cadastre MapServer layer 9 (lot 2//DP1293204 polygon, centroid) and Address_Location service (769 and 706-752 Mamre Road address points). ; https://maps.six.nsw.gov.au/services/public/Address_Location - queried 2026-09-27. Supports: lat/lon, current lot description."
+    },
+    {
+     "n": 10,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10101987%2120210914T054855.091+GMT",
+     "desc": "Arup, Services Infrastructure Assessment (EIS Appendix 22, SSD-10101987, Sep 2021), s2.2.2 and Table 5; building mapping from EIS s3.2 — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -7917,10 +7942,14 @@
    "lat": -33.77947,
    "lon": 151.12538,
    "geo_note": "geocoded: address point for 11 Khartoum Road (site is 11-17 Khartoum Rd and 33-39 Talavera Rd)",
-   "mw": null,
-   "mw_note": "IT MW not stated in planning documents. AECOM operational noise compliance report (Sep 2025): 'the cooling load capacity of the Data Centre is 32 MW' (measured cooling load 7.6-8.5 MW at 50% floor occupancy); 18 x 2.4MW + 1 x 0.6MW back-up generators approved. Clearly >= 5 MW",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 32.0,
+   "mw_note": "AECOM GHG report (EIS App M, SSD-10467): at full load \"311,315 MWh per annum, of which 280,320 MWh is attributed to IT equipment\"; 280,320 MWh / 8,760 h = 32.0 MW IT. Matches the 32 MW cooling load capacity (AECOM noise report)",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
    "mw_grid": null,
    "mw_grid_note": "not stated; cooling load capacity 32 MW (source 12)",
    "cost": 263.63,
@@ -8051,6 +8080,11 @@
      "n": 13,
      "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10467%2120211012T221230.216+GMT",
      "desc": "Stockland letter re Condition A8 - CC1 (5 Oct 2021) - ; DPIE approval of construction-related management plans (12 Oct 2021) - https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10467%2120211012T221034.130+GMT - accessed 2026-09-27 - supports: construction commencement Oct 2021."
+    },
+    {
+     "n": 14,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10467%2120201118T072031.344+GMT",
+     "desc": "AECOM, Macquarie Park Data Centre Sustainability and Greenhouse Gas Emissions report (EIS Appendix M v2, SSD-10467, 16 Oct 2020), s2.4 — accessed 2026-12-15 — supports: derived MW figure"
     }
    ]
   },
@@ -14335,10 +14369,14 @@
    "lat": -33.87536,
    "lon": 151.19802,
    "geo_note": "Geocoded 2026-09-27 from '273 PYRMONT STREET ULTIMO' via NSW Spatial Services Geocoded Addressing Theme (address point type 1); address point, not building centroid",
-   "mw": null,
-   "mw_note": "Stage 2/3 IT MW not found. Icon (source 8) gives a 'total I.T. electrical load of 21.375MW' for the six-storey East building ('delivered over three separate stages'); Stage 1 share unknown. Stages 2-3 added 18,894 m2 of the East building's 31,226 m2 (source 1). Campus total 83 MVA utility (source 2).",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 13.5,
+   "mw_note": "ESTIMATE, not a published figure. Icon gives the whole SYD1 East building a \"total I.T. electrical load of 21.375MW\"; Stages 2-3 added 18,894 of 31,226 m2 (12.9 MW pro rata). iTnews: ~22 MW contractable, Stage One \"about a third\" (so stages 2-3 ~14.7 MW).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 12.9,
+    "high": 14.7,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "83 MVA utility power is for the whole East+West campus (source 2)",
    "cost": 150.0,
@@ -14375,7 +14413,8 @@
    "questions": [
     "IT MW for stages 2-3 not found (East building total 21.375 MW IT per Icon; stages 2-3 = 18,894 of 31,226 m2)",
     "completion: Hutchies says 2017; EIS heritage section says remaining portion completed 2020",
-    "planning determining authority inferred from Part 3A reference MP08_0222"
+    "planning determining authority inferred from Part 3A reference MP08_0222",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-09-27",
    "sources": [
@@ -19785,8 +19824,8 @@
    "lat": -33.80862,
    "lon": 151.146,
    "geo_note": "site co-ordinates in SEARs request form",
-   "mw": null,
-   "mw_note": "",
+   "mw": 140.0,
+   "mw_note": "\"140-megawatt data centre\" (NSW planning portal, SSD-108835458); IT vs total not stated",
    "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": 140.0,
