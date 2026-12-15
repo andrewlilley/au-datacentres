@@ -2,7 +2,7 @@
   "id": "lane-cove-dc-alliance",
   "name": "Lane Cove Data Centre Development",
   "operator": "Lane Cove DC Alliance",
-  "status": "lodged",
+  "status": "withdrawn",
   "location": {
     "address": {
       "value": "16-20 Mars Road, Lane Cove West NSW 2066",
@@ -102,7 +102,7 @@
     "source": null,
     "note": ""
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-15",
   "open_questions": [
     "no SSD application for 16-20 Mars Road found on the NSW portal Data Storage list (2026-11-18); IDA-endorsed only",
     "MW unknown"

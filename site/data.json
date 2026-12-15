@@ -16630,7 +16630,7 @@
    "operator": "Lane Cove DC Alliance",
    "state": "NSW",
    "suburb": "Lane Cove West",
-   "status": "lodged",
+   "status": "withdrawn",
    "address": "16-20 Mars Road, Lane Cove West NSW 2066",
    "postcode": "2066",
    "lat": -33.812247,
@@ -16671,13 +16671,13 @@
    },
    "year": null,
    "confidence": "low",
-   "review": "probably duplicate of airtrunk-mars-road (withdrawn)",
+   "review": "probably same project as airtrunk-mars-road",
    "paused": "",
    "questions": [
     "no SSD application for 16-20 Mars Road found on the NSW portal Data Storage list (2026-11-18); IDA-endorsed only",
     "MW unknown"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
@@ -21272,6 +21272,24 @@
    "sources": [
     "https://baxtel.com/data-center/vantage-melbourne-mel-c",
     "https://www.commercialrealestate.com.au/news/offshore-capital-targets-melbournes-west-in-36-6m-truganina-industrial-land-deal-1486569"
+   ]
+  },
+  {
+   "id": "lane-cove-dc-alliance",
+   "name": "Lane Cove Data Centre Development (16-20 Mars Rd)",
+   "operator": "Lane Cove DC Alliance",
+   "state": "NSW",
+   "suburb": "Lane Cove West",
+   "mw": null,
+   "mw_basis": null,
+   "mw_note": "",
+   "stage": "announced",
+   "outcome": "dropped",
+   "date": "2026-12",
+   "reason": "IDA-endorsed, but no SSD application was ever found. AirTrunk says it has no plans for further Lane Cove developments, and a report places the dropped AirTrunk site at 16-20 Mars Rd. Probably the same project as AirTrunk Mars Road (withdrawn), so no MW is counted here. Marked cancelled by register decision 2026-12-15",
+   "sources": [
+    "https://w.media/nsw-moves-15-data-centres-worth-aud-51-9bn-into-ida-pipeline/",
+    "https://airtrunk.com/location/syd2-sydney-north/"
    ]
   }
  ]
