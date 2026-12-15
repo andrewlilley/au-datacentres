@@ -103,6 +103,8 @@ tbody tr.sel{background:var(--sunk);box-shadow:inset 3px 0 0 var(--accent)}
 .fsub{font-size:12.5px;color:var(--muted)}
 .pill{display:inline-block;font:600 11px/1 var(--f-disp);letter-spacing:.06em;text-transform:uppercase;padding:5px 7px;border-radius:3px;white-space:nowrap}
 .pill.operational{background:var(--op-bg);color:var(--op)}.pill.under_construction{background:var(--uc-bg);color:var(--uc)}.pill.approved{background:var(--ap-bg);color:var(--ap)}.pill.withdrawn{background:var(--wd-bg);color:var(--wd)}.pill.lodged{background:var(--lg-bg);color:var(--lg)}.pill.announced{background:var(--an-bg);color:var(--an)}
+.pill.paused{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--faint);margin-left:4px}
+.bfill.paused{background:repeating-linear-gradient(90deg,var(--faint) 0 3px,transparent 3px 6px);box-shadow:inset 0 0 0 1.5px var(--faint)}
 .basis{font:500 10.5px/1 var(--f-mono);color:var(--muted);display:block;margin-top:3px}
 .nil{color:var(--faint)}
 .empty{padding:28px;text-align:center;color:var(--muted)}
@@ -132,6 +134,28 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .srcs .sd{color:var(--muted);display:block;margin-top:2px}
 .srcs li:target{background:var(--sunk)}
 
+.bars{background:var(--surface);border:1px solid var(--line);padding:14px 16px 12px;margin:14px 0 0}
+.bars .bh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.bars h2{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.seg button{all:unset;font:500 12.5px var(--f-body);padding:5px 10px;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--sunk);color:var(--ink);font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.brow{display:grid;grid-template-columns:minmax(120px,190px) 1fr;align-items:center;gap:10px;padding:3px 0;position:relative}
+.brow .bl{font-size:13.5px;line-height:1.2}
+.brow .bl small{display:block;color:var(--muted);font-size:11.5px}
+.btrack{display:flex;align-items:center;gap:8px;padding-right:76px}
+.bfill{height:18px;border-radius:0 4px 4px 0;flex:none}
+.bfill.operational{background:var(--op)}.bfill.under_construction{background:var(--uc)}.bfill.approved{background:var(--ap)}
+.bfill.lodged{background:color-mix(in srgb,var(--lg) 18%,transparent);box-shadow:inset 0 0 0 2px var(--lg)}
+.bfill.announced{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--an) 35%,transparent) 0 2px,transparent 2px 6px);box-shadow:inset 0 0 0 2px var(--an)}
+.bfill.cancelled{background:repeating-linear-gradient(45deg,var(--wd) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1.5px var(--wd)}
+.bv{font:500 13px var(--f-mono);white-space:nowrap;margin-right:-76px}
+.bgrp{font:600 11px/1 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:10px 0 3px}
+.bgrp:first-of-type{margin-top:0}
+.bars .bnote{font-size:12px;color:var(--muted);margin:8px 0 0}
+.btip{position:absolute;z-index:3;background:var(--ink);color:var(--surface);font-size:12.5px;padding:6px 9px;border-radius:4px;pointer-events:none;white-space:nowrap;transform:translate(-50%,-100%);margin-top:-6px}
+@media (max-width:560px){.brow{grid-template-columns:110px 1fr}}
 .cx{margin-top:36px}
 .cx h2{font:700 22px/1.2 var(--f-disp);margin:0 0 4px}
 .cx .lede2{color:var(--muted);font-size:14px;margin:0 0 12px;max-width:72ch}
@@ -157,6 +181,11 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
   </header>
 
   <section class="summary" id="summary" aria-label="Summary"></section>
+  <section class="bars" aria-labelledby="bh">
+    <div class="bh"><h2 id="bh">Projects by stage</h2><div class="seg" id="bmode" role="group" aria-label="Measure"><button type="button" data-m="n" aria-pressed="true">Projects</button><button type="button" data-m="mw" aria-pressed="false">Design MW</button></div></div>
+    <div id="bbody"></div>
+    <p class="bnote" id="bnote"></p>
+  </section>
   <p class="caveat">Capacity is <strong>design IT capacity</strong> at full build for each building or phase, as stated in planning or operator documents. It is not the load energised today, which for part-built campuses can be far lower. Totals exclude withdrawn projects and rows with no published figure. Lodged and announced projects (hollow dots, off by default) carry the headline figure from the announcement or application, often a whole campus or grid connection, and have not had per-facility research.</p>
 
   <div class="controls">
@@ -294,7 +323,7 @@ function renderTable(list){
   tb.innerHTML=list.map(f=>`<tr data-id="${f.id}" class="${st.sel===f.id?"sel":""}" tabindex="0">
     <td><div class="fname">${esc(f.name)}</div><div class="fsub">${esc(f.operator)} · ${esc(f.suburb||"")}</div></td>
     <td>${esc(f.state)}</td>
-    <td><span class="pill ${f.status}">${esc(SLABEL[f.status]||f.status)}</span></td>
+    <td><span class="pill ${f.status}">${esc(SLABEL[f.status]||f.status)}</span>${f.paused?`<span class="pill paused" title="${esc(f.paused)}">Paused</span>`:""}</td>
     <td class="r num">${fmtMW(f.mw)??nil}</td>
     <td class="r num">${fmtCost(f.cost)??nil}</td>
     <td class="r">${jobsCell(f.jobs_c)}</td>
@@ -353,6 +382,7 @@ function openDetail(id,push=true){
   const flags=[f.review,...(f.questions||[])].filter(Boolean);
   $("#drawer").innerHTML=`
     <div class="dhead"><div><span class="pill ${f.status}">${esc(SLABEL[f.status]||f.status)}</span><h2 id="dname">${esc(f.name)}</h2><p class="addr">${esc(f.operator)}${f.address?" · "+esc(f.address):" · "+esc(f.suburb+" "+f.state)}</p></div><button type="button" class="close" id="close">Close</button></div>
+    ${f.paused?`<div class="flag"><strong>Paused:</strong> ${esc(f.paused)}</div>`:""}
     ${flags.length?`<div class="flag"><strong>Open questions:</strong> ${flags.map(esc).join(" · ")}</div>`:""}
     <dl class="facts">
       ${row("Design IT capacity",f.mw!=null?`<span class="big">${fmtMW(f.mw)} MW</span>`:null,f.mw_note)}
@@ -386,6 +416,23 @@ function closeDetail(){
 }
 
 /* ---------- wiring ---------- */
+let bmode="n";
+function cancelPool(){
+  const C=(DATA.cancellations||[]).slice(),ids=new Set(C.map(c=>c.id).filter(Boolean));
+  F.filter(f=>f.status==="withdrawn"&&!ids.has(f.id)).forEach(f=>C.push({id:f.id,name:f.name,state:f.state,mw:f.mw}));
+  return C.filter(c=>st.state==="ALL"||c.state===st.state);
+}
+function renderBars(){
+  const pool=F.filter(f=>st.state==="ALL"||f.state===st.state);
+  const G=[["Built",[["operational","Completed","since 2016"]]],["Confirmed",[["under_construction","Under construction",""],["approved","Approved","planning consent granted"]]],["Planned",[["lodged","Lodged","application in assessment"],["announced","Announced","no application found"]]],["Paused or stopped",[["paused","Paused","on hold, by operator or government"],["cancelled","Cancelled","withdrawn, refused or lapsed"]]]];
+  const val=rows=>({n:rows.length,mw:rows.reduce((a,r)=>a+(r.mw||0),0),miss:rows.filter(r=>r.mw==null).length});
+  const live=pool.filter(f=>!f.paused);
+  const D={};G.forEach(([,rs])=>rs.forEach(([k])=>{D[k]=val(k==="cancelled"?cancelPool():k==="paused"?pool.filter(f=>f.paused&&f.status!=="withdrawn"):live.filter(f=>f.status===k))}));
+  const max=Math.max(1,...Object.values(D).map(d=>d[bmode]));
+  $("#bbody").innerHTML=G.map(([g,rs])=>`<div class="bgrp">${g}</div>`+rs.map(([k,l,sub])=>{const d=D[k],w=d[bmode]/max*100;
+    return `<div class="brow" data-k="${k}" data-tip="${esc(l)}: ${d.n} project${d.n===1?"":"s"} · ${fmtN(d.mw)} design MW${d.miss?` (${d.miss} without a figure)`:""}"><div class="bl">${l}${sub?`<small>${sub}</small>`:""}</div><div class="btrack"><div class="bfill ${k}" style="width:${d[bmode]?Math.max(w,.4):0}%"></div><span class="bv">${bmode==="n"?d.n:fmtN(d.mw)+" MW"}</span></div></div>`}).join("")).join("");
+  $("#bnote").textContent=bmode==="mw"?"Design IT capacity. Lodged and announced figures are headline numbers from applications and announcements, often whole campuses, so the planned bars overstate what is likely to be built.":"One project is one building or phase. Paused projects are shown only in the Paused bar, not their planning stage (they keep that stage in the table). Cancelled counts projects that stopped before construction (see Cancellations below).";
+}
 function renderCancels(){
   const C=(DATA.cancellations||[]).filter(c=>st.state==="ALL"||c.state===st.state).slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))||a.name.localeCompare(b.name));
   const mw=C.reduce((a,c)=>a+(c.mw||0),0);
@@ -395,7 +442,7 @@ function renderCancels(){
 }
 function render(all=true){
   const list=sorted(F.filter(matches));
-  if(all){renderSummary();renderChips();renderCancels()}
+  if(all){renderSummary();renderChips();renderCancels();renderBars()}
   renderTable(list);renderMap(list);
   $("#count").textContent=`${list.length} of ${F.length}`;
 }
@@ -405,6 +452,10 @@ $("#q").addEventListener("input",e=>{st.q=e.target.value.trim();render(false)});
 $("#state").addEventListener("change",e=>{st.state=e.target.value;st.view=st.state==="ALL"?"au":"fit";render()});
 $("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=b.dataset.s;st.status.has(s)?st.status.delete(s):st.status.add(s);render()});
 $("#thead").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;st.sort=st.sort.k===k?{k,d:-st.sort.d}:{k,d:["name","state","status"].includes(k)?1:-1};render(false)});
+$("#bmode").addEventListener("click",e=>{const b=e.target.closest("button[data-m]");if(!b)return;bmode=b.dataset.m;document.querySelectorAll("#bmode button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderBars()});
+{const bt=document.createElement("div");bt.className="btip";bt.hidden=true;document.querySelector(".bars").style.position="relative";document.querySelector(".bars").appendChild(bt);
+$("#bbody").addEventListener("mousemove",e=>{const r=e.target.closest(".brow");if(!r){bt.hidden=true;return}const box=document.querySelector(".bars").getBoundingClientRect();bt.textContent=r.dataset.tip;bt.style.left=(e.clientX-box.left)+"px";bt.style.top=(e.clientY-box.top)+"px";bt.hidden=false});
+$("#bbody").addEventListener("mouseleave",()=>bt.hidden=true);}
 $("#cxbody").addEventListener("click",e=>{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)});
 $("#cxbody").addEventListener("keydown",e=>{if(e.key==="Enter"){const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)}});
 $("#tbody").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]");if(tr)openDetail(tr.dataset.id)});

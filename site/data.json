@@ -62,6 +62,7 @@
    "year": "2025",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder (head contractor) unknown",
     "completion date: between Mar 2024 and Mar 2026 (2025 per Baxtel/DCM), not confirmed",
@@ -189,6 +190,7 @@
    "year": "2018",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "MW 20 (2017 announcement) vs 21 (Hindmarsh) vs 26 (Infratil 2022)",
     "planning DA 201629351 probable only"
@@ -298,6 +300,7 @@
    "year": "2019",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "IT MW 29 (Infratil 2022) vs 25 (Hindmarsh)",
     "completion Nov 2019 (forecast) vs 2020 (Baxtel)",
@@ -389,6 +392,7 @@
    "year": "2023",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "planning ref DA 202038149 is probable (description mentions link bridge to buildings 4 and 5)",
     "builder unknown",
@@ -499,6 +503,7 @@
    "year": null,
    "confidence": "medium",
    "review": "DA lodged Oct 2024, approval not found",
+   "paused": "",
    "questions": [
     "IT MW unknown (site demand ~20 MVA)",
     "builder unknown",
@@ -604,6 +609,7 @@
    "year": "2021",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "row split: mw_it 50 is derived (campus >120 MW minus 70 MW expansion); per-phase MW not stated; CIV, jobs and 138 MW capacity are whole-SSD figures shared with airtrunk-syd2-expansion",
     "exact SSD lodgement date not stated (application filed 28 Mar 2019)"
@@ -748,6 +754,7 @@
    "year": "2024",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "identification of phase 3 as Shell D is from AirTrunk's timeline (Shell D commenced May 2023, completed Jun 2024) matching the phase 3 completion release; AirTrunk does not label phase 3 = Shell D explicitly"
    ],
@@ -856,6 +863,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "phase 4 (Shell C) IT MW not stated by any source; 40 MW is derived (70 - 30)",
     "phase 4 completion date not found",
@@ -1001,6 +1009,7 @@
    "year": "2028",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "construction commencement not confirmed by a notice of commencement; status under_construction rests on AirTrunk's '2026 - ongoing' and the Aug 2026 CEMP approval",
     "construction jobs basis ambiguous ('380 full-time equivalent jobs consistently throughout' vs 'up to 380')",
@@ -1137,6 +1146,7 @@
    "year": "2028",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it: operator 320+ MW IT vs community site 2x48+3x100 = 396 MW vs consented 400 MW total power; unclear which is IT",
     "community site describes five shells in two stages after a reduction from 10 halls, but the Mod 1 reduced-scale application is shown as withdrawn on the portal; whether a replacement modification or approval exists is unconfirmed",
@@ -1280,6 +1290,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start date not found (CEMP approved 13 May 2024; assessment report says construction to commence in 2024)",
     "partial operation may have started before full completion (OEMP approved Nov 2025 'prior to the commencement of operation'); operational start date not confirmed"
@@ -1487,6 +1498,7 @@
    "year": "2029",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "operator AWS rests on Amazon's 2022 purchase of the site and media reports; planning documents name only Lehr Consultants International as applicant",
     "construction start: CEMP lodged 2 Oct 2026 plans Stage 1 (DC01) from Q4 2026 and DC03 from Q3 2027; CEMP approval and actual start not confirmed; DC02 not in current construction scope"
@@ -1699,6 +1711,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "operator AWS rests on Amazon's 2022 purchase of the site and media reports; planning documents name only Lehr Consultants International as applicant",
     "DC02 IT MW: 35.2 in EIS/approval vs 44 at SEARs stage (source 4, snippet only)",
@@ -1912,6 +1925,7 @@
    "year": "2030",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "operator AWS rests on Amazon's 2022 purchase of the site and media reports; planning documents name only Lehr Consultants International as applicant",
     "construction start: CEMP lodged 2 Oct 2026 plans Stage 1 (DC01) from Q4 2026 and DC03 from Q3 2027; CEMP approval and actual start not confirmed; DC02 not in current construction scope"
@@ -2096,6 +2110,7 @@
    "year": "2028",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "Actual commencement of SSD main works (notice anticipated 17 Apr 2026; FDC program shows main-works earthworks from Jul 2026) not confirmed",
     "Builder taken from FDC-commissioned construction sub-plans (WMP, spill and dust plans); CEMP / contractor announcement not found",
@@ -2242,6 +2257,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: status 'withdrawn' - 40 MW proposal (SSD-60185233) never progressed past SEARs (issued 20 Jul 2023) and is shown as 'Withdrawn' on the NSW planning portal; kept on the list as withdrawn, not counted as in scope",
     "existing AWS facility nearby at 42A Bluett Drive, Smeaton Grange (SYD52 / Baxtel B1-B4) - Baxtel's 'second facility in Smeaton Grange Park' may conflate sites",
@@ -2347,6 +2363,7 @@
    "year": "2019",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "completion date: Dec 2019 planned delivery vs 'CDC2 - Completion of Construction' certificate (CDC-21-00942, May 2021) - confirm which applies (in scope either way: CDC fit-out of an existing shell counts as a completion, per decision 2026-09-27)",
     "mw_it: 13 MW (2019) vs 20 MW (DCD 2022).",
@@ -2467,6 +2484,7 @@
    "year": "2021",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder for EC3 not named explicitly (Hindmarsh inferred from its CEMP's 'four new buildings' scope)",
     "mw_it: 42 MW (2022) vs 25 MW (2019 plan); both snippet-only (DCD/Infratil blocked)",
@@ -2625,6 +2643,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it: 54 MW (DCD, snippet-only) vs 78 MW (RenewMap)",
     "actual construction start and full-completion dates not confirmed (notified: start ~late Nov 2020; preliminary operation 1 Mar 2023; full operation 1 Mar 2024 planned)",
@@ -2838,6 +2857,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it per building not stated (108 MW combined with EC6; ITK 79 MW each)",
     "cost is a combined EC5+EC6 figure; jobs figures are SSD-10330 totals for Buildings 4-6",
@@ -3072,6 +3092,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it per building not stated (108 MW combined with EC5; ITK 79 MW each)",
     "cost is a combined EC5+EC6 figure; jobs figures are SSD-10330 totals for Buildings 4-6",
@@ -3334,6 +3355,7 @@
    "year": "2027",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "MP1.S1 (5 MW, council DA-24-00542) now has its own record cdc-mp1-s1; campus jobs figures here still include it (noted)",
     "Actual start of SSD works (planned 1 Aug 2026) and MP1.S1 completion/operational date not confirmed",
@@ -3591,6 +3613,7 @@
    "year": "2025",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "Operational status rests on Built's CEMP naming 'CDC MP1.1 Operational Facility' (and assumes MP1.1 = MP1.S1); completion / go-live date not found",
     "Builder: Hindmarsh Constructions per iCost search extract only (page now 404; not on Hindmarsh website) - unverified",
@@ -3767,6 +3790,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "Actual start of piling/SSD works (planned 1 Aug 2026) not confirmed; status left as 'approved' pending evidence (Infratil Apr 2026 says >200 MW commenced at Marsden Park but names no buildings)",
     "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
@@ -4057,6 +4081,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "Actual start of piling/SSD works (planned 1 Aug 2026) not confirmed; status left as 'approved' pending evidence (Infratil Apr 2026 says >200 MW commenced at Marsden Park but names no buildings)",
     "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
@@ -4347,6 +4372,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "Actual start of piling/SSD works (planned 1 Aug 2026) not confirmed; status left as 'approved' pending evidence (Infratil Apr 2026 says >200 MW commenced at Marsden Park but names no buildings)",
     "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
@@ -4637,6 +4663,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "Actual start of piling/SSD works (planned 1 Aug 2026) not confirmed; status left as 'approved' pending evidence (Infratil Apr 2026 says >200 MW commenced at Marsden Park but names no buildings)",
     "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
@@ -4927,6 +4954,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "Construction not started; timing of Stage 5 (MP6) unknown",
     "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
@@ -5195,6 +5223,7 @@
    "year": "2028",
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "merged: former row dci-syd02 folded into this record (decision 2026-09-27). The 2020 Council-approved SYD02 design (SPP-19-00009, 36 MW, A$400m announced) was never commenced and DCI committed to relinquish it; DCI now uses the name 'SYD02' for this SSD-21342738 building. Whether SPP-19-00009 was formally surrendered is unconfirmed",
     "no IT MW stated; mw_grid 63 MW is power consumption after Mod 2",
@@ -5342,6 +5371,7 @@
    "year": "2028",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it increment: EIS states 45.5 MW IT increase (42.5 to 88 MW); consent/portal description says 47.5 MW 'power consumption' increase - both in primary documents; 45.5 kept as IT",
     "relationship of SHAPE's '20MW Upgrade at DigiCo SYD1' (due June 2026, snippet) to the SSD works unclear",
@@ -5478,6 +5508,7 @@
    "year": "2018",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [],
    "checked": "2026-09-27",
    "sources": [
@@ -5584,6 +5615,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "status: under_construction per trackers (Baxtel 'Under Construction', planned 2027) not verified; no construction start, builder or post-approval documents found"
    ],
@@ -5672,6 +5704,7 @@
    "year": "2019",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder (head contractor) of Stage 1 base building not found (Erilyan did later phases)",
     "mw_it 54 is 'designed electrical capacity' - confirm IT vs total"
@@ -5777,6 +5810,7 @@
    "year": "2022",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [],
    "checked": "2026-09-27",
    "sources": [
@@ -5895,6 +5929,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "mw: IT load not stated in planning documents; 135MW is total power (initial ~90MVA)",
     "builder not yet announced"
@@ -6032,6 +6067,7 @@
    "year": "2028",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction_end is first phase only; full build-out date unknown",
     "a MOD 3 application (SSD-66777221-MOD-3, Aug 2026) appears on the portal - not reviewed"
@@ -6163,6 +6199,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder and construction start not announced"
    ],
@@ -6286,6 +6323,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: SSD-81928961 NOT planning-approved - at 'Response to Submissions' stage (exhibited 14 Jul - 10 Aug 2026); out of scope until determined. Status field 'under_construction' is not correct for Stage 2",
     "overlap: Stage 2 (96MW IT) of same 3 Brookhollow Ave campus as greensquaredc-syd1-stage1 (14.9MW refit); avoid double-counting",
@@ -6405,6 +6443,7 @@
    "year": "2026",
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: refurbishment/refit of existing 1993 IBM/Kyndryl data centre (approved D93/318; 4MW -> 14.9MW) - may not count as a new facility",
     "overlap: Stage 1 of same campus as greensquaredc-syd1 (Stage 2, SSD-81928961, 96MW IT)",
@@ -6516,6 +6555,7 @@
    "year": "2022",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "jobs: 1,200 figure is operator press wording (construction, engineering and architecture) - no planning-document jobs figure found for LDA2018/0322",
     "LDA2018/0322 lodgement date not found; relation of LDA2020/0229 (SNPP 2020-12-15) to IC3 East unconfirmed"
@@ -6661,6 +6701,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "status: Macquarie told DPHI (22 Jul 2026) that Stage 2 operations would commence in about a month, but the operator page (2026-11-18) still shows 'Coming Soon'/under construction and no opening announcement was found; left under_construction",
     "jobs: 610 (DPE/IPC, undefined basis) vs 1,200 (EIS/operator) vs 2,400 (operator 2025) construction figures are different measures; only the 150 peak on-site figure is defined"
@@ -6790,6 +6831,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "cost/jobs/MW are campus totals under SSD-10101987, not split per building",
     "exact Building 1 handover date not published (reported in May 2026 update)"
@@ -6909,6 +6951,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "operators file SYD07 (96 MW) mapped here; check vs B1",
+   "paused": "",
    "questions": [
     "cost/jobs/MW are campus totals under SSD-10101987, not split per building",
     "master.csv mw_it 96 is not supported by planning documents (campus total 190MW, not per building) - check"
@@ -7014,6 +7057,7 @@
    "year": "2023",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: Building 1 is SYD09, the 1.2MW (630 m2 GFA) 'Rapid Deployment' data centre approved by Blacktown City Council under DA-21-01058 on 10 Jan 2022 - below the 5MW threshold, so out of scope (kept for completeness; operates as one campus with SYD08)"
    ],
@@ -7147,6 +7191,7 @@
    "year": "2024",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "completion date not published; status 'operational' not confirmed by a primary source",
     "mw_it 19.2: CTMP calls it data-storage capacity, EIS calls it total power consumption - IT vs total unclear"
@@ -7269,6 +7314,7 @@
    "year": "2020",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "opening date: phase 1 (~6 MW) early customer access in 1H FY19 (Jul-Dec 2018, month unknown); main 30 MW build-out completed 2020. In scope under the 2016 cutoff either way",
     "builder (Multiplex) not re-verified: multiplex.global returns 403"
@@ -7384,6 +7430,7 @@
    "year": "2022",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start March 2021 not verified against the primary source (DCD and Multiplex pages return 403)",
     "construction jobs figure not found in the DA documents"
@@ -7552,6 +7599,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "exact SSD lodgement date not stated (EIS dated 20 June 2024)",
     "MW: portal description 250 MW vs approved power consumption 294 MW vs NEXTDC 365 MW IT; Phase 2 SSD-108864209 (134.4 MW, 2 buildings, Prepare EIS) may need its own record or merging",
@@ -7687,6 +7735,7 @@
    "year": "2024",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "core-and-shell builder unknown (Lindsay Bennelong was the DA applicant; whether it built the shell is unconfirmed); vendor to NEXTDC not named",
     "construction start date unknown",
@@ -7809,6 +7858,7 @@
    "year": null,
    "confidence": "low",
    "review": "AWS link from aggregator only",
+   "paused": "",
    "questions": [
     "construction_end: practical completion / first operation date not found (operating by Nov 2023)",
     "mw_it not stated (32 MW cooling load capacity)"
@@ -7955,6 +8005,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder and construction start not announced",
     "related: separate SSD-80814238 'Road 1 Data Centre' (Stockland, 34.3MW, 10 storeys, directly south on the same lot) is a different building still under assessment (More Information Required) - not a duplicate; add to list if approved"
@@ -8076,6 +8127,7 @@
    "year": "2027",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction_end not found"
    ],
@@ -8184,6 +8236,7 @@
    "year": "2028",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "site/planning link: 42 Sargents Road (SPP-18-01554) is a candidate found by elimination in the Blacktown DA register, but conflicts with 'Telstra InfraCo will contribute the land' (2020 consent lists Aldi Foods as owner) and another data centre (Keppel) is planned ~1 km away in Minchinbury - confirm via title/DA applicant before filling address, lat/lon, cost and planning fields",
     "construction start (planned early 2026) not confirmed - status may be under_construction",
@@ -8295,6 +8348,7 @@
    "year": "2024",
    "confidence": "medium",
    "review": "designed 7 MW, built ~1 MW",
+   "paused": "",
    "questions": [
     "DCA minutes 408 and 440 are behind Cloudflare (403): DP23/0213 number and 18 Aug 2023 consent known only from search snippets",
     "scope: 7 MW target design but only ~1 MW+ built initially (facility page '1MW+')"
@@ -8404,6 +8458,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "NT DCA decision (meeting 440, 4 Apr 2025?) and permit number not verified - minutes PDF blocked (403)",
     "cost and jobs not found",
@@ -8505,6 +8560,7 @@
    "year": null,
    "confidence": "medium",
    "review": "DA decision not confirmed; may be fit-out only",
+   "paused": "",
    "questions": [
     "whether Multiplex data-hall fit-out is the same project as the 9-storey HQ/data hall DA A006268579 (Multiplex site blocked, 403)",
     "cost, jobs, construction start not found",
@@ -8605,6 +8661,7 @@
    "year": "2027",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder not found",
     "cost currency of $200m (USD per ChannelLife vs AUD per local press) - no NEXTDC primary source",
@@ -8706,6 +8763,7 @@
    "year": "2018",
    "confidence": "low",
    "review": "MW 2.5 installed vs 7.5 design vs 5 MW floor",
+   "paused": "",
    "questions": [
     "scope: completed Mar 2018 / opened 19 Apr 2018 - inside the 2016 cutoff; remaining question is the 5 MW floor: first building 2.5 MW IT installed vs operator 'design up to 7.5MW' (list_schema counts design/ultimate MW for the building, which would admit it)",
     "MW: 7.5 MW design (operator) vs 2.5 MW first building vs 10 MW (2017, likely facility power)",
@@ -8805,6 +8863,7 @@
    "year": "2024",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "SCAP DA number and decision date not verified (planning pages 403)",
     "construction start date",
@@ -8934,6 +8993,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "TASCAT appeals: five appeals lodged by 15 Sep 2026 (Firmus on generator conditions, plus third-party appeals incl. Rowella residents); outcome may change the permit",
     "IT MW not published (288 MW is maximum grid demand)",
@@ -9091,6 +9151,7 @@
    "year": "2027",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder not found",
     "construction start date not found",
@@ -9203,6 +9264,7 @@
    "year": "2017",
    "confidence": "medium",
    "review": "mw_it for Building 1: 25 (aggregator) vs 50 (2017 plan) vs 5 initial",
+   "paused": "",
    "questions": [
     "mw_it for Building 1 open: 25 MW (aggregator) vs 'in excess of 50 MW' (AirTrunk Nov 2017, campus plan) vs 5 MW initial (CIO 2019; CRN snippet); phase 1 opened Nov 2017 so in scope under 2016 cutoff",
     "planning permit for Building 1 (Brimbank City Council, presumably) not found",
@@ -9325,6 +9387,7 @@
    "year": "2026",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "status: operational (datacentermap/Baxtel) not confirmed by AirTrunk; 18-month build from Aug 2024",
     "planning permit / authority not found",
@@ -9446,6 +9509,7 @@
    "year": "2027",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "planning permit lodged date not found; determined date (2025-03-28) from secondary source only (register blocked)",
     "builder not found",
@@ -9551,6 +9615,7 @@
    "year": "2023",
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: MW unknown; site attribution to AWS is third-party only (AWS does not confirm)",
     "no planning permit found (Wyndham City Council likely authority, unverified)",
@@ -9626,6 +9691,7 @@
    "year": "2024",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "planning permit P652/2021 decision date not found",
     "builder Total Construction inferred from subcontractor page only",
@@ -9731,6 +9797,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "P569/2023 decision date not found; confirm it is the BK2 permit",
     "per-building MW uncertain (200 RenewMap vs ~155 DCD, unverified)",
@@ -9841,6 +9908,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder 'Built' from union social-media post only; confirm",
     "permit decision date not found",
@@ -9947,6 +10015,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: LV2-specific planning approval not confirmed (WYP14905/24 is earthworks/working platform); may rely on campus permit WYP14790/24",
     "status under_construction per RenewMap/ITK but datacentermap (unverified) lists Planned",
@@ -10072,6 +10141,7 @@
    "year": "2029",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "cost not found",
     "lodged date not found (before Jul 2024)",
@@ -10164,6 +10234,7 @@
    "year": "2020",
    "confidence": "low",
    "review": "no MW published; may be under 5 MW or pre-cutoff",
+   "paused": "",
    "questions": [
     "scope: MW not published; aggregators suggest ~3 MW (< 5 MW threshold) — likely out of scope",
     "builder not found",
@@ -10279,6 +10350,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "developer: Goodman (directories) vs Amazon (Waterkeepers statement); applicant redacted",
     "exact decision date (4 Oct 2024 vs 17 Sep 2024) unverified; 20 Aug 2025 decision unexplained",
@@ -10371,6 +10443,7 @@
    "year": "2025",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "planning permit number and dates not found (Maribyrnong register not reachable)",
     "MW not public (~5,000 sqm data storage and plant area + on-site substation)"
@@ -10460,6 +10533,7 @@
    "year": "2025",
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "status operational vs still in fit-out: Microsoft has no update on Building Two after Feb 2025; Baxtel says operational 2025",
     "MW not public",
@@ -10568,6 +10642,7 @@
    "year": "2026",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "permit decision date not found",
     "planning: coverage of 2025 application P24399.01 unknown",
@@ -10654,6 +10729,7 @@
    "year": "2026",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "address 281 (master.csv) vs 283 Woods Road (planning application, OSM)",
     "permit issue date not found",
@@ -10756,6 +10832,7 @@
    "year": "2022",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "council permit number not found (Maribyrnong register not reachable); determined month from Westsider only",
     "phased campus: construction_end refers to stage 1 only; later-phase builder likely Kapitol but unconfirmed",
@@ -10876,6 +10953,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "2026-11-20: NEXTDC AGM put all uncontracted developments on hold",
    "questions": [
     "status: approved vs under_construction (early works per FY26 results; NEXTDC site page says 'In Planning')",
     "mw_it: 162 (Jan 2026 release) vs 150 (site page)",
@@ -11023,6 +11101,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: MW capacity unknown - need to confirm >= 5 MW (32 backup generators suggests well above 5 MW, but not stated)",
     "builder and construction start unknown",
@@ -11118,6 +11197,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "planning.reference PA2504032 matched by address/applicant; register not viewable to confirm it is the approved permit",
     "builder and construction dates unknown",
@@ -11218,6 +11298,7 @@
    "year": "2023",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "planning permit for MEL01A/B (authority, reference, dates) not found - Wyndham council register not searchable; possibly issued as part of a campus permit",
     "groundbreaking article gives property as 148-248 Leakes Road (see address note) - unexplained discrepancy with 399 Palmers Rd",
@@ -11343,6 +11424,7 @@
    "year": "2025",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start date not found (2022 vs after Aug 2023 unclear)",
     "planning permit not found",
@@ -11453,6 +11535,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start and completion dates not confirmed",
     "planning: WYP14522/24 attributed by address only (applicant and decision not seen)",
@@ -11548,6 +11631,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start and completion dates not confirmed",
     "planning: WYP14522/24 attributed by address only (applicant and decision not seen)",
@@ -11654,6 +11738,7 @@
    "year": "2027",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder not found (Hickory possible, unconfirmed)",
     "phasing unclear (MEL02 2026 / MEL02B 2027 per Baxtel)",
@@ -11766,6 +11851,7 @@
    "year": "2027",
    "confidence": "low",
    "review": "Baxtel now lists MEL-C 'In Doubt'; Aljasser Group bought 185 Leakes Rd site Feb 2026; Vantage plans unconfirmed - under_construction unsupported, consider removing from scope",
+   "paused": "",
    "questions": [
     "scope: existence unverified - only Baxtel lists MEL-C ('Under Construction / Planned', 2 floors, Year Planned 2027); Vantage's own site shows only MEL1 (Tullamarine); no Vantage Truganina land deal or permit found",
     "possible overlap with Baxtel 'Vantage: Melbourne MEL-B' (second Melbourne campus, 29 acres, planned 2028, no address); ITK notes Vantage 'has flagged a separate second Melbourne site'",
@@ -11858,6 +11944,7 @@
    "year": "2026",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it: 64 (current Vantage page, ITK) vs 48 (2022 figure, Baxtel)",
     "building count: Vantage page now says '1 data center' vs three multi-storey buildings (iTWire, Baxtel)",
@@ -11958,6 +12045,7 @@
    "year": "2027",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
@@ -12089,6 +12177,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
@@ -12213,6 +12302,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
@@ -12337,6 +12427,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
@@ -12453,6 +12544,7 @@
    "year": null,
    "confidence": "low",
    "review": "aggregator-only source",
+   "paused": "",
    "questions": [
     "scope: launched 2016 - inside the 2016 cutoff; remaining question is the 5 MW floor (aggregators 8/6/2 MW)",
     "MW conflicts across aggregators (8/6/2 MW)"
@@ -12522,6 +12614,7 @@
    "year": "2021",
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it 5 is an assumption (decision 2026-09-27), not a published figure; replace if Equinix or planning documents give one",
     "planning approval not found (DAP/local government for 37 Lemnos St not identified)",
@@ -12628,6 +12721,7 @@
    "year": null,
    "confidence": "low",
    "review": "approval may have lapsed",
+   "paused": "",
    "questions": [
     "scope: status set to withdrawn (decision 2026-09-27) - JDAP approval 17 Oct 2022 never acted on; Baxtel lists WAi1 'Withdrawn - project cancelled before construction'; GreenSquareDC website no longer mentions WAi1 (DCD Jan 2026); formal lapse/surrender not confirmed.",
     "DAP reference number and approval period/expiry condition not found (2022 JDAP report not online)"
@@ -12753,6 +12847,7 @@
    "year": null,
    "confidence": "low",
    "review": "approval may have lapsed",
+   "paused": "",
    "questions": [
     "scope: status set to withdrawn (decision 2026-09-27) - same as greensquaredc-wai1-b1.",
     "DAP reference number and approval period/expiry condition not found (2022 JDAP report not online)"
@@ -12870,6 +12965,7 @@
    "year": "2026",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start date not found",
     "planning lodged date not found (DAP responsible authority report not retrieved)",
@@ -12971,6 +13067,7 @@
    "year": "2020",
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "planning approval authority/reference/date not found",
     "cost not found",
@@ -13081,6 +13178,7 @@
    "year": null,
    "confidence": "low",
    "review": "approved 2022, never built; may have lapsed",
+   "paused": "",
    "questions": [
     "scope: status set to withdrawn (decision 2026-09-27) - City of Wanneroo DA2022/157 (approved 19 Apr 2022) never commenced; no extension or data-centre building permit found; site since approved for storage units/warehouses (DA2024/1800, DA2025/1320); approval presumed lapsed.",
     "approval period of DA2022/157 not stated in the register; no extension found. WA deemed provisions default to 2 years unless the approval says otherwise, so it has likely lapsed (unconfirmed)",
@@ -13196,6 +13294,7 @@
    "year": null,
    "confidence": "low",
    "review": "approved 2022, never built; may have lapsed",
+   "paused": "",
    "questions": [
     "scope: status set to withdrawn (decision 2026-09-27) - same as stack-per01a.",
     "approval period of DA2022/157 not stated in the register; no extension found. WA deemed provisions default to 2 years unless the approval says otherwise, so it has likely lapsed (unconfirmed)",
@@ -13341,6 +13440,7 @@
    "year": "2017",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "builder source (Richard Crookes page) seen only in search snippet; page removed",
     "construction start date not found",
@@ -13461,6 +13561,7 @@
    "year": "2019",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "planning permit P589/2016: original grant date not found (Brimbank register starts Dec 2018)",
     "FDC stage not explicitly stated on its page",
@@ -13603,6 +13704,7 @@
    "year": "2017",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start date not found",
     "operational jobs not found"
@@ -13697,6 +13799,7 @@
    "year": "2016",
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "planning DA not confirmed (candidates 201426501, 201527799, 201528083)",
     "HU3 block: Block 31 (54 Sheppard St) vs Block 18 (56 Sheppard St)",
@@ -13793,6 +13896,7 @@
    "year": "2017",
    "confidence": "medium",
    "review": "Is Stage 2 a separate building or an extension of the 2012 building? Icon's scope includes new offices/loading dock/car park",
+   "paused": "",
    "questions": [
     "whether Stage 2 is a separate new building or an extension of the 2012 Melbourne2 building (Icon scope includes new offices, loading dock, car park and site works, suggesting a new building)",
     "18 MW 'ultimate designed capacity': Stage 2 alone or whole site",
@@ -13884,6 +13988,7 @@
    "year": "2018",
    "confidence": "medium",
    "review": "IT MW unverified (snippet only)",
+   "paused": "",
    "questions": [
     "IT MW (12 MW) only from a datacenterHawk search snippet; Equinix publishes cabinets not MW",
     "builder and planning approval (DA) not found"
@@ -13983,6 +14088,7 @@
    "year": "2017",
    "confidence": "medium",
    "review": "mw_it for stages 2-3 not found",
+   "paused": "",
    "questions": [
     "IT MW for stages 2-3 not found (East building total 21.375 MW IT per Icon; stages 2-3 = 18,894 of 31,226 m2)",
     "completion: Hutchies says 2017; EIS heritage section says remaining portion completed 2020",
@@ -14088,6 +14194,7 @@
    "year": "2018",
    "confidence": "medium",
    "review": "year_complete 2018 is expected only",
+   "paused": "",
    "questions": [
     "actual completion date not found (expected mid-2018 per iTnews Sep 2017)",
     "builder (head contractor) not found; AW Edwards possible (Evolution Precast) but unverified",
@@ -14179,6 +14286,7 @@
    "year": null,
    "confidence": "medium",
    "review": "mw_it is a derived estimate; completion year unknown",
+   "paused": "",
    "questions": [
     "grouped row: phase 3 and phase 4 MW and completion dates not found separately",
     "mw_it 60 is a derived estimate (130+ minus 20, 10 and 40+); 2017 plan implies 50",
@@ -14307,6 +14415,7 @@
    "year": "2022",
    "confidence": "medium",
    "review": "identity as phase 5 inferred (not stated by a source)",
+   "paused": "",
    "questions": [
     "identity of Healey Circuit building as SYD1 phase 5 / fifth building (40+ MW, Jul 2022) is inferred, not stated by a source",
     "builder (head contractor) not found",
@@ -14431,6 +14540,7 @@
    "year": "2021",
    "confidence": "medium",
    "review": "completion date inferred; cost not found",
+   "paused": "",
    "questions": [
     "mw_it: 18 MW IT cooling capacity vs '10-megawatt data hall' on the same Kapitol page",
     "construction start and completion dates not stated (building done by FY21 by inference)",
@@ -14542,6 +14652,7 @@
    "year": "2022",
    "confidence": "high",
    "review": "start date/cost not found",
+   "paused": "",
    "questions": [
     "construction start date not stated (11-month programme implies ~Apr 2021)",
     "cost not found",
@@ -14642,6 +14753,7 @@
    "year": "2025",
    "confidence": "medium",
    "review": "actual completion date not confirmed",
+   "paused": "",
    "questions": [
     "status: completion not confirmed (expected mid/late 2025; presumed done by 30 Jun 2026)",
     "construction start date not found",
@@ -14748,6 +14860,7 @@
    "year": "2027",
    "confidence": "medium",
    "review": "planning approval decision not confirmed; cost not found",
+   "paused": "",
    "questions": [
     "mw_it: 60MW (NEXTDC FY26) vs 72MW (Kapitol)",
     "three new buildings (Kapitol) vs 'within existing building' (master.csv note from NEXTDC FY26 announcement)",
@@ -14875,6 +14988,7 @@
    "year": null,
    "confidence": "medium",
    "review": "data-centre use DA-26-00662 not yet determined; 7.5 MW may be total power not IT",
+   "paused": "",
    "questions": [
     "scope: data-centre use of MP1.EXT is not yet approved - DA-26-00662 (change of use from warehouse to data centre, lodged 8 Jun 2026) was still 'In Progress' on 2026-09-27. The building is under construction (Built) as a 'warehouse' under complying development certificates. Per list_schema a lodged-but-undetermined project is out of scope, so keep it out of in-scope counts until DA-26-00662 is determined",
     "scope: 7.5 MW is described as 'Total Power Consumption' in the SEE (and 'capacity' in the risk screening), not as IT load; if it is facility power, IT load is below 7.5 MW (still likely >= 5 MW but unconfirmed)",
@@ -14996,6 +15110,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "2026-11-20: NEXTDC AGM put all uncontracted developments on hold",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: More Information Required; not determined"
@@ -15065,6 +15180,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "2026-11-20: NEXTDC AGM put all uncontracted developments on hold",
    "questions": [
     "portal status 2026-11-18: Prepare EIS (SEARs issued 6 May 2026, amended 31 Aug 2026); not determined",
     "mw_it 550 is NEXTDC headline; portal says 612 MW operational capacity"
@@ -15149,6 +15265,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: Response to Submissions; not determined"
@@ -15223,6 +15340,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: Amend SEARs; not determined"
@@ -15297,6 +15415,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: Prepare EIS; not determined"
@@ -15366,6 +15485,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: More Information Required; not determined"
@@ -15457,6 +15577,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start not known; federal EPBC referral 2025/10391 still pending per news (not verified on EPBC portal)"
    ],
@@ -15500,7 +15621,7 @@
    "operator": "ISPT",
    "state": "NSW",
    "suburb": "Macquarie Park",
-   "status": "lodged",
+   "status": "approved",
    "address": "",
    "postcode": "2113",
    "lat": -33.7935,
@@ -15540,6 +15661,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: Recommendation; not determined"
@@ -15609,6 +15731,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "withdrawn 2026-09-28; kept for record"
    ],
@@ -15682,6 +15805,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: More Information Required; not determined"
@@ -15758,6 +15882,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start and builder not known",
     "whether this is the IDA \"Project A\" (City of Ryde, Stockland) is unconfirmed"
@@ -15832,6 +15957,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "portal status 2026-11-18: Prepare EIS & Amend SEARs; not determined"
    ],
@@ -15910,6 +16036,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: still on IDA list (City of Ryde) with no planning reference; could be Road 1 (SSD-80814238, approved 1 Oct 2026) or another MPark building - unconfirmed"
@@ -15974,6 +16101,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "portal status 2026-11-18: Prepare EIS; not determined"
@@ -16038,6 +16166,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: no SSD on the NSW portal Data Storage list and no news found; IDA endorsement only"
@@ -16097,6 +16226,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: no SSD on the NSW portal Data Storage list and no news found; still on IDA list (Hills Shire)"
@@ -16155,7 +16285,8 @@
    },
    "year": null,
    "confidence": "low",
-   "review": "",
+   "review": "probably duplicate of airtrunk-mars-road (withdrawn)",
+   "paused": "",
    "questions": [
     "no SSD application for 16-20 Mars Road found on the NSW portal Data Storage list (2026-11-18); IDA-endorsed only",
     "MW unknown"
@@ -16220,6 +16351,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "portal status 2026-11-18: Prepare EIS; not determined",
     "portal documents name Greenbox Architecture (architect) as proponent, not Digital Realty; operator attribution rests on DCD report",
@@ -16290,6 +16422,7 @@
    "year": null,
    "confidence": "low",
    "review": "likely duplicate of stockland-khartoum-1-5: Baxtel lists EdgeConneX SYD1 (MPark) at 1-5 Khartoum Rd, 76.4 MW, SSD-63235720 (Stockland/EdgeConneX JV)",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: Baxtel lists EdgeConneX SYD1 (MPark) at 1-5 Khartoum Rd, 76.4 MW, SSD-63235720 (Stockland/EdgeConneX JV) - likely duplicate of stockland-khartoum-1-5"
@@ -16359,6 +16492,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: DCM says SEARs filed for 38 MW, but no SSD for 22 O'Riordan St appears on the NSW portal Data Storage list; status left announced"
@@ -16418,6 +16552,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: possible match SSD-151494240 Macquarie Engineering and Technology Campus (Macquarie Data Centres, 2 Alma Rd Macquarie Park, 200 MW compute facility, SEARs requested Oct 2026) - MW differs (200 vs 150); not linked",
@@ -16496,6 +16631,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "EPBC referral number not found; DFP decision pending"
@@ -16570,6 +16706,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "MW not stated - check >=5MW"
@@ -16644,6 +16781,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "planning_ref: PA2604378 (250MVA two-storey data centre, IN2Z) is a candidate but address not confirmed; 72-76 Cherry Lane has AusNet connection permit correction PA2604458"
@@ -16723,6 +16861,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "mw_it: 250 is MVA ultimate power, IT MW unknown"
    ],
@@ -16801,6 +16940,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -16874,6 +17014,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -16942,6 +17083,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "developer: some reports say Goodman submitted the proposal (two buildings on 16.2 ha of a 53.2 ha site); Galileo Group owns land",
@@ -17027,6 +17169,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refused 38MW Clayton application (29 Sep 2026) is not on master.csv - add as separate row (refused) or note? Centuria may go to VCAT or minister",
@@ -17102,6 +17245,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "PA2604585 (adjacent number, contents unknown) may be a related Dover application"
@@ -17181,6 +17325,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "planning decision on PA2604231 not expected until 2027 (NEXTDC 21 Oct 2026)"
@@ -17250,6 +17395,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -17308,6 +17454,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -17376,6 +17523,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -17439,6 +17587,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -17497,6 +17646,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -17555,6 +17705,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "2026-11-20: NEXTDC AGM put all uncontracted developments on hold",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "NEXTDC Oct 2026: new developments on hold and possible sale of selected development sites - M5 may not proceed; check AGM 20 Nov 2026 capex review"
@@ -17629,6 +17780,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -17687,6 +17839,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "2026-11-27: Queensland Government stayed the council decision for 60 business days",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: still undetermined; advocacy pages say council submissions closed 22 Oct 2026 and the proponent sought Coordinator-General prescribed project status (not confirmed)"
@@ -17761,6 +17914,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: no Ipswich decision found"
@@ -17830,6 +17984,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "2026-11-20: NEXTDC AGM put all uncontracted developments on hold",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: no GC1 development application found; NEXTDC put 'all new development projects and land acquisitions on hold for the foreseeable future' on 21 Oct 2026 (source 4), which likely covers GC1 (in design/town planning) but GC1 is not named"
@@ -17904,6 +18059,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: excluded - no data centre planning approval found (BESS-only DA/2023/1419); removed from master.csv and listed in excluded.csv (decision 2026-09-27)",
     "council DA Tracker and planning-scheme PDFs return 403 to scripts; DA/2023/1419 documents (lot list, applicant) not read - confirm whether it covers Lot 121 M31114 as well as Lot 3 SP213172",
@@ -18012,6 +18168,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "scope: excluded - Not approved or under construction: greenfield site at Cycas Lane, Brisbane Airport (PDS 'BNE4', renamed BNE3 Aug 2025), 19.6 MW proposed; removed from master.csv and listed in excluded.csv (decision 2026-09-27)",
     "status: 'under_construction' (from master.csv) is contradicted by DigiCo disclosures; schema has no 'announced' value",
@@ -18110,6 +18267,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "DA 202645149 decision not found (ESO issued conditionally ~Sep 2026); check ACT DA finder"
    ],
@@ -18183,6 +18341,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -18256,6 +18415,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "major project proposal due 15 Dec 2026 - if not lodged the application is treated as withdrawn",
     "ABC 10 Nov 2026 headline: a Firmus R&D lab at Wesley Vale was approved without a council vote (separate small facility; not verified)"
@@ -18325,6 +18485,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: Firmus-CDC Project Southgate partnership ended (Oct 2026); no approval sought for this 300 MW stage found"
@@ -18389,6 +18550,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -18457,6 +18619,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: InDaily 6 Nov 2026 describes Tailem Bend as a planned 1,000MW facility; no DA lodged found"
@@ -18526,6 +18689,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -18584,6 +18748,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: no change found; note separate Firmus 1,300MW proposal near Stirling North (Port Augusta council area), InDaily 6 Nov 2026 - a different project"
@@ -18648,6 +18813,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "refresh 2026-11-18: DigiCo 2026 AGM (11 Nov 2026): 15MW ADL1 brownfield expansion still 'in advanced customer discussions'; no construction"
@@ -18712,6 +18878,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -18775,6 +18942,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
    ],
@@ -18793,7 +18961,7 @@
    "operator": "CDC Data Centres",
    "state": "WA",
    "suburb": "Hazelmere",
-   "status": "lodged",
+   "status": "withdrawn",
    "address": "178 (Lot 1) and 196 (Lot 82) Bushmead Road, Hazelmere WA 6055",
    "postcode": "6055",
    "lat": -31.90615,
@@ -18833,6 +19001,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "confirm DAP/26/03103 applicant is CDC (DAP list gives no applicant; match is by lots and 'warehouse' wording)",
     "192 MW not confirmed as IT load",
@@ -18918,6 +19087,7 @@
    "year": null,
    "confidence": "low",
    "review": "",
+   "paused": "",
    "questions": [
     "EPBC referral (Oct-Nov 2026) is an environmental referral, not a planning application; EPBC number not retrieved"
    ],
@@ -18993,6 +19163,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "construction start and builder not found",
     "jobs basis: AR says '467 full-time equivalent construction jobs' - peak vs average not stated; EIS economic appendix not checked",
@@ -19084,6 +19255,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "building shell approved via CDC; check whether shell construction has started"
@@ -19118,7 +19290,7 @@
    "operator": "AirTrunk (reported)",
    "state": "NSW",
    "suburb": "Lane Cove West",
-   "status": "lodged",
+   "status": "withdrawn",
    "address": "3-4 Apollo Place and 87-91 Mars Road, Lane Cove West NSW 2066 (Lots 8-9 DP241877, Lot 100 DP622160, Lot 1 DP732557)",
    "postcode": "2066",
    "lat": -33.80862,
@@ -19174,6 +19346,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "may be the same project as master row lane-cove-dc-alliance (IDA 'Lane Cove Data Centre Development')"
@@ -19251,6 +19424,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "two buildings in two stages"
@@ -19331,6 +19505,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "campus of five buildings; consider splitting into phases once EIS is out"
@@ -19411,6 +19586,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "NEXTDC paused uncontracted developments (Oct-Nov 2026); check whether Phase 2 assessment continues",
@@ -19492,6 +19668,7 @@
    "year": null,
    "confidence": "high",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "moved from excluded.csv ('2 Davis Road Data Centre', not approved) on evidence of SSD SEARs request"
@@ -19576,6 +19753,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "MW: 400 vs 480 MW across sources",
@@ -19646,6 +19824,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "2026-11-12: developer paused the project; no DA this year",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "paused 12 Nov 2026: no development application this year after community opposition"
@@ -19710,6 +19889,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "DA not formally lodged as at 6 Nov 2026",
@@ -19770,6 +19950,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "ESO rejected; CDC says project at early stage and being refined (Oct 2026)",
@@ -19835,6 +20016,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "NT EPA paused assessment clock 7 Oct 2026; June 2028 first-power date dropped (Reuters, 1 Nov 2026)",
@@ -19900,6 +20082,7 @@
    "year": null,
    "confidence": "medium",
    "review": "",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "announced Feb 2026 (before refresh window) but missing from master; planning application to Latrobe City Council expected"
@@ -20065,6 +20248,38 @@
    "sources": [
     "https://w.media/?p=45231",
     "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/power-play-nsw-government-bills-data-centres-200000-per-megawatt-for-grid-upgrades/"
+   ]
+  },
+  {
+   "id": "airtrunk-mars-road",
+   "name": "AirTrunk Mars Road (SYD2 precinct extension)",
+   "operator": "AirTrunk",
+   "state": "NSW",
+   "suburb": "Lane Cove West",
+   "mw": 140.0,
+   "stage": "lodged",
+   "outcome": "withdrawn",
+   "date": "2026-12",
+   "reason": "SSD-108835458 shows Withdrawn on the NSW portal (date not posted; between 18 Nov and 14 Dec 2026). AirTrunk says it has no plans for further Lane Cove developments. With Goodman Project Mars this is the 230 MW Startup Daily reported scrapped",
+   "sources": [
+    "https://www.planningportal.nsw.gov.au/major-projects/projects/mars-road-data-centre",
+    "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/power-play-nsw-government-bills-data-centres-200000-per-megawatt-for-grid-upgrades/"
+   ]
+  },
+  {
+   "id": "cdc-hazelmere",
+   "name": "CDC Hazelmere",
+   "operator": "CDC Data Centres",
+   "state": "WA",
+   "suburb": "Hazelmere",
+   "mw": 192.0,
+   "stage": "lodged",
+   "outcome": "refused",
+   "date": "2026-12-03",
+   "reason": "Metro Outer DAP voted 4-1 to refuse DAP/26/03103 ($337m) on amenity and building-bulk grounds after 3200+ objections; CDC may appeal to SAT",
+   "sources": [
+    "https://www.abc.net.au/news/2026-12-03/new-hazelmere-data-centre-project-rejected-amid-protest/107456086",
+    "https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre/"
    ]
   }
  ]

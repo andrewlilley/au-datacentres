@@ -115,6 +115,7 @@ def main():
             "year": row["year_complete"] or None,
             "confidence": row["confidence"],
             "review": row.get("review") or "",
+            "paused": row.get("paused") or "",
             "questions": d.get("open_questions") or [],
             "checked": d.get("last_checked"),
             "sources": sources(os.path.join(ROOT, "facilities", fid, "sources.md")),

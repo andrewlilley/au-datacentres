@@ -29,6 +29,7 @@ Columns (candidate files use the same columns)
 | confidence | high / medium / low that it belongs on the list |
 | sources | semicolon-separated URLs |
 | notes | anything useful (campus, phase, parent project, ambiguity) |
+| paused | blank, or `YYYY-MM-DD: reason` when the operator or government has put the project on hold (added 2026-12-15). The status keeps the planning stage; the site shows paused projects as their own category |
 
 # Cancellations (list/cancellations.csv)
 
