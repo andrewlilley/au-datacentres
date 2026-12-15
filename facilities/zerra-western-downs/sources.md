@@ -8,3 +8,5 @@ From discovery agents (2026-09-27); status as found then: Impact assessable DA l
 4. https://renewmap.com.au/resources/projects/qld/datacentre/
 5. https://www.techrepublic.com/article/news-anthropic-apac-australia-queensland-data-center/ — accessed 2026-12-15 — supports: 2.16 GW peak planned capacity
 6. https://www.datacenterdynamics.com/en/news/zerra-dc-files-plans-for-large-data-center-campus-in-queensland-australia/ — accessed 2026-12-15 — supports: HDR report electrical design for six 360 MW buildings (2.16 GW) vs four in DA
+
+Jobs figures added 2026-12-15 from source 1 (Brisbane Development summary of the DA's Urbis economic assessment and HDR drawings): ~1,500 direct construction jobs, ~1,400 ongoing direct jobs, workers village for up to 1,500.

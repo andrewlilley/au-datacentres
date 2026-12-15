@@ -215,6 +215,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 #jsc .lab.m{fill:var(--muted)}
 #jsc circle{fill:var(--accent);stroke:var(--surface);stroke-width:2}
 #jsc circle:hover{stroke:var(--ink)}
+#jsc circle.xtra{fill:var(--surface);stroke:var(--accent);stroke-width:2.5}
 .jtip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);font:500 12px/1.35 var(--f-body);padding:5px 8px;border-radius:3px;z-index:20;transform:translate(-50%,-125%);white-space:nowrap}
 .trow{display:grid;grid-template-columns:minmax(150px,210px) 1fr 118px;gap:10px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
 .trow .tl{font-size:13.5px;line-height:1.25}
@@ -319,7 +320,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     <div class="jgrid">
       <div>
         <h3>Workforce grows more slowly than MW</h3>
-        <div class="jleg"><span><svg width="22" height="10"><circle cx="5" cy="5" r="4.5" fill="var(--accent)"/></svg>Project (planning documents)</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--ink)" stroke-width="2"/></svg>Fit used for the estimate</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>US peak, 10 per MW</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="2 4"/></svg>US average, 6 per MW</span></div>
+        <div class="jleg"><span><svg width="22" height="10"><circle cx="5" cy="5" r="4.5" fill="var(--accent)"/></svg>Project (planning documents)</span><span><svg width="22" height="10"><circle cx="5" cy="5" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/></svg>Large campus, basis not stated (not in fit)</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--ink)" stroke-width="2"/></svg>Fit used for the estimate</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>US peak, 10 per MW</span><span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="2 4"/></svg>US average, 6 per MW</span></div>
         <svg id="jsc" viewBox="0 0 560 330" role="img" aria-label="Peak construction workforce against design MW, log scales"></svg>
         <p class="jnote" id="jscnote"></p>
       </div>
@@ -583,23 +584,27 @@ function renderJobs(pool){
   $("#jseg").innerHTML=SEGS.map(([n,v])=>`<tr><td>${n}</td><td class="r" data-l="Jobs">${fmtN(v)}</td><td class="r" data-l="Share">${Math.round(v/tot*100)}%</td></tr>`).join("")+`<tr><td><strong>Total</strong></td><td class="r"><strong>${fmtN(tot)}</strong></td><td class="r"></td></tr>`;
   renderScatter();
 }
+const JOBS_EXTRA=["iren-bundey","zerra-western-downs"];
 function renderScatter(){
   const J=DATA.jobs_fit,P=F.filter(f=>f.mw&&f.jobs_c&&f.jobs_c.basis==="peak"&&f.jobs_c.value);
-  const Wd=560,Hd=330,ml=60,mr=16,mt=14,mb=44,x0=Math.log10(10),x1=Math.log10(500),y0=Math.log10(50),y1=Math.log10(5000);
+  const Wd=560,Hd=330,ml=60,mr=16,mt=14,mb=44,x0=Math.log10(10),x1=Math.log10(3000),y0=Math.log10(50),y1=Math.log10(5000);
   const X=v=>ml+(Math.log10(v)-x0)/(x1-x0)*(Wd-ml-mr),Y=v=>mt+(1-(Math.log10(v)-y0)/(y1-y0))*(Hd-mt-mb);
   let s="";
-  [10,20,50,100,200,500].forEach(v=>{s+=`<line class="ax" x1="${X(v)}" x2="${X(v)}" y1="${mt}" y2="${Hd-mb}" opacity=".5"/><text class="tk" x="${X(v)}" y="${Hd-mb+16}" text-anchor="middle">${v}</text>`});
+  [10,30,100,300,1000,3000].forEach(v=>{s+=`<line class="ax" x1="${X(v)}" x2="${X(v)}" y1="${mt}" y2="${Hd-mb}" opacity=".5"/><text class="tk" x="${X(v)}" y="${Hd-mb+16}" text-anchor="middle">${v}</text>`});
   [50,100,200,500,1000,2000,5000].forEach(v=>{s+=`<line class="ax" x1="${ml}" x2="${Wd-mr}" y1="${Y(v)}" y2="${Y(v)}" opacity=".5"/><text class="tk" x="${ml-6}" y="${Y(v)+4}" text-anchor="end">${fmtN(v)}</text>`});
-  s+=`<text class="al" x="${(ml+Wd-mr)/2}" y="${Hd-6}" text-anchor="middle">Design MW (log scale)</text><text class="al" transform="translate(11 ${(mt+Hd-mb)/2}) rotate(-90)" text-anchor="middle">Peak workers (log)</text>`;
+  s+=`<text class="al" x="${(ml+Wd-mr)/2}" y="${Hd-6}" text-anchor="middle">Design MW (log scale)</text><text class="al" transform="translate(11 ${(mt+Hd-mb)/2}) rotate(-90)" text-anchor="middle">Construction workers (log)</text>`;
   const line=(fn,cls)=>{let d="";for(let i=0;i<=40;i++){const m=Math.pow(10,x0+(x1-x0)*i/40),v=fn(m);if(v<50||v>5000)continue;d+=(d?"L":"M")+X(m).toFixed(1)+","+Y(v).toFixed(1)}return `<path class="${cls}" d="${d}"/>`};
   s+=line(m=>10*m,"ref")+line(m=>6*m,"ref avg")+line(m=>J.a*Math.pow(m,J.b),"fit");
   s+=``;
+  // big announced campuses whose job figure has no stated basis: shown, not fitted
+  const Q=F.filter(f=>JOBS_EXTRA.includes(f.id)&&f.mw&&f.jobs_c&&f.jobs_c.value);
+  s+=Q.map(f=>{const x=X(f.mw),y=Y(f.jobs_c.value);return `<circle class="xtra" data-id="${f.id}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/><text class="lab" x="${(x-10).toFixed(1)}" y="${(y+4).toFixed(1)}" text-anchor="end">${esc(f.name.replace(/ AI campus| Digital Park/,""))}</text>`}).join("");
   s+=P.map(f=>`<circle data-id="${f.id}" cx="${X(f.mw).toFixed(1)}" cy="${Y(f.jobs_c.value).toFixed(1)}" r="6"/>`).join("");
   $("#jsc").innerHTML=s;
-  $("#jscnote").innerHTML=`Each dot is a project whose planning documents state a peak construction workforce (${P.length} projects; several CDC Marsden Park buildings share one point). The solid line is the fit used for the estimate (workers = ${J.a} × MW<sup>${J.b}</sup>): doubling MW adds only about ${Math.round((Math.pow(2,J.b)-1)*100)}% more workers. Big campuses are built in phases, so planning documents state the workforce for one phase at a time. The dashed lines are SemiAnalysis's US benchmarks for workers on site at once: about 10 per MW at the peak of the build and about 6 per MW averaged over it. Both are headcounts on site at a time, not worker-years. The total labour is about 8 worker-years per MW, spread over a build of about 15 months. Most Australian projects sit well below the peak line, so the register's ~10,000 is probably at the low end.`;
+  $("#jscnote").innerHTML=`Each dot is a project whose planning documents state a peak construction workforce (${P.length} projects; several CDC Marsden Park buildings share one point). The solid line is the fit used for the estimate (workers = ${J.a} × MW<sup>${J.b}</sup>): doubling MW adds only about ${Math.round((Math.pow(2,J.b)-1)*100)}% more workers. Big campuses are built in phases, so planning documents state the workforce for one phase at a time. The dashed lines are SemiAnalysis's US benchmarks for workers on site at once: about 10 per MW at the peak of the build and about 6 per MW averaged over it. Both are headcounts on site at a time, not worker-years. The total labour is about 8 worker-years per MW, spread over a build of about 15 months. Hollow dots are big announced campuses whose construction-job figure does not say whether it is a peak: IREN Bundey (500, from the local mayor) and Western Downs Digital Park (about 1,500 direct, from the application's economic assessment; the workers' village holds up to 1,500). They are shown for scale but left out of the fit. The fit predicts about 660 and 900 for them, so IREN sits a little below the line and Western Downs above it. Most Australian projects sit well below the peak line, so the register's ~10,000 is probably at the low end.`;
 }
 let jt=null;
-document.addEventListener("mouseover",e=>{const c=e.target.closest("#jsc circle");if(!c){if(jt)jt.hidden=true;return}const f=F.find(x=>x.id===c.dataset.id);if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}const r=c.getBoundingClientRect();jt.innerHTML=`${esc(f.name)}<br>${fmtMW(f.mw)} MW · ${fmtN(f.jobs_c.value)} peak workers`;jt.style.left=(r.left+r.width/2)+"px";jt.style.top=r.top+"px";jt.hidden=false});
+document.addEventListener("mouseover",e=>{const c=e.target.closest("#jsc circle");if(!c){if(jt)jt.hidden=true;return}const f=F.find(x=>x.id===c.dataset.id);if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}const r=c.getBoundingClientRect();jt.innerHTML=`${esc(f.name)}<br>${fmtMW(f.mw)} MW · ${fmtN(f.jobs_c.value)} ${f.jobs_c.basis==="peak"?"peak workers":"construction jobs (basis not stated)"}`;jt.style.left=(r.left+r.width/2)+"px";jt.style.top=r.top+"px";jt.hidden=false});
 document.addEventListener("click",e=>{const c=e.target.closest("#jsc circle");if(c)openDetail(c.dataset.id)});
 
 /* ---------- detail ---------- */

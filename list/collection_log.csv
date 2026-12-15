@@ -224,3 +224,5 @@ firmus-port-augusta,mw-sweep-2026-12,mw_it,mw_it 1300 IT (basis inferred),2026-1
 resetdata-ai-f1,mw-sweep-2026-12,mw_it,1.1 MW total: below 5 MW floor,2026-12-15
 (32 rows),mw-sweep-2026-12,mw_it estimate,see mw_basis=estimate in master.csv,2026-12-15
 keppel-minchinbury,mlq-sweep,"name;suburb;status",MW/address/planning unknown,2026-12-15
+iren-bundey,jobs-update,"jobs_construction;jobs_operational",basis not stated,2026-12-15
+zerra-western-downs,jobs-update,"jobs_construction;jobs_operational",construction basis not stated (village sized for 1500),2026-12-15

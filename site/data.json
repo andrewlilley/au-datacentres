@@ -18372,9 +18372,21 @@
     "determined": null,
     "url": null
    },
-   "jobs_c": null,
+   "jobs_c": {
+    "value": 1500,
+    "basis": "unstated",
+    "scope": "direct",
+    "note": "Urbis economic assessment in the development application, as summarised by Brisbane Development: 'about 1,500 direct construction jobs'. The temporary workers village is sized for 'up to 1,500 construction workers', so this is probably close to the peak on-site workforce, but the basis is not stated.",
+    "source": 1
+   },
    "jobs_c_other": [],
-   "jobs_o": null,
+   "jobs_o": {
+    "value": 1400,
+    "basis": "ongoing_headcount",
+    "scope": "direct",
+    "note": "Urbis: 'about 1,400 ongoing direct jobs at full operation'. The Western Downs mayor referred to 'around 1,000 jobs' (source 3).",
+    "source": 1
+   },
    "jobs_o_other": [],
    "start": {
     "value": null,
@@ -19121,9 +19133,21 @@
     "determined": null,
     "url": null
    },
-   "jobs_c": null,
+   "jobs_c": {
+    "value": 500,
+    "basis": "unstated",
+    "scope": "unstated",
+    "note": "Goyder Regional Council Mayor Bill Gebhardt (ABC 7.30, Jun 2026): 'creating 500 jobs during construction and 200 ongoing positions'. IREN's figure is reported as 'more than 500 construction jobs' (source 4). Not stated whether peak or total.",
+    "source": 1
+   },
    "jobs_c_other": [],
-   "jobs_o": null,
+   "jobs_o": {
+    "value": 200,
+    "basis": "unstated",
+    "scope": "unstated",
+    "note": "'200 ongoing positions' (mayor, ABC); 'more than 200 ongoing skilled jobs' (source 4)",
+    "source": 1
+   },
    "jobs_o_other": [],
    "start": {
     "value": null,
@@ -19158,6 +19182,11 @@
      "n": 3,
      "url": "https://www.datacentermap.com/australia/adelaide/",
      "desc": ""
+    },
+    {
+     "n": 4,
+     "url": "https://cloudcolleague.com/news/iren-10-billion-data-centre-jobs/",
+     "desc": "CloudColleague, Inside IREN's $10 billion AI data centre in South Australia: how many jobs will it really create? — accessed 2026-12-15 — supports: more than 500 construction jobs, more than 200 ongoing (secondary)"
     }
    ]
   },

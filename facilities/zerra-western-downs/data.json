@@ -82,15 +82,19 @@
     "url": null
   },
   "jobs_construction": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 1500,
+    "source": 1,
+    "basis": "unstated",
+    "scope": "direct",
+    "note": "Urbis economic assessment in the development application, as summarised by Brisbane Development: 'about 1,500 direct construction jobs'. The temporary workers village is sized for 'up to 1,500 construction workers', so this is probably close to the peak on-site workforce, but the basis is not stated."
   },
   "jobs_construction_other": [],
   "jobs_operational": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 1400,
+    "source": 1,
+    "basis": "ongoing_headcount",
+    "scope": "direct",
+    "note": "Urbis: 'about 1,400 ongoing direct jobs at full operation'. The Western Downs mayor referred to 'around 1,000 jobs' (source 3)."
   },
   "jobs_operational_other": [],
   "construction_start": {

@@ -82,15 +82,19 @@
     "url": null
   },
   "jobs_construction": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 500,
+    "source": 1,
+    "basis": "unstated",
+    "scope": "unstated",
+    "note": "Goyder Regional Council Mayor Bill Gebhardt (ABC 7.30, Jun 2026): 'creating 500 jobs during construction and 200 ongoing positions'. IREN's figure is reported as 'more than 500 construction jobs' (source 4). Not stated whether peak or total."
   },
   "jobs_construction_other": [],
   "jobs_operational": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 200,
+    "source": 1,
+    "basis": "unstated",
+    "scope": "unstated",
+    "note": "'200 ongoing positions' (mayor, ABC); 'more than 200 ongoing skilled jobs' (source 4)"
   },
   "jobs_operational_other": [],
   "construction_start": {
