@@ -556,7 +556,7 @@ const svgEl=$("#svg"),tip=$("#tip");
 let dragged=false;
 svgEl.addEventListener("click",e=>{if(dragged){dragged=false;return}const c=e.target.closest("circle[data-id]");if(c)openDetail(c.dataset.id)});
 /* ---------- pan & zoom ---------- */
-const MINSPAN=.015,MAXSPAN=60;
+const MINSPAN=.015,MAXSPAN=60,ZSENS=3;  // pinch and scroll zoom: 3x the finger/scroll movement
 function toVB(cx,cy){const r=svgEl.getBoundingClientRect();return [(cx-r.left)/r.width*W,(cy-r.top)/r.height*H]}
 function setBounds(la0,la1,lo0,lo1){st.view="custom";st.cb=[la0,la1,lo0,lo1];renderMap(lastList)}
 function zoomAt(f,sx,sy){  // f>1 zooms in; (sx,sy) in viewBox units stays fixed
@@ -571,7 +571,7 @@ $("#zout").addEventListener("click",()=>zoomAt(.5,W/2,H/2));
 let hintT;function hint(s){const h=$("#zhint");h.textContent=s;h.classList.add("on");clearTimeout(hintT);hintT=setTimeout(()=>h.classList.remove("on"),1100)}
 svgEl.addEventListener("wheel",e=>{
   if(!(e.ctrlKey||e.metaKey)){hint(/Mac|iP/.test(navigator.platform)?"Use ⌘ + scroll or pinch to zoom the map":"Use Ctrl + scroll to zoom the map");return}
-  e.preventDefault();const [x,y]=toVB(e.clientX,e.clientY);zoomAt(Math.exp(-e.deltaY*(e.deltaMode?0.05:0.0025)),x,y);
+  e.preventDefault();const [x,y]=toVB(e.clientX,e.clientY);zoomAt(Math.exp(-e.deltaY*(e.deltaMode?0.15:0.0075)*ZSENS/3),x,y);
 },{passive:false});
 // pointer drag / pinch: move the drawn layer with a transform during the gesture, redraw at the end
 const ptrs=new Map();let g0=null;
@@ -580,7 +580,7 @@ function startGesture(){g0=ptrs.size?{...gestureState(),b:proj.b.slice(),n:ptrs.
 svgEl.addEventListener("pointerdown",e=>{if(e.button>0)return;commit();ptrs.set(e.pointerId,toVB(e.clientX,e.clientY));startGesture();});
 svgEl.addEventListener("pointermove",e=>{
   if(!ptrs.has(e.pointerId)||!g0)return;ptrs.set(e.pointerId,toVB(e.clientX,e.clientY));
-  const s=gestureState(),sc=g0.n>1&&g0.d?s.d/g0.d:1,dx=s.c[0]-g0.c[0],dy=s.c[1]-g0.c[1];
+  const s=gestureState(),sc=g0.n>1&&g0.d?Math.pow(s.d/g0.d,ZSENS):1,dx=s.c[0]-g0.c[0],dy=s.c[1]-g0.c[1];
   if(!g0.moved&&Math.hypot(dx,dy)<4&&Math.abs(sc-1)<.02)return;
   if(!g0.moved){g0.moved=true;svgEl.classList.add("drag");try{svgEl.setPointerCapture(e.pointerId)}catch(_){};tip.hidden=true}
   const vp=$("#vp");if(vp)vp.setAttribute("transform",`translate(${s.c[0]} ${s.c[1]}) scale(${sc}) translate(${-g0.c[0]} ${-g0.c[1]})`);
