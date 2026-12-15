@@ -17,3 +17,4 @@ Access date for all: 2026-09-27. Sources 1-9 were first recorded from WebSearch 
 ## Refresh pass 2026-11-18
 
 12. https://w.media/?p=44802 - accessed 2026-11-18 - w.media, 27 Oct 2026, 'AirTrunk secures AU$4.25bn green loan for Sydney data centre campus' (fetched): A$4.25bn green financing (32 lenders) for continued development of SYD3; 'under construction and expected to be completed by mid-2028'; expansion led by A W Edwards; 'more than 10,000 jobs' across construction etc. (undefined).
+13. AirTrunk release, "AirTrunk expands Australian platform with a second hyperscale data centre campus in Melbourne" (Dec 2025): "SYD1 (121 MW+), SYD2 (158 MW+), SYD3 (330 MW+), MEL1 (276 MW+) and MEL2 (354 MW+)" — https://airtrunk.com/?p=16454 — accessed 2026-12-15 — supports: campus MW totals (reconciliation 2026-12-15)

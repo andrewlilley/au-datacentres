@@ -1,0 +1,114 @@
+{
+  "id": "airtrunk-mel1-later-phases",
+  "name": "MEL1 later phases (beyond Building 2)",
+  "operator": "AirTrunk",
+  "status": "announced",
+  "location": {
+    "address": {
+      "value": "176 Swann Drive, Derrimut VIC",
+      "source": 1,
+      "note": ""
+    },
+    "suburb": "Derrimut",
+    "state": "VIC",
+    "postcode": {
+      "value": "3026",
+      "source": null,
+      "note": "per master.csv"
+    },
+    "lat": {
+      "value": -37.80074,
+      "source": 5,
+      "note": "geocoded: centroid of OSM site polygon \"AirTrunk MEL 1\" (176 Swann Dr); campus-level point, not building 2 specifically"
+    },
+    "lon": {
+      "value": 144.77263,
+      "source": 5,
+      "note": "see lat note"
+    }
+  },
+  "builder": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "developer": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "mw_it": {
+    "value": 86,
+    "basis": "derived",
+    "method": "campus total minus other phases",
+    "low": null,
+    "high": null,
+    "source": 1,
+    "note": "DERIVED: AirTrunk Dec 2025 \"MEL1 (276 MW+)\" minus Building 1 (~85 MW, derived) and Building 2 (105 MW) = ~86 MW"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "planning": {
+    "authority": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "pathway": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "reference": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "lodged": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "determined": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "url": null
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "last_checked": "2026-12-15",
+  "open_questions": [
+    "which building/phase holds this capacity, and its status, are unknown",
+    "location copied from MEL1 Building 2 (same campus)"
+  ]
+}

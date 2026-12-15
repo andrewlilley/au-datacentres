@@ -38,13 +38,11 @@
     "note": ""
   },
   "mw_it": {
-    "value": 40,
+    "value": 37,
     "basis": "derived",
-    "low": null,
-    "high": null,
-    "method": "derived",
-    "source": 1,
-    "note": "DERIVED, not stated by any source: AirTrunk's 70 MW for 'the final two phases' (source 1) minus phase 3's 30 MW (source 3). Approximate: topping-out release said phase 3 'adds more than 30MW' (source 4). No primary source gives phase 4 / Shell C MW"
+    "source": 12,
+    "note": "DERIVED: AirTrunk Dec 2025 gives SYD2 at \"158 MW+\"; minus Apollo Place (41 MW IT), initial phases (~50 MW) and phase 3 (30 MW) = ~37 MW. Previously 40 (70 MW final two phases minus phase 3). Assumes the 158 MW includes Apollo Place",
+    "method": "campus total minus other phases"
   },
   "mw_grid": {
     "value": null,
@@ -114,7 +112,7 @@
     "precision": null,
     "note": "not found. AirTrunk timeline 'Apr 2026 Current site with Shell C under construction' (source 2). Original target was completion in 2024 (source 1)"
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-15",
   "open_questions": [
     "phase 4 (Shell C) IT MW not stated by any source; 40 MW is derived (70 - 30)",
     "phase 4 completion date not found",

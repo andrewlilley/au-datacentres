@@ -856,13 +856,13 @@
    "lat": -33.80614,
    "lon": 151.1484,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 1 SIRIUS ROAD LANE COVE WEST; the service returns two address points for this address (-33.80614,151.14840 and -33.80779,151.14472); first used. Address point, not building centroid; campus spans a larger lot.",
-   "mw": 40.0,
-   "mw_note": "DERIVED, not stated by any source: AirTrunk's 70 MW for 'the final two phases' (source 1) minus phase 3's 30 MW (source 3). Approximate: topping-out release said phase 3 'adds more than 30MW' (source 4). No primary source gives phase 4 / Shell C MW",
+   "mw": 37.0,
+   "mw_note": "DERIVED: AirTrunk Dec 2025 gives SYD2 at \"158 MW+\"; minus Apollo Place (41 MW IT), initial phases (~50 MW) and phase 3 (30 MW) = ~37 MW. Previously 40 (70 MW final two phases minus phase 3). Assumes the 158 MW includes Apollo Place",
    "mw_basis": "derived",
    "mw_est": {
     "low": null,
     "high": null,
-    "method": "derived"
+    "method": "campus total minus other phases"
    },
    "mw_grid": null,
    "mw_grid_note": "consent capacity 138 MW is for the whole SSD-9741 building (all four phases); see airtrunk-syd2",
@@ -902,7 +902,7 @@
     "phase 4 completion date not found",
     "phase 4 construction start ambiguous: June 2023 (two-phase announcement) vs Building C CEMP revision Sep 2025"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
@@ -958,6 +958,11 @@
      "n": 11,
      "url": "https://airtrunk.com/wp-content/uploads/260728---CEMP-Submission-Rev-E_APPROVED.zip",
      "desc": "accessed 2026-09-27 - AW Edwards CEMP ATSYD2-E-S&C-MAP-AWE-CEMP-00001 Rev E (28 Jul 2026), revision register: 'B 13-Sep-25 For Construction ... Revised Issue (Building C)'; 'C 1-Apr-26 ... Revised Issue (Building E)'. Supports AW Edwards as SYD2 builder and Building C works timing."
+    },
+    {
+     "n": 12,
+     "url": "https://airtrunk.com/?p=16454",
+     "desc": "AirTrunk release, \"AirTrunk expands Australian platform with a second hyperscale data centre campus in Melbourne\" (Dec 2025): \"SYD1 (121 MW+), SYD2 (158 MW+), SYD3 (330 MW+), MEL1 (276 MW+) and MEL2 (354 MW+)\" — accessed 2026-12-15 — supports: campus MW totals (reconciliation 2026-12-15)"
     }
    ]
   },
@@ -1127,9 +1132,9 @@
    "lat": -33.79898,
    "lon": 150.87542,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 51 HUNTINGWOOD DRIVE HUNTINGWOOD. Address point, not building centroid; campus spans a larger lot.",
-   "mw": 320.0,
-   "mw_note": "AirTrunk release (fetched): '320+ MW of IT load', nine phases (Nov 2021). Community site gives 2 x 48 MW + 3 x 100 MW = 396 MW across five shells (source 3), unclear whether IT or total; consent is for 400 MW total power consumption (mw_grid)",
-   "mw_basis": "it",
+   "mw": 330.0,
+   "mw_note": "AirTrunk Dec 2025: \"SYD3 (330 MW+)\". Earlier: \"320+ MW of IT load\" (Nov 2021 release); marketing also quotes 400+ MW; consent is for 400 MW total power (mw_grid)",
+   "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": 400.0,
    "mw_grid_note": "Assessment Report: 'operational capacity of 400 Megawatts (MW)' / 'Power Consumption 400 MW'. Withdrawn Mod 1 (source 6) proposed keeping 400 MW across fewer shells",
@@ -1189,7 +1194,7 @@
     "community site describes five shells in two stages after a reduction from 10 halls, but the Mod 1 reduced-scale application is shown as withdrawn on the portal; whether a replacement modification or approval exists is unconfirmed",
     "construction jobs basis: 1,333 'full-time equivalent' jobs (AR) vs 10,000 (community site) - neither defined"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
@@ -1250,6 +1255,11 @@
      "n": 12,
      "url": "https://w.media/?p=44802",
      "desc": "accessed 2026-11-18 - w.media, 27 Oct 2026, 'AirTrunk secures AU$4.25bn green loan for Sydney data centre campus' (fetched): A$4.25bn green financing (32 lenders) for continued development of SYD3; 'under construction and expected to be completed by mid-2028'; expansion led by A W Edwards; 'more than 10,000 jobs' across construction etc. (undefined)."
+    },
+    {
+     "n": 13,
+     "url": "https://airtrunk.com/?p=16454",
+     "desc": "AirTrunk release, \"AirTrunk expands Australian platform with a second hyperscale data centre campus in Melbourne\" (Dec 2025): \"SYD1 (121 MW+), SYD2 (158 MW+), SYD3 (330 MW+), MEL1 (276 MW+) and MEL2 (354 MW+)\" — accessed 2026-12-15 — supports: campus MW totals (reconciliation 2026-12-15)"
     }
    ]
   },
@@ -9405,10 +9415,14 @@
    "lat": -37.80074,
    "lon": 144.77263,
    "geo_note": "geocoded: centroid of OSM site polygon \"AirTrunk MEL 1\" (176 Swann Dr); campus-level point, not building 1 specifically",
-   "mw": 25.0,
-   "mw_note": "aggregator figure for Building 1 (phases 1-3; datacentermap, not re-fetchable: HTTP 429); phase 1 opened 2017; phase 3 20+MW completed May 2023 (source 5). FDC page quotes 'more than 84MW' and 34 data halls (campus-level); AirTrunk Nov 2017 release: 'in excess of 50 megawatts of IT load' across 20 data halls (source 11); CIO Nov 2019: initial 5 MW IT (source 12)",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 85.0,
+   "mw_note": "DERIVED: AirTrunk Aug 2024 said the >100 MW expansion (Building 2) takes MEL1 to 185 MW, so phases 1-3 are ~85 MW; consistent with FDC \"more than 84MW\". Replaces the 25 MW aggregator figure (datacentermap), which appears to be an early phase only",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "campus total minus other phases"
+   },
    "mw_grid": null,
    "mw_grid_note": "FDC page: site connected to adjacent power station 'up to 50MW' (campus supply, not a building grid figure)",
    "cost": null,
@@ -9456,7 +9470,7 @@
     "MW for Building 1 only from aggregator (25 MW), not re-verified (datacentermap 429)",
     "builder FDC attributed from FDC project page scope (retrofit of existing building); page does not name the building or year"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
@@ -9517,6 +9531,11 @@
      "n": 12,
      "url": null,
      "desc": "CIO (Nov 2019), cited by Phase 2b discovery agent — supports: initial capacity 5 MW IT with plans for 50 MW (URL not recorded)"
+    },
+    {
+     "n": 13,
+     "url": "https://airtrunk.com/?p=16454",
+     "desc": "AirTrunk release, \"AirTrunk expands Australian platform with a second hyperscale data centre campus in Melbourne\" (Dec 2025): \"SYD1 (121 MW+), SYD2 (158 MW+), SYD3 (330 MW+), MEL1 (276 MW+) and MEL2 (354 MW+)\" — accessed 2026-12-15 — supports: campus MW totals (reconciliation 2026-12-15)"
     }
    ]
   },
@@ -9627,6 +9646,77 @@
      "n": 9,
      "url": "https://www.realestatesource.com.au/prominent-derrimut-industrial-site-sells-off-market-for-c12-million/",
      "desc": "realestatesource: Prominent Derrimut industrial site trades off-market for c$12 million (6 Jun 2019) — accessed 2026-09-27 — supports: 210 Swann Dr 4.5 ha site sold, buyer speculated to be data centre operator"
+    }
+   ]
+  },
+  {
+   "id": "airtrunk-mel1-later-phases",
+   "name": "MEL1 later phases (beyond Building 2)",
+   "operator": "AirTrunk",
+   "state": "VIC",
+   "suburb": "Derrimut",
+   "status": "announced",
+   "address": "176 Swann Drive, Derrimut VIC",
+   "postcode": "3026",
+   "lat": -37.80074,
+   "lon": 144.77263,
+   "geo_note": "geocoded: centroid of OSM site polygon \"AirTrunk MEL 1\" (176 Swann Dr); campus-level point, not building 2 specifically",
+   "mw": 86.0,
+   "mw_note": "DERIVED: AirTrunk Dec 2025 \"MEL1 (276 MW+)\" minus Building 1 (~85 MW, derived) and Building 2 (105 MW) = ~86 MW",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "campus total minus other phases"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": null,
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "residual capacity: status and building unknown",
+   "paused": "",
+   "questions": [
+    "which building/phase holds this capacity, and its status, are unknown",
+    "location copied from MEL1 Building 2 (same campus)"
+   ],
+   "checked": "2026-12-15",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://airtrunk.com/?p=16454",
+     "desc": "AirTrunk release, \"AirTrunk expands Australian platform with a second hyperscale data centre campus in Melbourne\" (Dec 2025): \"SYD1 (121 MW+), SYD2 (158 MW+), SYD3 (330 MW+), MEL1 (276 MW+) and MEL2 (354 MW+)\" — accessed 2026-12-15 — supports: MEL1 276 MW+"
+    },
+    {
+     "n": 2,
+     "url": null,
+     "desc": "MEL1 Building 2 record (facilities/airtrunk-mel1-building2) — AirTrunk Aug 2024 expansion to 185 MW campus"
     }
    ]
   },
@@ -14576,13 +14666,13 @@
    "lat": -33.79961,
    "lon": 150.88157,
    "geo_note": "Geocoded 2026-09-27 from '35 Huntingwood Drive, Huntingwood NSW 2148' with the ArcGIS World Geocoder (PointAddress, score 100). Address point for the whole 35 Huntingwood Drive lot, not this phase's building footprint (building position within the lot not known).",
-   "mw": 60.0,
-   "mw_note": "ESTIMATE, derived, no source states it: campus 130+ MW (source 7) minus phase 1 20 MW, phase 2 10 MW and final (fifth-building) phase 40+ MW (source 9) = ~60 MW; both 130 and 40 are '+' figures so approximate. Alternative: 2017 plan of '80MW' for the original site (sources 2, 3) minus 30 MW = 50 MW. Grouped row: sources give no MW or dates for phase 3 and phase 4 separately, so no split is invented",
+   "mw": 51.0,
+   "mw_note": "DERIVED: AirTrunk Dec 2025 gives SYD1 at \"121 MW+\"; minus phase 1 (20 MW), phase 2 (10 MW) and the Healey Circuit phase (40+ MW) = ~51 MW. Replaces 60 MW derived from an older \"130+ MW\" campus figure",
    "mw_basis": "derived",
    "mw_est": {
     "low": null,
     "high": null,
-    "method": "derived"
+    "method": "campus total minus other phases"
    },
    "mw_grid": null,
    "mw_grid_note": "not stated",
@@ -14624,7 +14714,7 @@
     "phase 3 builder not confirmed (phase 4 = A W Edwards)",
     "planning: assumed under JRPP-16-03318; modifications not checked"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-15",
    "sources": [
     {
      "n": 1,
@@ -14690,6 +14780,11 @@
      "n": 13,
      "url": "https://www.evolutionprecast.com.au/project/syd-1-airtrunk/",
      "desc": "Evolution Precast Systems, 'SYD 1 AirTrunk'. (accessed 2026-09-27). Supports: AW Edwards as builder for precast packages 'Phase 1: 2017 - 18' and 'Phase 2: 2019'."
+    },
+    {
+     "n": 14,
+     "url": "https://airtrunk.com/?p=16454",
+     "desc": "AirTrunk release, \"AirTrunk expands Australian platform with a second hyperscale data centre campus in Melbourne\" (Dec 2025): \"SYD1 (121 MW+), SYD2 (158 MW+), SYD3 (330 MW+), MEL1 (276 MW+) and MEL2 (354 MW+)\" — accessed 2026-12-15 — supports: campus MW totals (reconciliation 2026-12-15)"
     }
    ]
   },

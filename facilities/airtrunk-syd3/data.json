@@ -38,10 +38,10 @@
     "note": "SSD documents prepared for EMKC3 (AirTrunk-related applicant entity)"
   },
   "mw_it": {
-    "value": 320,
-    "source": 5,
-    "note": "AirTrunk release (fetched): '320+ MW of IT load', nine phases (Nov 2021). Community site gives 2 x 48 MW + 3 x 100 MW = 396 MW across five shells (source 3), unclear whether IT or total; consent is for 400 MW total power consumption (mw_grid)",
-    "basis": "it"
+    "value": 330,
+    "basis": "headline",
+    "source": 13,
+    "note": "AirTrunk Dec 2025: \"SYD3 (330 MW+)\". Earlier: \"320+ MW of IT load\" (Nov 2021 release); marketing also quotes 400+ MW; consent is for 400 MW total power (mw_grid)"
   },
   "mw_grid": {
     "value": 400,
@@ -119,7 +119,7 @@
     "source": 12,
     "note": "expected: w.media 27 Oct 2026 (source 12, AirTrunk A$4.25bn green loan): SYD3 'is under construction and expected to be completed by mid-2028'; 'The expansion is being led by Australian construction firm A W Edwards'. expected: community site gives Stage 2 (2025 to 2028). AR: three phases of 24 months each. Baxtel (source 8, not verified) says first capacity 2027"
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-15",
   "open_questions": [
     "mw_it: operator 320+ MW IT vs community site 2x48+3x100 = 396 MW vs consented 400 MW total power; unclear which is IT",
     "community site describes five shells in two stages after a reduction from 10 halls, but the Mod 1 reduced-scale application is shown as withdrawn on the portal; whether a replacement modification or approval exists is unconfirmed",
