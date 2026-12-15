@@ -38,9 +38,13 @@
     "note": "proponent per scoping report (prepared by Patch Planning)"
   },
   "mw_it": {
-    "value": null,
+    "value": 70,
+    "basis": "estimate",
+    "low": 68,
+    "high": 82,
+    "method": "total power / 1.43",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published total power or demand 100 MW (\"Ultimate Power Capacity 100 Megawatts (MW) total load\", scoping report) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": 100,
@@ -113,6 +117,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "two buildings in two stages"
+    "two buildings in two stages",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

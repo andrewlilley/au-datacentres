@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 61,
+    "basis": "estimate",
+    "low": 57,
+    "high": 80,
+    "method": "cost / A$13.2m per MW",
     "source": null,
-    "note": "MW not disclosed in any fetched source (Urban Developer, Woolpert, Greenbox, Westsider, SBS); Westsider: 'an estimated thirty-two backup generators' and 510,000 L diesel; three+ data halls over four storeys. No MW estimate made"
+    "note": "ESTIMATE, not a published figure. Published cost A$800m (\"development cost of $800 million\" (Urban Developer 24 Jan 2025); ~32 backup generators, 3+ data halls over 4 storeys) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence."
   },
   "mw_grid": {
     "value": null,
@@ -114,6 +118,7 @@
   "open_questions": [
     "scope: MW capacity unknown - need to confirm >= 5 MW (32 backup generators suggests well above 5 MW, but not stated)",
     "builder and construction start unknown",
-    "planning.lodged date unknown (register blocked)"
+    "planning.lodged date unknown (register blocked)",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
   ]
 }

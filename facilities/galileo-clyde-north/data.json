@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 85,
+    "basis": "estimate",
+    "low": 79,
+    "high": 112,
+    "method": "cost / A$13.2m per MW",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published cost A$1120m (A$1.12bn project value (W.Media); 2 buildings) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence."
   },
   "mw_grid": {
     "value": null,
@@ -107,6 +111,7 @@
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "developer: some reports say Goodman submitted the proposal (two buildings on 16.2 ha of a 53.2 ha site); Galileo Group owns land",
-    "MW not stated"
+    "MW not stated",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
   ]
 }

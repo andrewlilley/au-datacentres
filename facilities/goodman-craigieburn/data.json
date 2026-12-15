@@ -38,9 +38,13 @@
     "note": "attribution from third-party directories only (datacenters.com, Baxtel); applicant redacted in the delegate report. Alternative: Maribyrnong River Waterkeepers position statement (Sep 2025) calls it 'Amazon Planning Permit No. PA2403014' (source 7). Baxtel places its 'Goodman: Craigieburn' in Amaroo Business Park, which may be a different site"
   },
   "mw_it": {
-    "value": null,
+    "value": 38,
+    "basis": "estimate",
+    "low": 30,
+    "high": 48,
+    "method": "floor area / 540 m2 per MW",
     "source": null,
-    "note": "not stated in delegate report. Scale: two double-storey data centre buildings, GFA 8,449 sqm (A) + 11,910 sqm (B), 20,682 sqm all built form, plus shared 8,000 sqm substation"
+    "note": "ESTIMATE, not a published figure. Published GFA 20,359 m2 (two data centre buildings 8,449 + 11,910 m2 (delegate report); shared 8,000 m2 substation) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence."
   },
   "mw_grid": {
     "value": null,
@@ -116,6 +120,7 @@
     "exact decision date (4 Oct 2024 vs 17 Sep 2024) unverified; 20 Aug 2025 decision unexplained",
     "Feb 2026 Craigieburn data centre site sale (~$40m, Green Street) may relate to this site",
     "MW, cost, jobs not found",
-    "construction status unknown"
+    "construction status unknown",
+    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears"
   ]
 }

@@ -38,10 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
-    "source": 9,
-    "note": "Per-building IT MW not published. Private Energy Partners (Quinbrook affiliate) states '500 MW-IT potential data centre capacity on-site' and the precinct 'is capable of hosting 500MW of capacity' - a site-potential figure, not an approved or designed load, so not entered as the value.",
-    "basis": "headline"
+    "value": 500,
+    "basis": "estimate",
+    "low": 500,
+    "high": 559,
+    "method": "published site potential",
+    "source": null,
+    "note": "ESTIMATE, not a published figure. Quinbrook affiliate states \"500 MW-IT potential data centre capacity on-site\" (a site-potential figure, not a designed load); 800 MW site supply / 1.43 = 559 gives the high end"
   },
   "mw_grid": {
     "value": 800,
@@ -116,6 +119,7 @@
     "location of any future data centre pad within the '30 ha' campus unknown (Lot 121 M31114 appears fully allocated to BESS per May 2026 map)",
     "per-building IT MW, tenant, cost split and jobs unknown; revisit if a DC DA (MCU for research and technology industry) is lodged",
     "status set to announced on 2026-09-28 (pipeline listing)",
-    "refresh 2026-11-18: no new data-centre DA lodged or approved found (search only; Moreton Bay DA register not re-checked)"
+    "refresh 2026-11-18: no new data-centre DA lodged or approved found (search only; Moreton Bay DA register not re-checked)",
+    "mw_it is an estimate (published site potential); replace with a published IT figure if one appears"
   ]
 }

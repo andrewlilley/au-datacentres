@@ -38,9 +38,13 @@
     "note": "owner Canberra Data Centres Proprietary Ltd; applicant/planning consultant Developed (Developed Property) per RAR"
   },
   "mw_it": {
-    "value": null,
+    "value": 50,
+    "basis": "estimate",
+    "low": 47,
+    "high": 50,
+    "method": "campus figure split",
     "source": null,
-    "note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.2 has 8 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~50MW of 150MW - estimate only, not recorded as value. DC2 assumed to correspond to DA building MA.2."
+    "note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 8 of 24 halls = 50.0 MW; by floor area (19,694 of 63,210 m2) = 46.7 MW. Range spans the two."
   },
   "mw_grid": {
     "value": null,
@@ -123,6 +127,7 @@
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
     "construction timing of this later stage unknown",
-    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)"
+    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
   ]
 }

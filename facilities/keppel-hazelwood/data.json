@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 503,
+    "basis": "estimate",
+    "low": 493,
+    "high": 590,
+    "method": "total power / 1.43",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published total power or demand 720 MW (\"a gross power capacity of up to 720 MW\", Keppel release 15 Jan 2026) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": 720,
@@ -105,6 +109,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "announced Feb 2026 (before refresh window) but missing from master; planning application to Latrobe City Council expected"
+    "announced Feb 2026 (before refresh window) but missing from master; planning application to Latrobe City Council expected",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

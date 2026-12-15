@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 480,
+    "basis": "estimate",
+    "low": 395,
+    "high": 576,
+    "method": "headline MW, basis unstated",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published headline 576 MW (\"combined capacity of 576MW\", w.media) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated)."
   },
   "mw_grid": {
     "value": 576,
@@ -106,6 +110,7 @@
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "ESO rejected; CDC says project at early stage and being refined (Oct 2026)",
-    "ESO PDF on planning.act.gov.au not retrievable (HTML returned)"
+    "ESO PDF on planning.act.gov.au not retrievable (HTML returned)",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
   ]
 }

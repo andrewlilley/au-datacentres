@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 350,
+    "basis": "estimate",
+    "low": 342,
+    "high": 410,
+    "method": "total power / 1.43",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published total power or demand 500 MW (\"500MVA data centre\", NSW portal; \"up to 500 MW of power capacity\", w.media) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": null,
@@ -105,6 +109,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "portal status 2026-11-18: More Information Required; not determined"
+    "portal status 2026-11-18: More Information Required; not determined",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

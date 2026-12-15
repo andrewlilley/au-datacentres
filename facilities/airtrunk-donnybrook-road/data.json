@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 379,
+    "basis": "estimate",
+    "low": 355,
+    "high": 500,
+    "method": "cost / A$13.2m per MW",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published cost A$5000m (A$5bn+ (W.Media Jul 2026 said ~A$4bn); 7 buildings. A W.Media \"354 MW\" figure appears to be AirTrunk MEL2, not this site) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence."
   },
   "mw_grid": {
     "value": null,
@@ -114,6 +118,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "EPBC referral number not found; DFP decision pending"
+    "EPBC referral number not found; DFP decision pending",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
   ]
 }

@@ -38,10 +38,13 @@
     "note": "applicant"
   },
   "mw_it": {
-    "value": null,
+    "value": 94,
+    "basis": "estimate",
+    "low": 92,
+    "high": 111,
+    "method": "total power / 1.43",
     "source": null,
-    "note": "IT load not stated in the Assessment Report or EIS; both give total power only",
-    "basis": "headline"
+    "note": "ESTIMATE, not a published figure. Published total power or demand 135 MW (\"Total power consumption of up to 135 megawatts\", Assessment Report) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": 135,
@@ -109,6 +112,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "mw: IT load not stated in planning documents; 135MW is total power (initial ~90MVA)",
-    "builder not yet announced"
+    "builder not yet announced",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

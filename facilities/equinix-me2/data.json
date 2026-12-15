@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 10.8,
+    "basis": "estimate",
+    "low": 3,
+    "high": 12,
+    "method": "cabinets x design density",
     "source": null,
-    "note": "not published by Equinix; aggregators give 3 MW ('Total power 3000 kW', 3 kW per cabinet — inflect, source 11; datacentermap 2-3 MW, source 6) — unverified; ~3,000 cabinets at full build after phase 3 (source 9)"
+    "note": "ESTIMATE, not a published figure. Equinix: ~3,000 cabinets at full build (after phase 3), minimum 4 kVA per cabinet = 12 MVA IT; x0.9 power factor = 10.8 MW. Low end is the aggregator figure \"Total power 3000 kW\" (inflect), probably phase 1 only."
   },
   "mw_grid": {
     "value": null,
@@ -114,6 +118,7 @@
   "open_questions": [
     "scope: MW not published; aggregators suggest ~3 MW (< 5 MW threshold) — likely out of scope",
     "builder not found",
-    "planning ref PA1600153 attributed to ME2 by inference from a combined ME1/ME2 list entry"
+    "planning ref PA1600153 attributed to ME2 by inference from a combined ME1/ME2 list entry",
+    "mw_it is an estimate (cabinets x design density); replace with a published IT figure if one appears"
   ]
 }

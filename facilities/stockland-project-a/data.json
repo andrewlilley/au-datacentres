@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 70,
+    "basis": "estimate",
+    "low": 68,
+    "high": 82,
+    "method": "total power / 1.43",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published total power or demand 100 MW (\"MPark Stage 2 holds roughly 100MW of secured power\", Stockland 1Q27 via w.media; may duplicate stockland-road-1 or stockland-khartoum-1-5) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": null,
@@ -105,6 +109,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "refresh 2026-11-18: still on IDA list (City of Ryde) with no planning reference; could be Road 1 (SSD-80814238, approved 1 Oct 2026) or another MPark building - unconfirmed"
+    "refresh 2026-11-18: still on IDA list (City of Ryde) with no planning reference; could be Road 1 (SSD-80814238, approved 1 Oct 2026) or another MPark building - unconfirmed",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

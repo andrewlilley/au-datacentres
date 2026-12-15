@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 94,
+    "basis": "estimate",
+    "low": 92,
+    "high": 110,
+    "method": "total power / 1.43",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published total power or demand 134.4 MW (\"maximum power consumption of 134.4 megawatts\", application form) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": 134.4,
@@ -122,6 +126,7 @@
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "NEXTDC paused uncontracted developments (Oct-Nov 2026); check whether Phase 2 assessment continues",
-    "already mentioned in facilities/nextdc-s4 open_questions"
+    "already mentioned in facilities/nextdc-s4 open_questions",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

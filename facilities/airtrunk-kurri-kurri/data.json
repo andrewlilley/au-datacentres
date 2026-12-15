@@ -38,9 +38,13 @@
     "note": "applicant/consultant ADW Johnson Pty Ltd (source 2); AirTrunk named as developer in media (sources 3-4)"
   },
   "mw_it": {
-    "value": null,
+    "value": 385,
+    "basis": "estimate",
+    "low": 377,
+    "high": 451,
+    "method": "total power / 1.43",
     "source": null,
-    "note": "IT load not found"
+    "note": "ESTIMATE, not a published figure. Published total power or demand 550.5 MW (\"total power consumption of 550.5 megawatts\", application form) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": 550.5,
@@ -121,6 +125,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "building shell approved via CDC; check whether shell construction has started"
+    "building shell approved via CDC; check whether shell construction has started",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

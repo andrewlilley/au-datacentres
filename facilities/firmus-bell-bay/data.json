@@ -38,9 +38,13 @@
     "note": "applicant Katrina Hill (Pitt & Sherry) on behalf of Firmus Technologies"
   },
   "mw_it": {
-    "value": null,
+    "value": 201,
+    "basis": "estimate",
+    "low": 197,
+    "high": 236,
+    "method": "total power / 1.43",
     "source": null,
-    "note": "IT load not stated in any source read; 288 MW is maximum grid demand (see mw_grid)"
+    "note": "ESTIMATE, not a published figure. Published total power or demand 288 MW (\"maximum demand of 288MW\", Firmus FAQ) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": 288,
@@ -131,6 +135,7 @@
     "IT MW not published (288 MW is maximum grid demand)",
     "cost $2.7bn is from a Minister's remark only; no developer/council capital value found",
     "builder not appointed/announced",
-    "refresh 2026-11-18: TASCAT appeals still unresolved at 10 Nov 2026 (EPA sought to join Firmus's appeal); funding not fully secured (ABC 21 Oct 2026)"
+    "refresh 2026-11-18: TASCAT appeals still unresolved at 10 Nov 2026 (EPA sought to join Firmus's appeal); funding not fully secured (ABC 21 Oct 2026)",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

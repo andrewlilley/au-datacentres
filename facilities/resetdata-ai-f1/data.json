@@ -38,9 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 1.1,
+    "basis": "total",
+    "source": 2,
+    "note": "\"currently operates with 1.1MW of power\" (W.Media, 23 Jun 2026); 1.25 MW at launch. Below the 5 MW floor"
   },
   "mw_grid": {
     "value": null,

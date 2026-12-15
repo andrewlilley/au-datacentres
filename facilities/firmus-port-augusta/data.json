@@ -38,9 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 1300,
+    "basis": "it",
+    "source": 2,
+    "note": "InDaily (6 Nov 2026) gives 1,300 MW for Stirling North; sums with Tailem Bend to Firmus's \"2.3 GW planned critical IT load across our two SA sites\". IT basis inferred. Firmus page headline 1.5 GW (probably total)"
   },
   "mw_grid": {
     "value": 1300,

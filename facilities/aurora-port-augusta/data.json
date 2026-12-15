@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 833,
+    "basis": "estimate",
+    "low": 685,
+    "high": 1000,
+    "method": "headline MW, basis unstated",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published headline 1000 MW (\"could ultimately scale to 1GW\") does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated)."
   },
   "mw_grid": {
     "value": null,
@@ -105,6 +109,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "refresh 2026-11-18: no change found; note separate Firmus 1,300MW proposal near Stirling North (Port Augusta council area), InDaily 6 Nov 2026 - a different project"
+    "refresh 2026-11-18: no change found; note separate Firmus 1,300MW proposal near Stirling North (Port Augusta council area), InDaily 6 Nov 2026 - a different project",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
   ]
 }

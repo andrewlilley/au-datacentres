@@ -481,10 +481,14 @@
    "lat": -35.39711,
    "lon": 149.16392,
    "geo_note": "Geocoded 2026-09-27 from '62 Sawmill Circuit, Hume ACT 2620' with the ArcGIS World Geocoder (PointAddress, score 100).",
-   "mw": null,
-   "mw_note": "not stated in DA documents or CDC material",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 14.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 20 MW (\"calculated demand for the Hu6 development is circa 20MVA\", Stantec infrastructure report 17 Oct 2024 (MVA taken as MW)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 13.7,
+    "high": 16.4,
+    "method": "total power / 1.43"
+   },
    "mw_grid": null,
    "mw_grid_note": "'The calculated demand for the Hu6 development is circa 20MVA' (Stantec infrastructure report, 17 Oct 2024); 4 x 11 kV utility supplies from 2 existing EvoEnergy switching stations; standby power from the 11 kV generators built with HU5. MVA, not converted to MW",
    "cost": null,
@@ -521,7 +525,8 @@
    "questions": [
     "IT MW unknown (site demand ~20 MVA)",
     "builder unknown",
-    "construction start/end dates not found"
+    "construction start/end dates not found",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -5963,10 +5968,14 @@
    "lat": -33.78159,
    "lon": 151.1311,
    "geo_note": "geocoded: address point for 4 Talavera Road (site is 4-10)",
-   "mw": null,
-   "mw_note": "IT load not stated in the Assessment Report or EIS; both give total power only",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 94.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 135 MW (\"Total power consumption of up to 135 megawatts\", Assessment Report) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 92.0,
+    "high": 111.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 135.0,
    "mw_grid_note": "'Total power consumption of up to 135 megawatts (MW)' (Assessment Report Table 1); EIS describes a '135MVA data centre'. Portal description: 'initial load capacity of approximately 90MVA'; DCCEEW's earlier BDAR waiver was for 'up to 90 MW power consumption'",
    "cost": 1365.46,
@@ -6014,7 +6023,8 @@
    "paused": "",
    "questions": [
     "mw: IT load not stated in planning documents; 135MW is total power (initial ~90MVA)",
-    "builder not yet announced"
+    "builder not yet announced",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -9062,10 +9072,14 @@
    "lat": -41.15611,
    "lon": 146.92628,
    "geo_note": "Centroid of OpenStreetMap way 1529513865 (12.4 ha polygon tagged landuse=industrial, industrial=data_centre, operator=Firmus), computed 2026-09-27. Cross-check: that polygon lies inside the westernmost part (265 ha) of title CT 152001/1 queried from the TAS LIST CadastreParcels ArcGIS REST service (source 10), next to the old pulp-mill stormwater ponds and the end of Pulp Mill Access Road. This places the point on the development platform named in the council report; it is not a surveyed building position (accuracy about +/-200 m).",
-   "mw": null,
-   "mw_note": "IT load not stated in any source read; 288 MW is maximum grid demand (see mw_grid)",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 201.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 288 MW (\"maximum demand of 288MW\", Firmus FAQ) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 197.0,
+    "high": 236.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 288.0,
    "mw_grid_note": "Firmus FAQ: 'The Bell Bay site will draw approximately 288 MW' and 'a new baseload user with a maximum demand of 288MW'; connects to three 220 kV TasNetworks lines on site. The council agenda does not state a MW figure. Pulse Tasmania (Jul 2026, source 9) said 'around 300 megawatts'.",
    "cost": 2700.0,
@@ -9131,7 +9145,8 @@
     "IT MW not published (288 MW is maximum grid demand)",
     "cost $2.7bn is from a Minister's remark only; no developer/council capital value found",
     "builder not appointed/announced",
-    "refresh 2026-11-18: TASCAT appeals still unresolved at 10 Nov 2026 (EPA sought to join Firmus's appeal); funding not fully secured (ABC 21 Oct 2026)"
+    "refresh 2026-11-18: TASCAT appeals still unresolved at 10 Nov 2026 (EPA sought to join Firmus's appeal); funding not fully secured (ABC 21 Oct 2026)",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -10352,10 +10367,14 @@
    "lat": -37.82219,
    "lon": 144.91544,
    "geo_note": "geocoded: centroid of OSM building \"Equinix ME2\" (OSM address 522-578 Lorimer St vs 552-578 in sources)",
-   "mw": null,
-   "mw_note": "not published by Equinix; aggregators give 3 MW ('Total power 3000 kW', 3 kW per cabinet — inflect, source 11; datacentermap 2-3 MW, source 6) — unverified; ~3,000 cabinets at full build after phase 3 (source 9)",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 10.8,
+   "mw_note": "ESTIMATE, not a published figure. Equinix: ~3,000 cabinets at full build (after phase 3), minimum 4 kVA per cabinet = 12 MVA IT; x0.9 power factor = 10.8 MW. Low end is the aggregator figure \"Total power 3000 kW\" (inflect), probably phase 1 only.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 3.0,
+    "high": 12.0,
+    "method": "cabinets x design density"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": 116.0,
@@ -10392,7 +10411,8 @@
    "questions": [
     "scope: MW not published; aggregators suggest ~3 MW (< 5 MW threshold) — likely out of scope",
     "builder not found",
-    "planning ref PA1600153 attributed to ME2 by inference from a combined ME1/ME2 list entry"
+    "planning ref PA1600153 attributed to ME2 by inference from a combined ME1/ME2 list entry",
+    "mw_it is an estimate (cabinets x design density); replace with a published IT figure if one appears"
    ],
    "checked": "2026-09-27",
    "sources": [
@@ -10470,10 +10490,14 @@
    "lat": -37.56478,
    "lon": 144.95114,
    "geo_note": "geocoded: Nominatim address point 80B Kinloch Court, Craigieburn (nearest match to 80 Kinloch Ct)",
-   "mw": null,
-   "mw_note": "not stated in delegate report. Scale: two double-storey data centre buildings, GFA 8,449 sqm (A) + 11,910 sqm (B), 20,682 sqm all built form, plus shared 8,000 sqm substation",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 38.0,
+   "mw_note": "ESTIMATE, not a published figure. Published GFA 20,359 m2 (two data centre buildings 8,449 + 11,910 m2 (delegate report); shared 8,000 m2 substation) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 30.0,
+    "high": 48.0,
+    "method": "floor area / 540 m2 per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -10512,7 +10536,8 @@
     "exact decision date (4 Oct 2024 vs 17 Sep 2024) unverified; 20 Aug 2025 decision unexplained",
     "Feb 2026 Craigieburn data centre site sale (~$40m, Green Street) may relate to this site",
     "MW, cost, jobs not found",
-    "construction status unknown"
+    "construction status unknown",
+    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -10565,10 +10590,14 @@
    "lat": -37.82254,
    "lon": 144.85884,
    "geo_note": "geocoded: centroid of OSM building \"Microsoft MEL04\", 20-28 Cawley Rd",
-   "mw": null,
-   "mw_note": "Microsoft does not publish MW per building",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 11.4,
+   "mw_note": "ESTIMATE, not a published figure. Published cost A$150m (\"$150 million\" at lodgement (Urban Developer, 22 Mar 2022); ~5,000 m2 data and plant area) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 10.6,
+    "high": 15.0,
+    "method": "cost / A$13.2m per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": 150.0,
@@ -10604,7 +10633,8 @@
    "paused": "",
    "questions": [
     "planning permit number and dates not found (Maribyrnong register not reachable)",
-    "MW not public (~5,000 sqm data storage and plant area + on-site substation)"
+    "MW not public (~5,000 sqm data storage and plant area + on-site substation)",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-09-27",
    "sources": [
@@ -11235,10 +11265,14 @@
    "lat": -37.8013,
    "lon": 144.8698,
    "geo_note": "geocoded: centroid of OSM building \"Goldsborough Mort Wool Store\", 63 Sunshine Rd - inside the development site, but Woolpert/Greenbox say the new data centre is 'sited adjacent to' the heritage woolstore, so the DC building itself is likely slightly south/west of this point; kept as site-level point",
-   "mw": null,
-   "mw_note": "MW not disclosed in any fetched source (Urban Developer, Woolpert, Greenbox, Westsider, SBS); Westsider: 'an estimated thirty-two backup generators' and 510,000 L diesel; three+ data halls over four storeys. No MW estimate made",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 61.0,
+   "mw_note": "ESTIMATE, not a published figure. Published cost A$800m (\"development cost of $800 million\" (Urban Developer 24 Jan 2025); ~32 backup generators, 3+ data halls over 4 storeys) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 57.0,
+    "high": 80.0,
+    "method": "cost / A$13.2m per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": 800.0,
@@ -11275,7 +11309,8 @@
    "questions": [
     "scope: MW capacity unknown - need to confirm >= 5 MW (32 backup generators suggests well above 5 MW, but not stated)",
     "builder and construction start unknown",
-    "planning.lodged date unknown (register blocked)"
+    "planning.lodged date unknown (register blocked)",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -12034,7 +12069,7 @@
    },
    "year": "2027",
    "confidence": "low",
-   "review": "Baxtel now lists MEL-C 'In Doubt'; Aljasser Group bought 185 Leakes Rd site Feb 2026; Vantage plans unconfirmed - under_construction unsupported, consider removing from scope",
+   "review": "Baxtel now lists MEL-C 'In Doubt'; Aljasser Group bought 185 Leakes Rd site Feb 2026; Vantage plans unconfirmed - under_construction unsupported, consider removing from scope; site sold Feb 2026, Baxtel \"In Doubt\": status under_construction unsupported",
    "paused": "",
    "questions": [
     "scope: existence unverified - only Baxtel lists MEL-C ('Under Construction / Planned', 2 floors, Year Planned 2027); Vantage's own site shows only MEL1 (Tullamarine); no Vantage Truganina land deal or permit found",
@@ -12189,10 +12224,14 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
-   "mw": null,
-   "mw_note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.1 has 4 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~25MW of 150MW - estimate only, not recorded as value. DC1 assumed to correspond to DA building MA.1.",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 25.0,
+   "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 4 of 24 halls = 25.0 MW; by floor area (9,429 of 63,210 m2) = 22.4 MW. Range spans the two.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 22.0,
+    "high": 25.0,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "not stated; acoustic report assumes five 55MVA transformers in the future substation (src 7), which is a separate DA (condition 13)",
    "cost": 415.0,
@@ -12240,7 +12279,8 @@
     "whether A$415m DA value covers stage 1 only or the whole campus",
     "exact construction start date",
     "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)",
-    "construction jobs: CDC Sep 2026 says only 'hundreds of local jobs' (no figure)"
+    "construction jobs: CDC Sep 2026 says only 'hundreds of local jobs' (no figure)",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -12323,10 +12363,14 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
-   "mw": null,
-   "mw_note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.2 has 8 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~50MW of 150MW - estimate only, not recorded as value. DC2 assumed to correspond to DA building MA.2.",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 50.0,
+   "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 8 of 24 halls = 50.0 MW; by floor area (19,694 of 63,210 m2) = 46.7 MW. Range spans the two.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 47.0,
+    "high": 50.0,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "not stated; acoustic report assumes five 55MVA transformers in the future substation (src 7), which is a separate DA (condition 13)",
    "cost": null,
@@ -12372,7 +12416,8 @@
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
     "construction timing of this later stage unknown",
-    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)"
+    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -12450,10 +12495,14 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
-   "mw": null,
-   "mw_note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.3 has 6 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~37.5MW of 150MW - estimate only, not recorded as value. DC3 assumed to correspond to DA building MA.3.",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 38.0,
+   "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 6 of 24 halls = 37.5 MW; by floor area (16,220 of 63,210 m2) = 38.5 MW. Range spans the two.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 38.0,
+    "high": 38.0,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "not stated; acoustic report assumes five 55MVA transformers in the future substation (src 7), which is a separate DA (condition 13)",
    "cost": null,
@@ -12499,7 +12548,8 @@
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
     "construction timing of this later stage unknown",
-    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)"
+    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -12577,10 +12627,14 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
-   "mw": null,
-   "mw_note": "per-building IT MW not stated. Campus: 150MW IT capacity (CDC deputation, src 1); 145MW in Stantec acoustic report (src 7); 200MW marketed by CDC/Developed (src 4, 9). Building MA.4 has 6 of the campus's 24 data halls (site plan, src 7); pro-rata by halls would be ~37.5MW of 150MW - estimate only, not recorded as value. DC4 assumed to correspond to DA building MA.4.",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 38.0,
+   "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 6 of 24 halls = 37.5 MW; by floor area (17,867 of 63,210 m2) = 42.4 MW. Range spans the two.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 38.0,
+    "high": 42.0,
+    "method": "campus figure split"
+   },
    "mw_grid": null,
    "mw_grid_note": "not stated; acoustic report assumes five 55MVA transformers in the future substation (src 7), which is a separate DA (condition 13)",
    "cost": null,
@@ -12626,7 +12680,8 @@
     "builder unknown",
     "per-building IT MW not stated (campus 150MW in DA vs 200MW marketed)",
     "construction timing of this later stage unknown",
-    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)"
+    "DCn-to-MA.n building mapping assumed (datacentermap naming vs DA plan labels)",
+    "mw_it is an estimate (campus figure split); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -16037,10 +16092,14 @@
    "lat": -33.8072,
    "lon": 150.8515,
    "geo_note": "approximate: centroid of Eastern Creek NSW (postcode 2766) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 350.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 500 MW (\"500MVA data centre\", NSW portal; \"up to 500 MW of power capacity\", w.media) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 342.0,
+    "high": 410.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -16076,7 +16135,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "portal status 2026-11-18: More Information Required; not determined"
+    "portal status 2026-11-18: More Information Required; not determined",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -16274,10 +16334,14 @@
    "lat": -33.7935,
    "lon": 151.1345,
    "geo_note": "approximate: centroid of Macquarie Park NSW (postcode 2113) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 70.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 100 MW (\"MPark Stage 2 holds roughly 100MW of secured power\", Stockland 1Q27 via w.media; may duplicate stockland-road-1 or stockland-khartoum-1-5) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 68.0,
+    "high": 82.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -16309,11 +16373,12 @@
    },
    "year": null,
    "confidence": "medium",
-   "review": "",
+   "review": "may duplicate stockland-road-1 / stockland-khartoum-1-5 (MPark Stage 2)",
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "refresh 2026-11-18: still on IDA list (City of Ryde) with no planning reference; could be Road 1 (SSD-80814238, approved 1 Oct 2026) or another MPark building - unconfirmed"
+    "refresh 2026-11-18: still on IDA list (City of Ryde) with no planning reference; could be Road 1 (SSD-80814238, approved 1 Oct 2026) or another MPark building - unconfirmed",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -16879,10 +16944,14 @@
    "lat": -37.562,
    "lon": 144.874,
    "geo_note": "approximate: centroid of Mickleham VIC (postcode 3064) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 379.0,
+   "mw_note": "ESTIMATE, not a published figure. Published cost A$5000m (A$5bn+ (W.Media Jul 2026 said ~A$4bn); 7 buildings. A W.Media \"354 MW\" figure appears to be AirTrunk MEL2, not this site) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 355.0,
+    "high": 500.0,
+    "method": "cost / A$13.2m per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -16926,7 +16995,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "EPBC referral number not found; DFP decision pending"
+    "EPBC referral number not found; DFP decision pending",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -16964,10 +17034,14 @@
    "lat": -37.76866,
    "lon": 144.67559,
    "geo_note": "geocoded: ArcGIS World Geocoder, PointAddress score 100 for \"433 Mount Atkinson Road, Truganina VIC 3029\" (2026-11-18)",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 126.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 180 MW (about 180 MVA, federal AIPP summary for Goodman MEL02 Building A (search snippet, PDF not opened; site link inferred from applicant)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 123.0,
+    "high": 148.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -17003,7 +17077,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "MW not stated - check >=5MW"
+    "MW not stated - check >=5MW",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -17280,10 +17355,14 @@
    "lat": -37.6651,
    "lon": 144.9557,
    "geo_note": "approximate: centroid of Campbellfield VIC (postcode 3061) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 83.0,
+   "mw_note": "ESTIMATE, not a published figure. Published cost A$1100m (A$1.1bn, 6 buildings, former Ford site) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 78.0,
+    "high": 110.0,
+    "method": "cost / A$13.2m per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -17318,7 +17397,8 @@
    "review": "",
    "paused": "",
    "questions": [
-    "pipeline record from discovery only; per-facility collection not yet done"
+    "pipeline record from discovery only; per-facility collection not yet done",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -17351,10 +17431,14 @@
    "lat": -38.08936,
    "lon": 145.33028,
    "geo_note": "geocoded: ArcGIS World Geocoder, PointAddress score 100 for \"585 Berwick-Cranbourne Road, Clyde North VIC 3978\" (2026-11-18)",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 85.0,
+   "mw_note": "ESTIMATE, not a published figure. Published cost A$1120m (A$1.12bn project value (W.Media); 2 buildings) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 79.0,
+    "high": 112.0,
+    "method": "cost / A$13.2m per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": 1120.0,
@@ -17391,7 +17475,8 @@
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "developer: some reports say Goodman submitted the proposal (two buildings on 16.2 ha of a 53.2 ha site); Galileo Group owns land",
-    "MW not stated"
+    "MW not stated",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -17634,7 +17719,7 @@
    },
    "year": null,
    "confidence": "medium",
-   "review": "",
+   "review": "stages 6-7 likely inside nextdc-m3 225 MW campus figure; MW left blank to avoid double count",
    "paused": "2026-11-09: NEXTDC paused M3 expansion and all uncontracted projects",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
@@ -18068,9 +18153,9 @@
    "lat": -37.8171,
    "lon": 144.9419,
    "geo_note": "approximate: centroid of Docklands VIC (postcode 3008) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
+   "mw": 1.1,
+   "mw_note": "\"currently operates with 1.1MW of power\" (W.Media, 23 Jun 2026); 1.25 MW at launch. Below the 5 MW floor",
+   "mw_basis": "total",
    "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "",
@@ -18103,7 +18188,7 @@
    },
    "year": null,
    "confidence": "low",
-   "review": "",
+   "review": "published 1.1 MW total: below 5 MW floor, scope",
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done"
@@ -18114,6 +18199,11 @@
      "n": 1,
      "url": "https://www.datacentermap.com/australia/melbourne/",
      "desc": ""
+    },
+    {
+     "n": 2,
+     "url": "https://w.media/",
+     "desc": "W.Media 23 Jun 2026 — accessed 2026-12-15 — supports: total MW figure"
     }
    ]
   },
@@ -18216,10 +18306,14 @@
    "lat": -27.6667,
    "lon": 152.8167,
    "geo_note": "approximate: centroid of Swanbank QLD (postcode 4306) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 153.0,
+   "mw_note": "ESTIMATE, not a published figure. Published GFA 82,576 m2 (82,576 m2 GFA, 10 storeys (2285/2026/MCU)) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence.",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 120.0,
+    "high": 196.0,
+    "method": "floor area / 540 m2 per MW"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -18255,7 +18349,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "refresh 2026-11-18: no Ipswich decision found"
+    "refresh 2026-11-18: no Ipswich decision found",
+    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -18365,10 +18460,14 @@
    "lat": -27.31856,
    "lon": 152.9726,
    "geo_note": "Geocoded 2026-09-27 from '83 Kremzow Road, Brendale QLD 4500' with the ArcGIS World Geocoder (PointAddress, score 100).",
-   "mw": null,
-   "mw_note": "Per-building IT MW not published. Private Energy Partners (Quinbrook affiliate) states '500 MW-IT potential data centre capacity on-site' and the precinct 'is capable of hosting 500MW of capacity' - a site-potential figure, not an approved or designed load, so not entered as the value.",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 500.0,
+   "mw_note": "ESTIMATE, not a published figure. Quinbrook affiliate states \"500 MW-IT potential data centre capacity on-site\" (a site-potential figure, not a designed load); 800 MW site supply / 1.43 = 559 gives the high end",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 500.0,
+    "high": 559.0,
+    "method": "published site potential"
+   },
    "mw_grid": 800.0,
    "mw_grid_note": "Quinbrook 2022: 'up to 800 MWs of power supply capacity' via South Pine substation (three HV connections) - site supply capacity shared with the BESS (780 MW / 3,073 MWh across Stages 1-3, source 9), not DC demand.",
    "cost": 2500.0,
@@ -18408,7 +18507,8 @@
     "location of any future data centre pad within the '30 ha' campus unknown (Lot 121 M31114 appears fully allocated to BESS per May 2026 map)",
     "per-building IT MW, tenant, cost split and jobs unknown; revisit if a DC DA (MCU for research and technology industry) is lodged",
     "status set to announced on 2026-09-28 (pipeline listing)",
-    "refresh 2026-11-18: no new data-centre DA lodged or approved found (search only; Moreton Bay DA register not re-checked)"
+    "refresh 2026-11-18: no new data-centre DA lodged or approved found (search only; Moreton Bay DA register not re-checked)",
+    "mw_it is an estimate (published site potential); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -18939,9 +19039,9 @@
    "lat": -35.2533,
    "lon": 139.4561,
    "geo_note": "approximate: centroid of Tailem Bend SA (postcode 5259) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
+   "mw": 1000.0,
+   "mw_note": "InDaily (6 Nov 2026) gives 1,000 MW for Tailem Bend; with Stirling North (1,300 MW) this sums to Firmus's stated \"2.3 GW planned critical IT load across our two SA sites\". IT basis inferred from that sum. Firmus site page headline is 1.2 GW (probably total)",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "",
@@ -18996,6 +19096,11 @@
      "n": 3,
      "url": "https://www.indailysa.com.au/news/just-in/2026/11/06/major-data-centre-proposal-leaves-sa-council-in-the-dark",
      "desc": "InDaily, 'Major data centre proposal leaves SA council in the dark' (6 Nov 2026). (accessed 2026-11-18, read). Supports: Firmus plans a 1,000MW facility at Tailem Bend; both SA projects backed by a 12-year 600MW supply deal with Gunvor."
+    },
+    {
+     "n": 4,
+     "url": "https://firmus.co/",
+     "desc": "Firmus SA sites page; InDaily 6 Nov 2026 — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -19072,10 +19177,14 @@
    "lat": -32.4952,
    "lon": 137.7894,
    "geo_note": "approximate: centroid of Port Augusta SA (postcode 5700) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 833.0,
+   "mw_note": "ESTIMATE, not a published figure. Published headline 1000 MW (\"could ultimately scale to 1GW\") does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 685.0,
+    "high": 1000.0,
+    "method": "headline MW, basis unstated"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -19111,7 +19220,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "refresh 2026-11-18: no change found; note separate Firmus 1,300MW proposal near Stirling North (Port Augusta council area), InDaily 6 Nov 2026 - a different project"
+    "refresh 2026-11-18: no change found; note separate Firmus 1,300MW proposal near Stirling North (Port Augusta council area), InDaily 6 Nov 2026 - a different project",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -19577,10 +19687,14 @@
    "lat": -32.790799,
    "lon": 151.479,
    "geo_note": "site co-ordinates in SSD application form",
-   "mw": null,
-   "mw_note": "IT load not found",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 385.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 550.5 MW (\"total power consumption of 550.5 megawatts\", application form) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 377.0,
+    "high": 451.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 550.5,
    "mw_grid_note": "'550.5 megawatt (MW) data centre' total power (application form); scoping report said 540 MW",
    "cost": 3709.8,
@@ -19632,7 +19746,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "building shell approved via CDC; check whether shell construction has started"
+    "building shell approved via CDC; check whether shell construction has started",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -19758,10 +19873,14 @@
    "lat": -34.061877,
    "lon": 150.790134,
    "geo_note": "geocoded with ArcGIS World Geocoder (PointAddress, score 100) from 192 Narellan Road, Campbelltown",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 70.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 100 MW (\"Ultimate Power Capacity 100 Megawatts (MW) total load\", scoping report) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 68.0,
+    "high": 82.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 100.0,
    "mw_grid_note": "'100 megawatt data centre' / 'Ultimate Power Capacity 100 Megawatts (MW) total load'",
    "cost": null,
@@ -19805,7 +19924,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "two buildings in two stages"
+    "two buildings in two stages",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -19916,10 +20036,14 @@
    "lat": -33.831375,
    "lon": 150.826,
    "geo_note": "site co-ordinates in SSD application form",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 94.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 134.4 MW (\"maximum power consumption of 134.4 megawatts\", application form) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 92.0,
+    "high": 110.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 134.4,
    "mw_grid_note": "'maximum power consumption of 134.4 megawatts', two buildings",
    "cost": 1790.82,
@@ -19972,7 +20096,8 @@
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "NEXTDC paused uncontracted developments (Oct-Nov 2026); check whether Phase 2 assessment continues",
-    "already mentioned in facilities/nextdc-s4 open_questions"
+    "already mentioned in facilities/nextdc-s4 open_questions",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -20088,9 +20213,9 @@
    "lat": -38.034804,
    "lon": 144.290991,
    "geo_note": "geocoded with ArcGIS World Geocoder (PointAddress, score 100) from 715 Ballan Road, Moorabool",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
+   "mw": 480.0,
+   "mw_note": "\"a proposed IT capacity of 480MW\" (W.Media, 8 Dec 2026); earlier reports said 400 MW IT",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": 480.0,
    "mw_grid_note": "The Urban Developer: 480 MW (IT vs total not stated); Baxtel/DCD report 400 MW",
@@ -20161,6 +20286,11 @@
      "n": 3,
      "url": "https://baxtel.com/news/hyperdc-files-plans-for-400mw-data-center-campus-west-of-melbourne",
      "desc": "Baxtel, 'HyperDC files plans for 400MW data center campus west of Melbourne' — accessed 2026-11-18 — supports: 400 MW alternative figure (search snippet)"
+    },
+    {
+     "n": 4,
+     "url": "https://w.media/",
+     "desc": "W.Media, CDC takes over HyperDC Moorabool campus, 8 Dec 2026 — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -20176,10 +20306,14 @@
    "lat": -34.8229956,
    "lon": 139.0693601,
    "geo_note": "geocoded with ArcGIS World Geocoder: postcode 5236 centroid (Tungkillo); site not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 1000.0,
+   "mw_note": "ESTIMATE, not a published figure. Published headline 1200 MW (\"approximately 1.2GW data centre and energy hub\") does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 822.0,
+    "high": 1200.0,
+    "method": "headline MW, basis unstated"
+   },
    "mw_grid": 1200.0,
    "mw_grid_note": "1,200 MW proposed hyperscale hub; includes gas-fired generation and two substations",
    "cost": null,
@@ -20215,7 +20349,8 @@
    "paused": "2026-11-12: developer paused the project; no DA this year",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "paused 12 Nov 2026: no development application this year after community opposition"
+    "paused 12 Nov 2026: no development application this year after community opposition",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -20243,9 +20378,9 @@
    "lat": -32.5175101,
    "lon": 137.8166318,
    "geo_note": "geocoded with ArcGIS World Geocoder: postcode 5710 centroid; site is ~4.5 km SE of Stirling North, not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
+   "mw": 1300.0,
+   "mw_note": "InDaily (6 Nov 2026) gives 1,300 MW for Stirling North; sums with Tailem Bend to Firmus's \"2.3 GW planned critical IT load across our two SA sites\". IT basis inferred. Firmus page headline 1.5 GW (probably total)",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": 1300.0,
    "mw_grid_note": "1,300 MW per council report; ten AI data halls",
@@ -20291,6 +20426,11 @@
      "n": 1,
      "url": "https://www.indailysa.com.au/news/just-in/2026/11/06/major-data-centre-proposal-leaves-sa-council-in-the-dark",
      "desc": "InDaily, 'Major data centre proposal leaves SA council in the dark' (6 Nov 2026) — accessed 2026-11-18 — supports: Firmus, 1,300 MW, site 4.5 km SE of Stirling North, council report 13 Oct 2026, DA not lodged"
+    },
+    {
+     "n": 2,
+     "url": "https://firmus.co/",
+     "desc": "Firmus SA sites page; InDaily 6 Nov 2026 — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -20306,10 +20446,14 @@
    "lat": -35.3929,
    "lon": 149.164,
    "geo_note": "geocoded with ArcGIS World Geocoder: Hume ACT 2620 locality centroid; site not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 480.0,
+   "mw_note": "ESTIMATE, not a published figure. Published headline 576 MW (\"combined capacity of 576MW\", w.media) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 395.0,
+    "high": 576.0,
+    "method": "headline MW, basis unstated"
+   },
    "mw_grid": 576.0,
    "mw_grid_note": "preliminary plans: four buildings, 24 data halls, combined capacity 576 MW (IT vs total not stated)",
    "cost": null,
@@ -20346,7 +20490,8 @@
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "ESO rejected; CDC says project at early stage and being refined (Oct 2026)",
-    "ESO PDF on planning.act.gov.au not retrievable (HTML returned)"
+    "ESO PDF on planning.act.gov.au not retrievable (HTML returned)",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -20374,9 +20519,9 @@
    "lat": -16.836,
    "lon": 132.8107,
    "geo_note": "geocoded with ArcGIS World Geocoder: Murranji locality; site not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
+   "mw": 1000.0,
+   "mw_note": "\"total information technology (IT) capacity of 1 gigawatt\", two 500 MW phases (NT EPA referral, via RenewEconomy/EDO)",
+   "mw_basis": "it",
    "mw_est": null,
    "mw_grid": 1000.0,
    "mw_grid_note": "1 GW off-grid (solar, gas, battery)",
@@ -20427,6 +20572,11 @@
      "n": 2,
      "url": "https://ntepa.nt.gov.au/your-business/public-registers/environmental-impact-assessments-register/assessments-in-progress-register/project-ares",
      "desc": "NT EPA, Project Ares (proponent Energy North Pty Ltd) assessment register — accessed 2026-11-18 — supports: proponent, Murranji Station, referral; notice of decision EP2026/052 (search snippet)"
+    },
+    {
+     "n": 3,
+     "url": "https://reneweconomy.com.au/",
+     "desc": "RenewEconomy / NT EPA referral — accessed 2026-12-15 — supports: it MW figure"
     }
    ]
   },
@@ -20442,10 +20592,14 @@
    "lat": -38.2345026,
    "lon": 146.394531,
    "geo_note": "geocoded with ArcGIS World Geocoder: Morwell postcode 3840 centroid; 123 ha site next to former Hazelwood Power Station not geocoded",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 503.0,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 720 MW (\"a gross power capacity of up to 720 MW\", Keppel release 15 Jan 2026) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 493.0,
+    "high": 590.0,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 720.0,
    "mw_grid_note": "720 MW power capacity across phases (IT vs total not stated)",
    "cost": 10000.0,
@@ -20481,7 +20635,8 @@
    "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "announced Feb 2026 (before refresh window) but missing from master; planning application to Latrobe City Council expected"
+    "announced Feb 2026 (before refresh window) but missing from master; planning application to Latrobe City Council expected",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-11-18",
    "sources": [
@@ -20504,10 +20659,14 @@
    "lat": -37.8050766,
    "lon": 144.6775985,
    "geo_note": "geocoded with ArcGIS World Geocoder from \"1005 Boundary Road, Tarneit VIC 3029\" (match \"1005 Boundary Road, Tarneit, Melbourne, Victoria, 3029\", score 100)",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 720.0,
+   "mw_note": "ESTIMATE, not a published figure. Published headline 864 MW (\"4x216MW data centre campus with four buildings\" (Debtwire, 15 Oct 2026); Debtwire quotes MEL02 at 252 MW where STACK says 250 MW critical, so 864 MW may well be IT, but it is not stated) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 592.0,
+    "high": 864.0,
+    "method": "headline MW, basis unstated"
+   },
    "mw_grid": 864.0,
    "mw_grid_note": "4 x 216 MW per loan reporting; IT vs total not stated",
    "cost": null,
@@ -20542,7 +20701,8 @@
    "review": "",
    "paused": "",
    "questions": [
-    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
    ],
    "checked": "2026-12-15",
    "sources": [
@@ -20632,10 +20792,14 @@
    "lat": -33.2612946,
    "lon": 151.447938,
    "geo_note": "geocoded with ArcGIS World Geocoder from \"30 Lucca Road, Wyong NSW 2259\" (match \"30 Lucca Road, Wyong, Central Coast, New South Wales, 2259\", score 100)",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 80.0,
+   "mw_note": "ESTIMATE, not a published figure. Published headline 96 MW (\"load capacity of 96 MW\", NSW portal SSD-148199991) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 66.0,
+    "high": 96.0,
+    "method": "headline MW, basis unstated"
+   },
    "mw_grid": 96.0,
    "mw_grid_note": "\"load capacity of 96 MW\"; IT vs total not stated",
    "cost": null,
@@ -20670,7 +20834,8 @@
    "review": "",
    "paused": "",
    "questions": [
-    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
    ],
    "checked": "2026-12-15",
    "sources": [
@@ -20764,10 +20929,14 @@
    "lat": -10.4217,
    "lon": 105.6791,
    "geo_note": "APPROXIMATE: Flying Fish Cove settlement centroid; site not published",
-   "mw": null,
-   "mw_note": "",
-   "mw_basis": null,
-   "mw_est": null,
+   "mw": 4.9,
+   "mw_note": "ESTIMATE, not a published figure. Published total power or demand 7 MW (energy supply requested for a \"7 MW data facility\" (Reuters, Nov 2025)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 4.8,
+    "high": 5.7,
+    "method": "total power / 1.43"
+   },
    "mw_grid": 7.0,
    "mw_grid_note": "energy supply requested for a 7 MW data centre; IT vs total not stated",
    "cost": null,
@@ -20803,7 +20972,8 @@
    "paused": "",
    "questions": [
     "discovery record only (sweep 2026-12-15)",
-    "scope: 7 MW is an energy request; IT load may be below the 5 MW floor"
+    "scope: 7 MW is an energy request; IT load may be below the 5 MW floor",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
    "checked": "2026-12-15",
    "sources": [
@@ -20981,9 +21151,9 @@
    "operator": "Stockland / John Boyd Properties",
    "state": "NSW",
    "suburb": "Arncliffe",
-   "mw": null,
-   "mw_basis": null,
-   "mw_note": "",
+   "mw": 47.0,
+   "mw_basis": "estimate",
+   "mw_note": "floor area / 540 m2 per MW, range 37-60. Published GFA 25,400 m2 (one 4-storey data centre of 25,400 m2 in the dropped masterplan) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence.",
    "stage": "announced",
    "outcome": "dropped",
    "date": "2026-11-08",
@@ -21035,9 +21205,9 @@
    "operator": "AirTrunk",
    "state": "NSW",
    "suburb": "Blacktown",
-   "mw": null,
-   "mw_basis": null,
-   "mw_note": "",
+   "mw": 183.0,
+   "mw_basis": "estimate",
+   "mw_note": "backup generator capacity, range 137-229. EPA response to the 2020 EIS: 216-222 diesel generators of 1.8 MW, total \"388.8 - 397.4 MW\". IT = generator MW / 1.43 (total-to-IT) / 1.2-2.0 (generator redundancy). The A$472m cost (2020) would imply far less (~36 MW at A$13.2m/MW), so low confidence.",
    "stage": "lodged",
    "outcome": "withdrawn",
    "date": null,

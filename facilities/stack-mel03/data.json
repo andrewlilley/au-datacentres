@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 720,
+    "basis": "estimate",
+    "low": 592,
+    "high": 864,
+    "method": "headline MW, basis unstated",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published headline 864 MW (\"4x216MW data centre campus with four buildings\" (Debtwire, 15 Oct 2026); Debtwire quotes MEL02 at 252 MW where STACK says 250 MW critical, so 864 MW may well be IT, but it is not stated) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated)."
   },
   "mw_grid": {
     "value": 864,
@@ -104,6 +108,7 @@
   },
   "last_checked": "2026-12-15",
   "open_questions": [
-    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
   ]
 }

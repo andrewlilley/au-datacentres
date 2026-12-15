@@ -38,9 +38,13 @@
     "note": "owner/operator (Canberra Data Centres Pty Ltd)"
   },
   "mw_it": {
-    "value": null,
+    "value": 14.0,
+    "basis": "estimate",
+    "low": 13.7,
+    "high": 16.4,
+    "method": "total power / 1.43",
     "source": null,
-    "note": "not stated in DA documents or CDC material"
+    "note": "ESTIMATE, not a published figure. Published total power or demand 20 MW (\"calculated demand for the Hu6 development is circa 20MVA\", Stantec infrastructure report 17 Oct 2024 (MVA taken as MW)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46)."
   },
   "mw_grid": {
     "value": null,
@@ -112,6 +116,7 @@
   "open_questions": [
     "IT MW unknown (site demand ~20 MVA)",
     "builder unknown",
-    "construction start/end dates not found"
+    "construction start/end dates not found",
+    "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
   ]
 }

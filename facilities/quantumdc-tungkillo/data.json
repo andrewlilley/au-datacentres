@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 1000,
+    "basis": "estimate",
+    "low": 822,
+    "high": 1200,
+    "method": "headline MW, basis unstated",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published headline 1200 MW (\"approximately 1.2GW data centre and energy hub\") does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated)."
   },
   "mw_grid": {
     "value": 1200,
@@ -105,6 +109,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "paused 12 Nov 2026: no development application this year after community opposition"
+    "paused 12 Nov 2026: no development application this year after community opposition",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
   ]
 }

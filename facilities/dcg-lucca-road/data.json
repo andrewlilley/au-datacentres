@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 80,
+    "basis": "estimate",
+    "low": 66,
+    "high": 96,
+    "method": "headline MW, basis unstated",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published headline 96 MW (\"load capacity of 96 MW\", NSW portal SSD-148199991) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated)."
   },
   "mw_grid": {
     "value": 96,
@@ -104,6 +108,7 @@
   },
   "last_checked": "2026-12-15",
   "open_questions": [
-    "discovery record only (sweep 2026-12-15); per-facility collection not yet done"
+    "discovery record only (sweep 2026-12-15); per-facility collection not yet done",
+    "mw_it is an estimate (headline MW, basis unstated); replace with a published IT figure if one appears"
   ]
 }

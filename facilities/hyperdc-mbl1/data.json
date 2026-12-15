@@ -38,9 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 480,
+    "basis": "it",
+    "source": 4,
+    "note": "\"a proposed IT capacity of 480MW\" (W.Media, 8 Dec 2026); earlier reports said 400 MW IT"
   },
   "mw_grid": {
     "value": 480,

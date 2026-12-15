@@ -38,9 +38,13 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
+    "value": 153,
+    "basis": "estimate",
+    "low": 120,
+    "high": 196,
+    "method": "floor area / 540 m2 per MW",
     "source": null,
-    "note": ""
+    "note": "ESTIMATE, not a published figure. Published GFA 82,576 m2 (82,576 m2 GFA, 10 storeys (2285/2026/MCU)) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence."
   },
   "mw_grid": {
     "value": null,
@@ -105,6 +109,7 @@
   "last_checked": "2026-11-18",
   "open_questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
-    "refresh 2026-11-18: no Ipswich decision found"
+    "refresh 2026-11-18: no Ipswich decision found",
+    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears"
   ]
 }

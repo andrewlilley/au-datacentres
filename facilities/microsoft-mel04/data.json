@@ -38,9 +38,13 @@
     "note": "Microsoft owns site (bought 2021 for $90m per source 2)"
   },
   "mw_it": {
-    "value": null,
+    "value": 11.4,
+    "basis": "estimate",
+    "low": 10.6,
+    "high": 15.0,
+    "method": "cost / A$13.2m per MW",
     "source": null,
-    "note": "Microsoft does not publish MW per building"
+    "note": "ESTIMATE, not a published figure. Published cost A$150m (\"$150 million\" at lodgement (Urban Developer, 22 Mar 2022); ~5,000 m2 data and plant area) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence."
   },
   "mw_grid": {
     "value": null,
@@ -113,6 +117,7 @@
   "last_checked": "2026-09-27",
   "open_questions": [
     "planning permit number and dates not found (Maribyrnong register not reachable)",
-    "MW not public (~5,000 sqm data storage and plant area + on-site substation)"
+    "MW not public (~5,000 sqm data storage and plant area + on-site substation)",
+    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
   ]
 }

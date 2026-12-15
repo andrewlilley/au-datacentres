@@ -38,9 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 1000,
+    "basis": "it",
+    "source": 3,
+    "note": "\"total information technology (IT) capacity of 1 gigawatt\", two 500 MW phases (NT EPA referral, via RenewEconomy/EDO)"
   },
   "mw_grid": {
     "value": 1000,
