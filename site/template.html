@@ -144,7 +144,8 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .brow{display:grid;grid-template-columns:minmax(120px,190px) 1fr;align-items:center;gap:10px;padding:3px 0;position:relative}
 .brow .bl{font-size:13.5px;line-height:1.2}
 .brow .bl small{display:block;color:var(--muted);font-size:11.5px}
-.btrack{display:flex;align-items:center;gap:8px;padding-right:76px}
+.btrack{display:flex;align-items:center;padding-right:170px}
+.bfills{display:flex;flex:1;min-width:0}
 .bfill{height:18px;border-radius:0 4px 4px 0;flex:none}
 .bfill.operational{background:var(--op)}.bfill.under_construction{background:var(--uc)}.bfill.approved{background:var(--ap)}
 .bfill.lodged{background:color-mix(in srgb,var(--lg) 18%,transparent);box-shadow:inset 0 0 0 2px var(--lg)}
@@ -155,12 +156,12 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .bve{color:var(--muted)}
 .est{font-style:italic}
 .bfill.cancelled{background:repeating-linear-gradient(45deg,var(--wd) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1.5px var(--wd)}
-.bv{font:500 13px var(--f-mono);white-space:nowrap;margin-right:-76px}
+.bv{font:500 13px var(--f-mono);white-space:nowrap;margin-left:8px;margin-right:-170px}
 .bgrp{font:600 11px/1 var(--f-disp);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:10px 0 3px}
 .bgrp:first-of-type{margin-top:0}
 .bars .bnote{font-size:12px;color:var(--muted);margin:8px 0 0}
 .btip{position:absolute;z-index:3;background:var(--ink);color:var(--surface);font-size:12.5px;padding:6px 9px;border-radius:4px;pointer-events:none;white-space:nowrap;transform:translate(-50%,-100%);margin-top:-6px}
-@media (max-width:560px){.brow{grid-template-columns:110px 1fr}}
+@media (max-width:560px){.brow{grid-template-columns:110px 1fr}.btrack{padding-right:120px}.bv{margin-right:-120px;font-size:12px}.bve{display:block}}
 .cx{margin-top:36px}
 .cx h2{font:700 22px/1.2 var(--f-disp);margin:0 0 4px}
 .cx .lede2{color:var(--muted);font-size:14px;margin:0 0 12px;max-width:72ch}
@@ -443,7 +444,7 @@ function renderBars(){
   const tot=d=>bmode==="n"?d.n:d.mw+d.est;
   const max=Math.max(1,...Object.values(D).map(tot));
   $("#bbody").innerHTML=G.map(([g,rs])=>`<div class="bgrp">${g}</div>`+rs.map(([k,l,sub])=>{const d=D[k],w=(bmode==="n"?d.n:d.mw)/max*100,we=bmode==="mw"?d.est/max*100:0;
-    return `<div class="brow" data-k="${k}" data-tip="${esc(l)}: ${d.n} project${d.n===1?"":"s"} · ${fmtN(d.mw+d.est)} MW${d.ne?`, of which ~${fmtN(d.est)} estimated (${d.ne} project${d.ne===1?"":"s"})`:""}${d.miss?` · ${d.miss} unknown`:""}"><div class="bl">${l}${sub?`<small>${sub}</small>`:""}</div><div class="btrack"><div class="bfill ${k}${we?" joined":""}" style="width:${w?Math.max(w,.4):0}%"></div>${we?`<div class="bfill ${k} est" style="width:${Math.max(we,.4)}%"></div>`:""}<span class="bv">${bmode==="n"?d.n:fmtN(d.mw+d.est)+" MW"+(d.est?` <span class="bve">(~${fmtN(d.est)} est.)</span>`:"")}</span></div></div>`}).join("")).join("");
+    return `<div class="brow" data-k="${k}" data-tip="${esc(l)}: ${d.n} project${d.n===1?"":"s"} · ${fmtN(d.mw+d.est)} MW${d.ne?`, of which ~${fmtN(d.est)} estimated (${d.ne} project${d.ne===1?"":"s"})`:""}${d.miss?` · ${d.miss} unknown`:""}"><div class="bl">${l}${sub?`<small>${sub}</small>`:""}</div><div class="btrack"><span class="bfills" style="flex:0 0 ${Math.min(100,(w+we))}%"><div class="bfill ${k}${we?" joined":""}" style="width:${w+we?w/(w+we)*100:0}%"></div>${we?`<div class="bfill ${k} est" style="width:${we/(w+we)*100}%"></div>`:""}</span><span class="bv">${bmode==="n"?d.n:fmtN(d.mw+d.est)+" MW"+(d.est?` <span class="bve">(~${fmtN(d.est)} est.)</span>`:"")}</span></div></div>`}).join("")).join("");
   $("#bnote").textContent=bmode==="mw"?"Design IT capacity. The solid part of each bar is published figures; the paler outlined part is this register's estimates for projects with no published figure (see the method note below the table). Lodged and announced figures are headline numbers from applications and announcements, often whole campuses, so the planned bars overstate what is likely to be built.":"One project is one building or phase. Paused projects are shown only in the Paused bar, not their planning stage (they keep that stage in the table). Cancelled counts projects that stopped before construction (see Cancellations below).";
 }
 function renderCancels(){
