@@ -232,6 +232,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .jt td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 .jt td.r,.jt th.r{text-align:right;font-family:var(--f-mono);white-space:nowrap}
 .jt a{word-break:normal}
+.jcav{display:block;margin-top:4px;font-size:12px;color:var(--muted);font-style:italic}
 .jt{min-width:620px}
 @media (max-width:640px){
   .trow{grid-template-columns:1fr 104px;row-gap:4px}
@@ -575,7 +576,7 @@ function renderJobs(pool){
   // benchmarks
   const B=[
    ["This register",null,"Peak on-site workforce stated in planning documents (17 projects)",`${sig1(J.a)} × MW<sup>${sig1(J.b)}</sup>; ~280 at 50 MW, ~460 at 250 MW`,"5 (median, falls with size)"],
-   ["SemiAnalysis (2026)",SEMI,"On-site craft labour, US AI-era builds","~22,400 craft hours per MW (5k–35k across sites) = ~8 worker-years of labour in total. Spread over a ~15-month build, that is ~6 workers on site per MW on average and ~10 at the peak","Workers on site: ~6 average, ~10 peak. Total: ~8 worker-years"],
+   ["SemiAnalysis (2026)",SEMI,"On-site craft labour, US AI-era builds","~22,400 craft hours per MW (5k–35k across sites) = ~8 worker-years of labour in total. Spread over a ~15-month build, that is ~6 workers on site per MW on average and ~10 at the peak<span class=\"jcav\">May be biased high relative to the older benchmarks. SemiAnalysis sells a subscription model built on the labour-shortage story. It converts spending to hours using the average construction wage, although it reports data centre crews earn about 142% more, which overstates hours. Its figures are also from large US AI campuses.</span>","Workers on site: ~6 average, ~10 peak. Total: ~8 worker-years"],
    ["Older rules of thumb",SEMI,"Construction jobs per MW, as cited by SemiAnalysis (which calls them out of date)","","1.5–3.5"],
    ["Mandala for DCA (2026)",MAND,"Jobs supported to date, direct + supply chain, headcount not FTE","9,130 for the 1.6 GW built (4,190 direct)","5.7 (2.6 direct)"],
    ["Mandala for DCA (2026)",MAND,"Jobs supported building the 2026–2030 pipeline","18,930 for 2.3 GW","8.2"],

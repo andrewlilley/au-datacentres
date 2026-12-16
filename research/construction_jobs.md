@@ -28,6 +28,15 @@ under construction (published peak where there is one), it gives about
 | Erilyan (contractor), quoted in the Mandala report | workforce for next Melbourne and Sydney rollouts | 3,500 workers, up to 2,000 electricians (57%) |
 | Digital Infrastructure Institute, "How data centre jobs are counted" | ongoing operations, not construction | Firmus ~0.5 FTE per MW; 35–40 operators per 100 MW elsewhere |
 
+Caveat on SemiAnalysis: it may be biased high relative to the older
+benchmarks. It sells a subscription model built on the labour-shortage story,
+and calls the older 1.5–3.5 jobs/MW figures obsolete. It converts spending to
+hours using the average construction wage (~$51/h), although it reports data
+centre crews earn about 142% above the median, which overstates hours. Its
+benchmark sites are large US AI campuses (55-hour weeks, liquid cooling).
+Mandala/DCA is commissioned by the industry body, so it has its own
+incentive to report large job numbers.
+
 Applying SemiAnalysis's ~6 on site per MW on average to the ~3,400 MW
 under construction gives about 20,000. This register's planning-document
 curve gives about 10,000. A reasonable range for the on-site construction
