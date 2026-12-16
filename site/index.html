@@ -413,7 +413,7 @@ function renderSummary(){
   box.innerHTML=STATUS.slice(0,3).map(([s,l])=>{
     const rows=pool.filter(f=>f.status===s);
     const mw=rows.reduce((a,f)=>a+(f.mw||0),0),er=rows.filter(isEst),em=er.reduce((a,f)=>a+f.mw,0),miss=rows.filter(f=>f.mw==null).length;
-    return `<div class="stat"><span class="k"><i class="dot ${s}"></i>${l}</span><span class="n">${rows.length}</span><span class="s"><span class="num">${fmtN(mw)}</span> design MW${er.length?` · incl. ~${fmtN(em)} estimated (${er.length})`:""}${miss?` · ${miss} unknown`:""}</span></div>`;
+    return `<div class="stat"><span class="k"><i class="dot ${s}"></i>${l}</span><span class="n">${rows.length}</span><span class="s"><span class="num">${fmtN(mw)}</span> design MW${er.length?` · incl. ~${fmtN(em)} MW estimated (${er.length})`:""}${miss?` · ${miss} unknown`:""}</span></div>`;
   }).join("")+(()=>{
     const live=pool.filter(f=>CORE.has(f.status));
     const pipe=pool.filter(f=>f.status==="lodged"||f.status==="announced");
@@ -794,14 +794,14 @@ function renderBars(){
   const tot=d=>bmode==="n"?d.n:d.mw+d.est;
   const max=Math.max(1,...Object.values(D).map(tot));
   $("#bbody").innerHTML=G.map(([g,rs])=>`<div class="bgrp">${g}</div>`+rs.map(([k,l,sub])=>{const d=D[k],w=(bmode==="n"?d.n:d.mw)/max*100,we=bmode==="mw"?d.est/max*100:0;
-    return `<div class="brow" data-k="${k}" data-tip="${esc(l)}: ${d.n} project${d.n===1?"":"s"} · ${fmtN(d.mw+d.est)} MW${d.ne?`, of which ~${fmtN(d.est)} estimated (${d.ne} project${d.ne===1?"":"s"})`:""}${d.miss?` · ${d.miss} unknown`:""}"><div class="bl">${l}${sub?`<small>${sub}</small>`:""}</div><div class="btrack"><span class="bfills" style="flex:0 0 ${Math.min(100,(w+we))}%"><div class="bfill ${k}${we?" joined":""}" style="width:${w+we?w/(w+we)*100:0}%"></div>${we?`<div class="bfill ${k} est" style="width:${we/(w+we)*100}%"></div>`:""}</span><span class="bv">${bmode==="n"?d.n:fmtN(d.mw+d.est)+" MW"+(d.est?` <span class="bve">(~${fmtN(d.est)} est.)</span>`:"")}</span></div></div>`}).join("")).join("");
+    return `<div class="brow" data-k="${k}" data-tip="${esc(l)}: ${d.n} project${d.n===1?"":"s"} · ${fmtN(d.mw+d.est)} MW${d.ne?`, of which ~${fmtN(d.est)} MW estimated (${d.ne} project${d.ne===1?"":"s"})`:""}${d.miss?` · ${d.miss} unknown`:""}"><div class="bl">${l}${sub?`<small>${sub}</small>`:""}</div><div class="btrack"><span class="bfills" style="flex:0 0 ${Math.min(100,(w+we))}%"><div class="bfill ${k}${we?" joined":""}" style="width:${w+we?w/(w+we)*100:0}%"></div>${we?`<div class="bfill ${k} est" style="width:${we/(w+we)*100}%"></div>`:""}</span><span class="bv">${bmode==="n"?d.n:fmtN(d.mw+d.est)+" MW"+(d.est?` <span class="bve">(~${fmtN(d.est)} MW estimated)</span>`:"")}</span></div></div>`}).join("")).join("");
   $("#bnote").textContent=bmode==="mw"?"Design IT capacity. The solid part of each bar is published figures; the paler outlined part is this register's estimates for projects with no published figure (see the method note below the table). Lodged and announced figures are headline numbers from applications and announcements, often whole campuses, so the planned bars overstate what is likely to be built.":"One project is one building or phase. Paused projects are shown only in the Paused bar, not their planning stage (they keep that stage in the table). Cancelled counts projects that stopped before construction (see Cancellations below).";
 }
 function renderCancels(){
   const C=(DATA.cancellations||[]).filter(c=>st.state==="ALL"||c.state===st.state).slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))||a.name.localeCompare(b.name));
   const mw=C.reduce((a,c)=>a+(c.mw||0),0),ce=C.filter(isEst),em=ce.reduce((a,c)=>a+c.mw,0);
   $("#cxbrief").textContent=`${C.length} project${C.length===1?"":"s"} · ${fmtN(mw)} MW`;
-  $("#cxsum").textContent=`${C.length} project${C.length===1?"":"s"} · ${fmtN(mw)} design MW${ce.length?`, incl. ~${fmtN(em)} estimated (${ce.length})`:""}${C.some(c=>c.mw==null)?" · some unknown":""}`;
+  $("#cxsum").textContent=`${C.length} project${C.length===1?"":"s"} · ${fmtN(mw)} design MW${ce.length?`, incl. ~${fmtN(em)} MW estimated (${ce.length})`:""}${C.some(c=>c.mw==null)?" · some unknown":""}`;
   const STG={announced:"Announced",lodged:"Application lodged","SEARs issued":"SEARs issued",approved:"Approved"};
   $("#cxbody").innerHTML=C.length?C.map(c=>`<tr${c.id&&F.some(f=>f.id===c.id)?` data-id="${esc(c.id)}" tabindex="0"`:""}><td><div class="fname">${esc(c.name)}</div><div class="fsub">${esc(c.operator)} · ${esc(c.suburb)}</div></td><td>${esc(c.state)}</td><td class="r num">${mwCell(c)}</td><td>${esc(STG[c.stage]||c.stage)}</td><td><span class="pill withdrawn">${esc(c.outcome)}</span></td><td class="num">${c.date?esc(c.date):nil}</td><td class="reason">${esc(c.reason)}${c.sources.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">[${i+1}]</a>`).join("")}</td></tr>`).join(""):`<tr><td colspan="7" class="empty">No cancellations recorded for this state.</td></tr>`;
 }
