@@ -186,7 +186,8 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 @media (min-width:980px){.jgrid{grid-template-columns:1fr 1fr}}
 .jnote{font-size:12.5px;color:var(--muted);margin:6px 0 0;max-width:80ch}
 .tlbox{overflow-x:auto}.tlbox svg{width:100%;min-width:620px;height:auto;display:block}
-#jtl .band{stroke:var(--surface);stroke-width:1;stroke-linejoin:round;cursor:pointer}#jtl .band.hi{opacity:.7}
+#jtl .band{stroke:var(--surface);stroke-width:1;stroke-linejoin:round;cursor:pointer}#jtl .band.est{opacity:.62}#jtl .band.hi{stroke:var(--ink);stroke-width:1.5}
+#jtl .tll{fill:#fff;font-family:var(--f-body);font-weight:600;pointer-events:none}
 #jtl .ax{font:11px var(--f-body);fill:var(--muted)}#jtl .grid{stroke:var(--line);stroke-width:1}#jtl .now{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3}
 .jleg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--muted);margin:2px 0 6px}
 .jleg span{display:inline-flex;align-items:center;gap:6px}
@@ -322,7 +323,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     </div>
     <h3 style="margin-top:22px">Potential peak workers over time</h3>
     <div class="jleg" id="tlleg"></div>
-    <div class="tlbox"><svg id="jtl" viewBox="0 0 900 330" role="img" aria-label="Stacked area of potential peak construction workers by month, one band per project of 30 MW or more, one combined band for smaller projects"></svg></div>
+    <div class="tlbox"><svg id="jtl" viewBox="0 0 900 560" role="img" aria-label="Stacked area of potential peak construction workers by month, one band per project of 30 MW or more, one combined band for smaller projects"></svg></div>
     <p class="jnote" id="tlyears"></p>
     <p class="jnote" id="tlnote"></p>
     <h3 style="margin-top:22px">Published benchmarks</h3>
@@ -587,21 +588,34 @@ const TLCOL={operational:"var(--op)",under_construction:"var(--uc)",approved:"va
 const TLLAB={operational:"Built",under_construction:"Under construction",approved:"Approved (planned dates)",small:"All projects under 30 MW, combined"};
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],mstr=m=>`${MON[m%12]} ${Math.floor(m/12)}`;
 let TL=null;
-function finishMonth(f){
-  const v=String((f.end&&f.end.value)||f.year||"");const m=v.match(/^(\d{4})(?:-(\d{2}))?/);if(!m)return null;
-  return +m[1]*12+(m[2]?+m[2]-1:6);   // year-only dates are taken as mid-year (July)
+const ymOf=v=>{const m=String(v||"").match(/^(\d{4})(?:-(\d{2}))?/);return m?+m[1]*12+(m[2]?+m[2]-1:6):null}; // year-only = July
+function finishMonth(f){return ymOf((f.end&&f.end.value)||f.year)}
+/* No finish date: apply the same build lengths from a start.
+   start known -> start + build length; else planning decision -> construction assumed to start then
+   (approved projects not before today); else under construction -> half built today, approved -> starts today.
+   A project still under construction is never assumed finished before next month. */
+function estFinish(f,dur,today){
+  const st=ymOf(f.start&&f.start.value),dec=ymOf(f.planning&&f.planning.determined);let s,how;
+  if(st!=null){s=st;how="recorded construction start"}
+  else if(dec!=null){s=f.status==="approved"?Math.max(dec,today):dec;how=f.status==="approved"&&dec<today?"approved, assumed to start now":"planning approval date"}
+  else if(f.status==="under_construction"){s=today-Math.round(dur/2);how="assumed half built now"}
+  else {s=today;how="assumed to start now"}
+  let e=s+dur;if(f.status==="under_construction"&&e<=today)e=today+1;
+  return {e,how};
 }
+const shortName=n=>n.replace(/\s*\([^)]*\)/g,"").replace(/ Data Cent(re|er)s?\b/g,"").replace(/ - Stage /," St ").replace(/ Stage /," St ").replace(/\b(Sydney|Melbourne) /g,"").trim();
 function renderTimeline(pool){
   const J=DATA.jobs_fit,svg=document.getElementById("jtl");if(!svg)return;
   const cand=pool.filter(f=>["operational","under_construction","approved"].includes(f.status));
-  const P=[],undated=[],nomw=[];
+  const P=[],undated=[],nomw=[],today=ymOf(DATA.built);
   cand.forEach(f=>{
-    const fm=finishMonth(f);if(fm==null){undated.push(f);return}
     const pk=!!(f.jobs_c&&f.jobs_c.basis==="peak");
     if(!f.mw&&!pk){nomw.push(f);return}
     const dur=!f.mw||f.mw<30?12:f.mw<70?18:24;
+    let fm=finishMonth(f),est=null;
+    if(fm==null){est=estFinish(f,dur,today);fm=est.e;undated.push(f)}
     const w=pk?f.jobs_c.value:J.a*Math.pow(f.mw,J.b);
-    P.push({f,s:fm-dur,e:fm,dur,w,pk,small:!!f.mw&&f.mw<30});
+    P.push({f,s:fm-dur,e:fm,dur,w,pk,est,small:!!f.mw&&f.mw<30});
   });
   if(!P.length){svg.innerHTML="";return}
   const y0=Math.floor(Math.min(...P.map(p=>p.s))/12),y1=Math.ceil(Math.max(...P.map(p=>p.e))/12);
@@ -613,29 +627,39 @@ function renderTimeline(pool){
   bigs.forEach(p=>{const v=new Array(N).fill(0);for(let m=p.s;m<p.e;m++)v[m-M0]+=p.w;bands.push({key:p.f.status,v,p})});
   const tot=new Array(N).fill(0);bands.forEach(b=>b.v.forEach((x,i)=>tot[i]+=x));
   const ymaxRaw=Math.max(...tot),step=ymaxRaw>8000?2000:ymaxRaw>4000?1000:500,ymax=Math.ceil(ymaxRaw/step)*step;
-  const L=52,R=890,T=12,B=300,X=m=>L+(m-M0)/N*(R-L),Y=v=>B-v/ymax*(B-T);
+  const L=52,R=890,T=12,B=530,X=m=>L+(m-M0)/N*(R-L),Y=v=>B-v/ymax*(B-T);
   let s="";
   for(let v=0;v<=ymax;v+=step)s+=`<line class="grid" x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="ax" x="${L-6}" y="${Y(v)+4}" text-anchor="end">${fmtN(v)}</text>`;
   for(let y=y0;y<=y1;y++){const x=X(y*12);s+=`<line class="grid" x1="${x}" x2="${x}" y1="${B}" y2="${B+4}"/>`;if(y<y1&&((y1-y0)<=12||y%2===0))s+=`<text class="ax" x="${X(y*12+6)}" y="${B+17}" text-anchor="middle">${y}</text>`}
-  const base=new Array(N).fill(0);
+  const base=new Array(N).fill(0);let lbl="";
   bands.forEach((b,bi)=>{
     if(!b.v.some(x=>x))return;
     let top="",bot="";
     for(let i=0;i<N;i++){const a=base[i]+b.v[i];top+=`${i?"L":"M"}${X(M0+i).toFixed(1)},${Y(a).toFixed(1)}L${X(M0+i+1).toFixed(1)},${Y(a).toFixed(1)}`}
     for(let i=N-1;i>=0;i--)bot+=`L${X(M0+i+1).toFixed(1)},${Y(base[i]).toFixed(1)}L${X(M0+i).toFixed(1)},${Y(base[i]).toFixed(1)}`;
-    s+=`<path class="band" data-b="${bi}" d="${top}${bot}Z" fill="${TLCOL[b.key]}"/>`;
+    s+=`<path class="band${b.p&&b.p.est?" est":""}" data-b="${bi}" d="${top}${bot}Z" fill="${TLCOL[b.key]}"/>`;
+    if(b.p){ // white label in the longest run of months where the band sits flat
+      // full name, never cut: try each month as an anchor, take the span where the band's floor stays within a
+      // quarter of its height, and size the text down until the name fits; keep the anchor giving the biggest text
+      const p=b.p,a0=p.s-M0,a1=p.e-M0,tol=p.w*0.4,nm=shortName(p.f.name),h=Y(0)-Y(p.w);let best=null;
+      for(let c=a0;c<a1;c++){let i=c,j=c+1;while(i>a0&&Math.abs(base[i-1]-base[c])<=tol)i--;while(j<a1&&Math.abs(base[j]-base[c])<=tol)j++;
+        const wpx=X(M0+j)-X(M0+i),fs=Math.min(10,h-1.5,(wpx-3)/(nm.length*0.56));if(!best||fs>best.fs)best={i,j,fs,wpx}}
+      const fs=Math.max(4.5,best.fs);let fl=0;for(let k=best.i;k<best.j;k++)fl+=base[k];fl/=best.j-best.i;
+      lbl+=`<text class="tll" x="${(X(M0+best.i)+best.wpx/2).toFixed(1)}" y="${(Y(fl+p.w/2)+fs*0.35).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle">${esc(nm)}</text>`;
+    }
     b.v.forEach((x,i)=>base[i]+=x);
   });
+  s+=lbl;
   const now=new Date(),nm=now.getFullYear()*12+now.getMonth();
   if(nm>M0&&nm<M0+N)s+=`<line class="now" x1="${X(nm)}" x2="${X(nm)}" y1="${T}" y2="${B}"/><text class="ax" x="${X(nm)+4}" y="${T+10}">today</text>`;
   s+=`<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="var(--faint)"/>`;
   svg.innerHTML=s;TL={bands,tot,M0,N,L,R};
   const keys=["small","operational","under_construction","approved"].filter(k=>bands.some(b=>b.key===k));
-  document.getElementById("tlleg").innerHTML=keys.map(k=>`<span><svg width="14" height="10"><rect width="14" height="10" rx="2" fill="${TLCOL[k]}"/></svg>${TLLAB[k]}${k==="small"?` (${smalls.length})`:""}</span>`).join("")+`<span>Every other band is one project of 30 MW or more, stacked in order of construction start</span>`;
+  document.getElementById("tlleg").innerHTML=keys.map(k=>`<span><svg width="14" height="10"><rect width="14" height="10" rx="2" fill="${TLCOL[k]}"/></svg>${TLLAB[k]}${k==="small"?` (${smalls.length})`:""}</span>`).join("")+`<span>Every other band is one project of 30 MW or more, stacked in order of construction start</span>${undated.length?`<span>Paler = finish date estimated</span>`:""}`;
   const yrs=[];for(let y=y0;y<y1;y++){const sl=tot.slice((y-y0)*12,(y-y0)*12+12);yrs.push(`${y}: ${fmtN(Math.round(Math.max(...sl)/100)*100)}`)}
   document.getElementById("tlyears").innerHTML=`<b>Busiest month in each year:</b> ${yrs.join(" · ")}`;
   const npk=P.filter(p=>p.pk).length,cnt=st=>undated.filter(f=>f.status===st).length;
-  document.getElementById("tlnote").innerHTML=`Each project is assumed to be under construction for 12 months (under 30 MW), 18 months (30–70 MW) or 24 months (70 MW and over) before its construction finish date, with its whole peak workforce on site for that time. Real builds ramp up and down, so this is potential peak workers, an upper bound rather than people on site. Workforce is the reliable peak published in planning documents for ${npk} projects, and otherwise the fitted ${sig1(J.a)} × MW^${sig1(J.b)}. Finish dates are the recorded construction end (by month where known, mid-year where only a year is known), falling back to the completion year; for projects not yet finished they are planned dates. Projects built in stages count each recorded stage separately. Left out: ${undated.length} projects with no finish date (${cnt("approved")} approved, ${cnt("under_construction")} under construction, ${cnt("operational")} built)${nomw.length?` and ${nomw.length} with no MW or workforce figure`:""}, plus all cancelled, lodged and announced projects.`;
+  document.getElementById("tlnote").innerHTML=`Each project is assumed to be under construction for 12 months (under 30 MW), 18 months (30–70 MW) or 24 months (70 MW and over) before its construction finish date, with its whole peak workforce on site for that time. Real builds ramp up and down, so this is potential peak workers, an upper bound rather than people on site. Workforce is the reliable peak published in planning documents for ${npk} projects, and otherwise the fitted ${sig1(J.a)} × MW^${sig1(J.b)}. Finish dates are the recorded construction end (by month where known, mid-year where only a year is known), falling back to the completion year; for projects not yet finished they are planned dates. Projects built in stages count each recorded stage separately. ${undated.length} projects have no finish date (${cnt("approved")} approved, ${cnt("under_construction")} under construction, ${cnt("operational")} built); they are drawn paler, with the same build lengths applied from their recorded construction start, otherwise from their planning approval date (approved projects that have not started are assumed to start now), otherwise an undated project under construction is assumed half built now. Left out: ${nomw.length?`${nomw.length} projects with no MW or workforce figure, and `:""}all cancelled, lodged and announced projects.`;
 }
 function tlHide(){if(jt)jt.hidden=true;document.querySelectorAll("#jtl .band.hi").forEach(x=>x.classList.remove("hi"))}
 function tlTip(e){
@@ -645,7 +669,7 @@ function tlTip(e){
   const b=TL.bands[+pth.dataset.b],mo=TL.M0+mi;
   let h;
   if(b.key==="small"){const on=b.ps.filter(p=>mo>=p.s&&mo<p.e);h=`<b>Under 30 MW, combined</b><br>${on.length} building in ${mstr(mo)}: ~${fmtN(Math.round(b.v[mi]))} workers${on.length?`<br>${on.slice(0,6).map(p=>esc(p.f.name)).join(", ")}${on.length>6?", …":""}`:""}`}
-  else{const p=b.p;h=`<b>${esc(p.f.name)}</b> · ${esc(SLABEL[p.f.status]||p.f.status)}<br>${fmtN(Math.round(p.f.mw))} MW · ~${fmtN(Math.round(p.w))} workers (${p.pk?"published peak":"fitted"})<br>Assumed build ${mstr(p.s)} – ${mstr(p.e-1)}`}
+  else{const p=b.p;h=`<b>${esc(p.f.name)}</b> · ${esc(SLABEL[p.f.status]||p.f.status)}<br>${fmtN(Math.round(p.f.mw))} MW · ~${fmtN(Math.round(p.w))} workers (${p.pk?"published peak":"fitted"})<br>Assumed build ${mstr(p.s)} – ${mstr(p.e-1)}${p.est?`<br><i>No finish date recorded: estimated (${p.est.how})</i>`:""}`}
   h+=`<br>All projects, ${mstr(mo)}: ~${fmtN(Math.round(TL.tot[mi]))}`;
   if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}
   jt.innerHTML=h;jt.style.whiteSpace="normal";jt.style.maxWidth="300px";jt.style.left=e.clientX+"px";jt.style.top=e.clientY+"px";jt.hidden=false;
