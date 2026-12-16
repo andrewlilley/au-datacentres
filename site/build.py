@@ -165,7 +165,24 @@ def main():
         bb = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
         jobs_fit = {"a": round(math.exp(my - bb * mx), 2), "b": round(bb, 3), "n": len(pts),
                     "median": sorted(j for _, j in pts)[len(pts) // 2]}
-    payload = {"built": built, "facilities": recs, "cancellations": cancels, "jobs_fit": jobs_fit}
+    # US hyperscale comparison line: same log-log fit over the US rows of
+    # research/data_centre_workers.csv that give a construction workforce.
+    jobs_fit_us = None
+    wpath = os.path.join(ROOT, "research", "data_centre_workers.csv")
+    if os.path.exists(wpath):
+        us = [(float(r["Capacity MW"]), float(r["Construction workers"]), r["Site"])
+              for r in csv.DictReader(open(wpath, encoding="utf-8"))
+              if r.get("Country") == "United States" and r.get("Construction workers") not in (None, "", "NA")]
+        if len(us) >= 3:
+            xs = [math.log(m) for m, _, _ in us]; ys = [math.log(j) for _, j, _ in us]
+            mx = sum(xs) / len(xs); my = sum(ys) / len(ys)
+            bb = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+            aa = math.exp(my - bb * mx)
+            ss = sum((y - my) ** 2 for y in ys); res = sum((y - (math.log(aa) + bb * x)) ** 2 for x, y in zip(xs, ys))
+            jobs_fit_us = {"a": round(aa, 2), "b": round(bb, 3), "n": len(us), "r2": round(1 - res / ss, 2),
+                           "mw_min": min(m for m, _, _ in us), "mw_max": max(m for m, _, _ in us),
+                           "sites": [s for _, _, s in us]}
+    payload = {"built": built, "facilities": recs, "cancellations": cancels, "jobs_fit": jobs_fit, "jobs_fit_us": jobs_fit_us}
     json.dump(payload, open(os.path.join(SITE, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     coast = open(os.path.join(SITE, "australia.json"), encoding="utf-8").read()

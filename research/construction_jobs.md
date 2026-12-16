@@ -102,3 +102,16 @@ structure and envelope at 30–50%; months 8–16 MEP rough-in at 80–100%
 - Cortex Construct, Skilled trades for data center construction. https://www.cortexconstruct.com/trades
 - Digital Infrastructure Institute, How data centre jobs are counted. https://digitalinfrastructureinstitute.org/how-data-centre-jobs-are-counted/
 - ZRG Partners (Jul 2026), The data center talent supply chain (cost shares: electrical 40–45%, mechanical ~20%, via Dgtl Infra). https://www.zrgpartners.com/insights/the-data-center-talent-supply-chain
+
+## 5. US hyperscale comparison line
+
+`research/data_centre_workers.csv` (compiled by the user, 2026-12-16) lists
+announced US AI campuses with construction and operational workforce figures.
+A log-log fit over the five US rows with a construction workforce (Meta
+Hyperion, Meta El Paso, AWS New Carlisle, Stargate Abilene, QTS Van Wert)
+gives workers ≈ 45.28 × MW^0.605 (R² 0.83; shown as 50 × MW^0.6), over
+500–5,000 MW. `site/build.py` refits it on every build (`jobs_fit_us`). The
+chart draws it from 500 MW only, with the points not plotted. The figures are
+public statements of peak or typical on-site headcount and mix bases.
+Microsoft Fairwater and Homer City are excluded (cumulative job counts); xAI
+Colossus publishes no construction figure.

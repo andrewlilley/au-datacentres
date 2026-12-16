@@ -21499,5 +21499,20 @@
   "b": 0.317,
   "n": 17,
   "median": 250
+ },
+ "jobs_fit_us": {
+  "a": 45.28,
+  "b": 0.605,
+  "n": 5,
+  "r2": 0.83,
+  "mw_min": 500.0,
+  "mw_max": 5000.0,
+  "sites": [
+   "Meta Hyperion",
+   "Meta El Paso",
+   "AWS New Carlisle",
+   "Stargate Abilene",
+   "QTS Van Wert"
+  ]
  }
 }
