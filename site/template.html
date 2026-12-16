@@ -564,13 +564,13 @@ function jobsEstimate(pool){
 const r2=x=>x>=1000?Math.round(x/1000)*1000:Math.round(x/10)*10;
 function renderJobs(pool){
   const J=DATA.jobs_fit;if(!J){$("#jobs").hidden=true;return}
-  const E=jobsEstimate(pool),lo=r2(E.tot),hi=r2(E.mw*6);
-  $("#jbrief").textContent=`~${fmtN(lo)}–${fmtN(hi)} on site · trades, benchmarks, sources`;
+  const E=jobsEstimate(pool),lo=r2(E.tot),hi=r2(E.mw*6),old=r2(E.mw*2),mn=Math.min(lo,old);
+  $("#jbrief").textContent=`~${fmtN(mn)}–${fmtN(hi)} on site · trades, benchmarks, sources`;
   $("#jtiles").innerHTML=`
    <div class="jtile"><span class="k">This register's estimate</span><span class="n">~${fmtN(lo)}</span><span class="s">peak on-site workers across ${E.n} projects under construction, from planning documents</span></div>
-   <div class="jtile"><span class="k">US craft-hours benchmark</span><span class="n">~${fmtN(hi)}</span><span class="s">on site on average: ${fmtN(Math.round(E.mw))} MW under construction × ~6 per MW (SemiAnalysis)</span></div>
+   <div class="jtile"><span class="k">US benchmarks</span><span class="n">~${fmtN(old)}–${fmtN(hi)}</span><span class="s">${fmtN(Math.round(E.mw))} MW under construction × 2 per MW (older rule of thumb) to ~6 per MW on site on average (SemiAnalysis, may be biased high)</span></div>
    <div class="jtile"><span class="k">Industry forecast 2026–30</span><span class="n">18,930</span><span class="s">jobs supported, including supply chain, by building the next 2.3 GW (Mandala/DCA)</span></div>
-   <div class="jtile"><span class="k">Electricians</span><span class="n">~${fmtN(r2(lo*.34))}–${fmtN(r2(hi*.34))}</span><span class="s">about a third of on-site workers, the largest trade</span></div>`;
+   <div class="jtile"><span class="k">Electricians</span><span class="n">~${fmtN(r2(mn*.34))}–${fmtN(r2(hi*.34))}</span><span class="s">about a third of on-site workers, the largest trade</span></div>`;
   // trades
   $("#jtrades").innerHTML=TRADES.map(([n,o,p,l,h,pay])=>`<div class="trow"><div class="tl">${n}<small>${o}</small></div><div class="ttrack" title="${p}% (range ${l}–${h}%)"><span class="tbar" style="width:${p/40*100}%"></span><span class="trng" style="left:${l/40*100}%;width:${(h-l)/40*100}%"></span></div><div class="tv">${p}%<small>~${fmtN(r2(lo*p/100))}${pay?` · ${pay}`:""}</small></div></div>`).join("");
   // benchmarks
