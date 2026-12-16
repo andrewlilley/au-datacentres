@@ -194,7 +194,8 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .jnote{font-size:12.5px;color:var(--muted);margin:6px 0 0;max-width:80ch}
 .tlbox{overflow-x:auto}.tlbox svg{width:100%;min-width:620px;height:auto;display:block}
 #jtl .band{stroke:var(--surface);stroke-width:1;stroke-linejoin:round;cursor:pointer}#jtl .band.est{opacity:.62}#jtl .band.hi{stroke:var(--ink);stroke-width:1.5}
-#jtl .tll{fill:#fff;font-family:var(--f-body);font-weight:600;pointer-events:none}
+#jtl .tlc text{font:500 8.5px var(--f-body);fill:var(--ink);cursor:pointer}#jtl .tlline{fill:none;stroke:var(--ink);stroke-width:.6;opacity:.55}
+#jtl .tlc circle{fill:var(--ink);stroke:#fff;stroke-width:.8}#jtl .tlc{cursor:pointer}#jtl .tlc.hi text{font-weight:700}#jtl .tlc.hi .tlline{opacity:1;stroke-width:1.2}
 #jtl .ax{font:11px var(--f-body);fill:var(--muted)}#jtl .grid{stroke:var(--line);stroke-width:1}#jtl .now{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3}
 .jleg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--muted);margin:2px 0 6px}
 .jleg span{display:inline-flex;align-items:center;gap:6px}
@@ -330,7 +331,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     </div>
     <h3 style="margin-top:22px">Potential peak workers over time</h3>
     <div class="jleg" id="tlleg"></div>
-    <div class="tlbox"><svg id="jtl" viewBox="0 0 900 560" role="img" aria-label="Stacked area of potential peak construction workers by month, one band per project of 50 MW or more, one combined band for smaller projects"></svg></div>
+    <div class="tlbox"><svg id="jtl" viewBox="0 0 960 680" role="img" aria-label="Stacked area of potential peak construction workers by month, one band per project of 50 MW or more, one combined band for smaller projects"></svg></div>
     <p class="jnote" id="tlyears"></p>
     <p class="jnote" id="tlnote"></p>
     <h3 style="margin-top:22px">Published benchmarks</h3>
@@ -639,45 +640,47 @@ function renderTimeline(pool){
   bigs.forEach(p=>{const v=new Array(N).fill(0);for(let m=p.s;m<p.e;m++)v[m-M0]+=p.w;bands.push({key:p.f.status,v,p})});
   const tot=new Array(N).fill(0);bands.forEach(b=>b.v.forEach((x,i)=>tot[i]+=x));
   const ymaxRaw=Math.max(...tot),step=ymaxRaw>8000?2000:ymaxRaw>4000?1000:500,ymax=Math.ceil(ymaxRaw/step)*step;
-  const L=52,R=890,T=12,B=530,X=m=>L+(m-M0)/N*(R-L),Y=v=>B-v/ymax*(B-T);
+  const L=52,R=890,T=150,B=650,X=m=>L+(m-M0)/N*(R-L),Y=v=>B-v/ymax*(B-T);
   let s="";
   for(let v=0;v<=ymax;v+=step)s+=`<line class="grid" x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="ax" x="${L-6}" y="${Y(v)+4}" text-anchor="end">${fmtN(v)}</text>`;
   for(let y=y0;y<=y1;y++){const x=X(y*12);s+=`<line class="grid" x1="${x}" x2="${x}" y1="${B}" y2="${B+4}"/>`;if(y<y1&&((y1-y0)<=12||y%2===0))s+=`<text class="ax" x="${X(y*12+6)}" y="${B+17}" text-anchor="middle">${y}</text>`}
-  const base=new Array(N).fill(0);let lbl="";
+  const base=new Array(N).fill(0),anc=[];
   bands.forEach((b,bi)=>{
     if(!b.v.some(x=>x))return;
     let top="",bot="";
     for(let i=0;i<N;i++){const a=base[i]+b.v[i];top+=`${i?"L":"M"}${X(M0+i).toFixed(1)},${Y(a).toFixed(1)}L${X(M0+i+1).toFixed(1)},${Y(a).toFixed(1)}`}
     for(let i=N-1;i>=0;i--)bot+=`L${X(M0+i+1).toFixed(1)},${Y(base[i]).toFixed(1)}L${X(M0+i).toFixed(1)},${Y(base[i]).toFixed(1)}`;
     s+=`<path class="band${b.p&&b.p.est?" est":""}" data-b="${bi}" d="${top}${bot}Z" fill="${TLCOL[b.key]}"/>`;
-    if(b.p){ // white label in the longest run of months where the band sits flat
-      // full name, never cut: try each month as an anchor, take the span where the band's floor stays within a
-      // quarter of its height, and size the text down until the name fits; keep the anchor giving the biggest text
-      const p=b.p,a0=p.s-M0,a1=p.e-M0,tol=p.w*0.4,nm=shortName(p.f.name),h=Y(0)-Y(p.w);let best=null;
-      for(let c=a0;c<a1;c++){let i=c,j=c+1;while(i>a0&&Math.abs(base[i-1]-base[c])<=tol)i--;while(j<a1&&Math.abs(base[j]-base[c])<=tol)j++;
-        const wpx=X(M0+j)-X(M0+i),fs=Math.min(10,h-1.5,(wpx-3)/(nm.length*0.56));if(!best||fs>best.fs)best={i,j,fs,wpx}}
-      const fs=Math.max(4.5,best.fs);let fl=0;for(let k=best.i;k<best.j;k++)fl+=base[k];fl/=best.j-best.i;
-      lbl+=`<text class="tll" x="${(X(M0+best.i)+best.wpx/2).toFixed(1)}" y="${(Y(fl+p.w/2)+fs*0.35).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle">${esc(nm)}</text>`;
+    if(b.p){ // leader-line anchor: middle of the widest stretch where the band sits roughly flat
+      const p=b.p,a0=p.s-M0,a1=p.e-M0,tol=p.w*0.4;let best=null;
+      for(let c=a0;c<a1;c++){let i=c,j=c+1;while(i>a0&&Math.abs(base[i-1]-base[c])<=tol)i--;while(j<a1&&Math.abs(base[j]-base[c])<=tol)j++;if(!best||j-i>best.j-best.i)best={i,j}}
+      let fl=0;for(let k=best.i;k<best.j;k++)fl+=base[k];fl/=best.j-best.i;
+      anc.push({bi,xa:(X(M0+best.i)+X(M0+best.j))/2,ya:Y(fl+p.w/2),nm:shortName(p.f.name)});
     }
     b.v.forEach((x,i)=>base[i]+=x);
   });
-  s+=lbl;
+  // labels in a row above the plot, spread so they don't overlap, each joined to its band by a leader line
+  anc.sort((a,b)=>a.xa-b.xa);const GAP=9.6;
+  anc.forEach((a,i)=>a.xl=Math.max(a.xa,L+4,i?anc[i-1].xl+GAP:-1e9));
+  for(let i=anc.length-1;i>=0;i--)anc[i].xl=Math.min(anc[i].xl,i<anc.length-1?anc[i+1].xl-GAP:R-4);
+  anc.forEach(a=>{const y=T-4;
+    s+=`<g class="tlc" data-b="${a.bi}"><path class="tlline" d="M${a.xl.toFixed(1)},${y}L${a.xl.toFixed(1)},${(y+6).toFixed(1)}L${a.xa.toFixed(1)},${a.ya.toFixed(1)}"/><circle cx="${a.xa.toFixed(1)}" cy="${a.ya.toFixed(1)}" r="1.8"/><text x="${(a.xl+2.6).toFixed(1)}" y="${y-2}" transform="rotate(-60 ${(a.xl+2.6).toFixed(1)} ${y-2})">${esc(a.nm)}</text></g>`});
   const now=new Date(),nm=now.getFullYear()*12+now.getMonth();
   if(nm>M0&&nm<M0+N)s+=`<line class="now" x1="${X(nm)}" x2="${X(nm)}" y1="${T}" y2="${B}"/><text class="ax" x="${X(nm)+4}" y="${T+10}">today</text>`;
   s+=`<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="var(--faint)"/>`;
   svg.innerHTML=s;TL={bands,tot,M0,N,L,R};
   const keys=["small","operational","under_construction","approved"].filter(k=>bands.some(b=>b.key===k));
-  document.getElementById("tlleg").innerHTML=keys.map(k=>`<span><svg width="14" height="10"><rect width="14" height="10" rx="2" fill="${TLCOL[k]}"/></svg>${TLLAB[k]}${k==="small"?` (${smalls.length})`:""}</span>`).join("")+`<span>Every other band is one project of 50 MW or more, stacked in order of construction start</span>${undated.length?`<span>Paler = finish date estimated</span>`:""}`;
+  document.getElementById("tlleg").innerHTML=keys.map(k=>`<span><svg width="14" height="10"><rect width="14" height="10" rx="2" fill="${TLCOL[k]}"/></svg>${TLLAB[k]}${k==="small"?` (${smalls.length})`:""}</span>`).join("")+`<span>Every other band is one project of 50 MW or more, stacked in order of construction start and named above the chart</span>${undated.length?`<span>Paler = finish date estimated</span>`:""}`;
   const yrs=[];for(let y=y0;y<y1;y++){const sl=tot.slice((y-y0)*12,(y-y0)*12+12);yrs.push(`${y}: ${fmtN(Math.round(Math.max(...sl)/100)*100)}`)}
   document.getElementById("tlyears").innerHTML=`<b>Busiest month in each year:</b> ${yrs.join(" · ")}`;
   const npk=P.filter(p=>p.pk).length,cnt=st=>undated.filter(f=>f.status===st).length;
   document.getElementById("tlnote").innerHTML=`Each project is assumed to be under construction for 12 months (under 30 MW), 18 months (30–70 MW) or 24 months (70 MW and over) before its construction finish date, with its whole peak workforce on site for that time. Real builds ramp up and down, so this is potential peak workers, an upper bound rather than people on site. Workforce is the reliable peak published in planning documents for ${npk} projects, and otherwise the fitted ${sig1(J.a)} × MW^${sig1(J.b)}. Finish dates are the recorded construction end (by month where known, mid-year where only a year is known), falling back to the completion year; for projects not yet finished they are planned dates. Projects built in stages count each recorded stage separately. ${undated.length} projects have no finish date (${cnt("approved")} approved, ${cnt("under_construction")} under construction, ${cnt("operational")} built); they are drawn paler, with the same build lengths applied from their recorded construction start, otherwise from their planning approval date, except that the ${spread.length} approved projects with no start date (and an approval already past) are given starts spread evenly over the next 18 months, earliest approval first; otherwise an undated project under construction is assumed half built now. Left out: ${nomw.length?`${nomw.length} projects with no MW or workforce figure, and `:""}all cancelled, lodged and announced projects.`;
 }
-function tlHide(){if(jt)jt.hidden=true;document.querySelectorAll("#jtl .band.hi").forEach(x=>x.classList.remove("hi"))}
+function tlHide(){if(jt)jt.hidden=true;document.querySelectorAll("#jtl .hi").forEach(x=>x.classList.remove("hi"))}
 function tlTip(e){
-  const svg=document.getElementById("jtl"),pth=e.target.closest("#jtl .band");
+  const svg=document.getElementById("jtl"),pth=e.target.closest("#jtl .band,#jtl .tlc");
   if(!TL||!pth){tlHide();return}
-  const r=svg.getBoundingClientRect(),vx=(e.clientX-r.left)/r.width*900,mi=Math.max(0,Math.min(TL.N-1,Math.floor((vx-TL.L)/(TL.R-TL.L)*TL.N)));
+  const r=svg.getBoundingClientRect(),vx=(e.clientX-r.left)/r.width*960,mi=Math.max(0,Math.min(TL.N-1,Math.floor((vx-TL.L)/(TL.R-TL.L)*TL.N)));
   const b=TL.bands[+pth.dataset.b],mo=TL.M0+mi;
   let h;
   if(b.key==="small"){const on=b.ps.filter(p=>mo>=p.s&&mo<p.e);h=`<b>Under 50 MW, combined</b><br>${on.length} building in ${mstr(mo)}: ~${fmtN(Math.round(b.v[mi]))} workers${on.length?`<br>${on.slice(0,6).map(p=>esc(p.f.name)).join(", ")}${on.length>6?", …":""}`:""}`}
@@ -685,12 +688,12 @@ function tlTip(e){
   h+=`<br>All projects, ${mstr(mo)}: ~${fmtN(Math.round(TL.tot[mi]))}`;
   if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}
   jt.innerHTML=h;jt.style.whiteSpace="normal";jt.style.maxWidth="300px";jt.style.left=e.clientX+"px";jt.style.top=e.clientY+"px";jt.hidden=false;
-  document.querySelectorAll("#jtl .band.hi").forEach(x=>x.classList.remove("hi"));pth.classList.add("hi");
+  document.querySelectorAll("#jtl .hi").forEach(x=>x.classList.remove("hi"));document.querySelectorAll(`#jtl [data-b="${pth.dataset.b}"]`).forEach(x=>x.classList.add("hi"));
 }
 document.addEventListener("mousemove",e=>{if(e.target.closest&&e.target.closest("#jtl"))tlTip(e)});
 document.addEventListener("mouseleave",tlHide);
 document.getElementById("jtl")&&document.getElementById("jtl").addEventListener("mouseleave",tlHide);
-document.addEventListener("click",e=>{const p=e.target.closest&&e.target.closest("#jtl .band");if(!p||!TL)return;const b=TL.bands[+p.dataset.b];if(b.p)openDetail(b.p.f.id)});
+document.addEventListener("click",e=>{const p=e.target.closest&&e.target.closest("#jtl .band,#jtl .tlc");if(!p||!TL)return;const b=TL.bands[+p.dataset.b];if(b.p)openDetail(b.p.f.id)});
 
 function renderScatter(){
   const J=DATA.jobs_fit,P=F.filter(f=>f.mw&&f.jobs_c&&f.jobs_c.basis==="peak"&&f.jobs_c.value);
