@@ -118,3 +118,13 @@ ones, which loosens the fit. `site/build.py` refits it on every build
 statements of peak or typical on-site headcount and mix bases. Microsoft
 Fairwater and Homer City are excluded (cumulative job counts); xAI Colossus
 publishes no construction figure.
+
+## 6. Potential peak workers over time (stacked area chart)
+
+The site's "Potential peak workers over time" chart stacks every built, under-construction and approved project with a construction finish date.
+
+- **Build window:** 12 months before the finish date for projects under 30 MW, 18 months for 30–70 MW and 24 months for 70 MW and over (assumption set by the register owner, 2026-12-16).
+- **Finish date:** the facility's `construction_end` (month where known; year-only dates taken as July), else `year_complete` from master.csv. Dates for unfinished projects are planned dates.
+- **Workforce:** the published peak (`jobs_construction.basis = peak`) where there is one, else the fitted 80 × MW^0.3. The whole peak is counted for the whole window, so the series is an upper bound ("potential peak"), not a headcount.
+- **Bands:** all projects under 30 MW share one band; each project of 30 MW or more is its own band, coloured by status and stacked in order of construction start.
+- **Left out:** projects with no finish date (mostly approved), projects with no MW and no published peak, and all cancelled, lodged and announced projects. The chart note gives the counts.
