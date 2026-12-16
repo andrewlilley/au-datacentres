@@ -85,9 +85,9 @@
   "jobs_construction": {
     "value": 200,
     "source": 9,
-    "basis": "unstated",
+    "basis": "peak",
     "scope": "unstated",
-    "note": "NT Chief Minister: 'Supporting over 200 jobs during construction and 20 jobs when operational' (lower bound)"
+    "note": "NT Chief Minister: 'Supporting over 200 jobs during construction and 20 jobs when operational' (lower bound) Treated as the peak on-site workforce (register owner's decision, 2026-12-16); the source does not say."
   },
   "jobs_construction_other": [
     {

@@ -230,3 +230,4 @@ cdc-mp2,phase2b-status,status->under_construction; start 2026-08 (owner decision
 cdc-mp3,phase2b-status,status->under_construction; start 2026-09 (owner decision),,2026-12-16
 cdc-mp4,phase2b-status,status->under_construction; start 2026-10 (owner decision),,2026-12-16
 cdc-mp5,phase2b-status,status->under_construction; start 2026-11 (owner decision),,2026-12-16
+nextdc-d1,phase2b-jobs,jobs_construction basis unstated->peak (owner decision),,2026-12-16
