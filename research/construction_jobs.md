@@ -124,7 +124,7 @@ publishes no construction figure.
 The site's "Potential peak workers over time" chart stacks every built, under-construction and approved project with a construction finish date.
 
 - **Build window:** 12 months before the finish date for projects under 30 MW, 18 months for 30–70 MW and 24 months for 70 MW and over (assumption set by the register owner, 2026-12-16).
-- **Finish date:** the facility's `construction_end` (month where known; year-only dates taken as July), else `year_complete` from master.csv. Dates for unfinished projects are planned dates.
+- **Finish date:** the facility's `construction_end`, else `year_complete` from master.csv. Where only the year is known, the projects finishing in that year are spread evenly across its twelve months in name order (rule set by the register owner, 2026-12-16), so their starts don't all land in one month. Dates for unfinished projects are planned dates; a project still under construction whose finish has passed is moved to next month.
 - **Workforce:** the published peak (`jobs_construction.basis = peak`) where there is one, else the fitted 80 × MW^0.3. The whole peak is counted for the whole window, so the series is an upper bound ("potential peak"), not a headcount.
 - **Range:** the chart runs to the start of 2028 (user request, 2026-12-16).
 - **Bands:** all projects under 50 MW share one band; each project of 50 MW or more is its own band, coloured by status and stacked in order of construction start.
