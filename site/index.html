@@ -330,7 +330,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     </div>
     <h3 style="margin-top:22px">Potential peak workers over time</h3>
     <div class="jleg" id="tlleg"></div>
-    <div class="tlbox"><svg id="jtl" viewBox="0 0 900 560" role="img" aria-label="Stacked area of potential peak construction workers by month, one band per project of 30 MW or more, one combined band for smaller projects"></svg></div>
+    <div class="tlbox"><svg id="jtl" viewBox="0 0 900 560" role="img" aria-label="Stacked area of potential peak construction workers by month, one band per project of 50 MW or more, one combined band for smaller projects"></svg></div>
     <p class="jnote" id="tlyears"></p>
     <p class="jnote" id="tlnote"></p>
     <h3 style="margin-top:22px">Published benchmarks</h3>
@@ -592,7 +592,7 @@ function renderJobs(pool){
 const JOBS_EXTRA=["iren-bundey","zerra-western-downs"];
 /* ---------- potential peak workers over time ---------- */
 const TLCOL={operational:"var(--op)",under_construction:"var(--uc)",approved:"var(--ap)",small:"#8b969b"};
-const TLLAB={operational:"Built",under_construction:"Under construction",approved:"Approved (planned dates)",small:"All projects under 30 MW, combined"};
+const TLLAB={operational:"Built",under_construction:"Under construction",approved:"Approved (planned dates)",small:"All projects under 50 MW, combined"};
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],mstr=m=>`${MON[m%12]} ${Math.floor(m/12)}`;
 let TL=null;
 const ymOf=v=>{const m=String(v||"").match(/^(\d{4})(?:-(\d{2}))?/);return m?+m[1]*12+(m[2]?+m[2]-1:6):null}; // year-only = July
@@ -622,12 +622,12 @@ function renderTimeline(pool){
     let fm=finishMonth(f),est=null;
     if(fm==null){est=estFinish(f,dur,today);fm=est.e;undated.push(f)}
     const w=pk?f.jobs_c.value:J.a*Math.pow(f.mw,J.b);
-    P.push({f,s:fm-dur,e:fm,dur,w,pk,est,small:!!f.mw&&f.mw<30});
+    P.push({f,s:fm-dur,e:fm,dur,w,pk,est,small:!!f.mw&&f.mw<50});
   });
   if(!P.length){svg.innerHTML="";return}
   const y0=Math.floor(Math.min(...P.map(p=>p.s))/12),y1=Math.ceil(Math.max(...P.map(p=>p.e))/12);
   const M0=y0*12,N=y1*12-M0;
-  // one combined band for <30 MW at the bottom, then each larger project in order of construction start
+  // one combined band for <50 MW at the bottom, then each larger project in order of construction start
   const smalls=P.filter(p=>p.small),bigs=P.filter(p=>!p.small).sort((a,b)=>a.s-b.s||a.e-b.e);
   const bands=[];
   if(smalls.length){const v=new Array(N).fill(0);smalls.forEach(p=>{for(let m=p.s;m<p.e;m++)v[m-M0]+=p.w});bands.push({key:"small",v,ps:smalls})}
@@ -662,7 +662,7 @@ function renderTimeline(pool){
   s+=`<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="var(--faint)"/>`;
   svg.innerHTML=s;TL={bands,tot,M0,N,L,R};
   const keys=["small","operational","under_construction","approved"].filter(k=>bands.some(b=>b.key===k));
-  document.getElementById("tlleg").innerHTML=keys.map(k=>`<span><svg width="14" height="10"><rect width="14" height="10" rx="2" fill="${TLCOL[k]}"/></svg>${TLLAB[k]}${k==="small"?` (${smalls.length})`:""}</span>`).join("")+`<span>Every other band is one project of 30 MW or more, stacked in order of construction start</span>${undated.length?`<span>Paler = finish date estimated</span>`:""}`;
+  document.getElementById("tlleg").innerHTML=keys.map(k=>`<span><svg width="14" height="10"><rect width="14" height="10" rx="2" fill="${TLCOL[k]}"/></svg>${TLLAB[k]}${k==="small"?` (${smalls.length})`:""}</span>`).join("")+`<span>Every other band is one project of 50 MW or more, stacked in order of construction start</span>${undated.length?`<span>Paler = finish date estimated</span>`:""}`;
   const yrs=[];for(let y=y0;y<y1;y++){const sl=tot.slice((y-y0)*12,(y-y0)*12+12);yrs.push(`${y}: ${fmtN(Math.round(Math.max(...sl)/100)*100)}`)}
   document.getElementById("tlyears").innerHTML=`<b>Busiest month in each year:</b> ${yrs.join(" · ")}`;
   const npk=P.filter(p=>p.pk).length,cnt=st=>undated.filter(f=>f.status===st).length;
@@ -675,7 +675,7 @@ function tlTip(e){
   const r=svg.getBoundingClientRect(),vx=(e.clientX-r.left)/r.width*900,mi=Math.max(0,Math.min(TL.N-1,Math.floor((vx-TL.L)/(TL.R-TL.L)*TL.N)));
   const b=TL.bands[+pth.dataset.b],mo=TL.M0+mi;
   let h;
-  if(b.key==="small"){const on=b.ps.filter(p=>mo>=p.s&&mo<p.e);h=`<b>Under 30 MW, combined</b><br>${on.length} building in ${mstr(mo)}: ~${fmtN(Math.round(b.v[mi]))} workers${on.length?`<br>${on.slice(0,6).map(p=>esc(p.f.name)).join(", ")}${on.length>6?", …":""}`:""}`}
+  if(b.key==="small"){const on=b.ps.filter(p=>mo>=p.s&&mo<p.e);h=`<b>Under 50 MW, combined</b><br>${on.length} building in ${mstr(mo)}: ~${fmtN(Math.round(b.v[mi]))} workers${on.length?`<br>${on.slice(0,6).map(p=>esc(p.f.name)).join(", ")}${on.length>6?", …":""}`:""}`}
   else{const p=b.p;h=`<b>${esc(p.f.name)}</b> · ${esc(SLABEL[p.f.status]||p.f.status)}<br>${fmtN(Math.round(p.f.mw))} MW · ~${fmtN(Math.round(p.w))} workers (${p.pk?"published peak":"fitted"})<br>Assumed build ${mstr(p.s)} – ${mstr(p.e-1)}${p.est?`<br><i>No finish date recorded: estimated (${p.est.how})</i>`:""}`}
   h+=`<br>All projects, ${mstr(mo)}: ~${fmtN(Math.round(TL.tot[mi]))}`;
   if(!jt){jt=document.createElement("div");jt.className="jtip";document.body.appendChild(jt)}
