@@ -716,10 +716,10 @@ document.addEventListener("click",e=>{const p=e.target.closest&&e.target.closest
 
 function renderScatter(){
   const J=DATA.jobs_fit,P=F.filter(f=>f.mw&&f.jobs_c&&f.jobs_c.basis==="peak"&&f.jobs_c.value);
-  const Wd=560,Hd=330,ml=60,mr=16,mt=14,mb=44,x0=Math.log10(10),x1=Math.log10(3000),y0=Math.log10(50),y1=Math.log10(5000);
+  const Wd=560,Hd=330,ml=60,mr=16,mt=14,mb=44,x0=Math.log10(5),x1=Math.log10(3000),y0=Math.log10(50),y1=Math.log10(5000);
   const X=v=>ml+(Math.log10(v)-x0)/(x1-x0)*(Wd-ml-mr),Y=v=>mt+(1-(Math.log10(v)-y0)/(y1-y0))*(Hd-mt-mb);
   let s="";
-  [10,30,100,300,1000,3000].forEach(v=>{s+=`<line class="ax" x1="${X(v)}" x2="${X(v)}" y1="${mt}" y2="${Hd-mb}" opacity=".5"/><text class="tk" x="${X(v)}" y="${Hd-mb+16}" text-anchor="middle">${v}</text>`});
+  [5,10,30,100,300,1000,3000].forEach(v=>{s+=`<line class="ax" x1="${X(v)}" x2="${X(v)}" y1="${mt}" y2="${Hd-mb}" opacity=".5"/><text class="tk" x="${X(v)}" y="${Hd-mb+16}" text-anchor="middle">${v}</text>`});
   [50,100,200,500,1000,2000,5000].forEach(v=>{s+=`<line class="ax" x1="${ml}" x2="${Wd-mr}" y1="${Y(v)}" y2="${Y(v)}" opacity=".5"/><text class="tk" x="${ml-6}" y="${Y(v)+4}" text-anchor="end">${fmtN(v)}</text>`});
   s+=`<text class="al" x="${(ml+Wd-mr)/2}" y="${Hd-6}" text-anchor="middle">Design MW (log scale)</text><text class="al" transform="translate(11 ${(mt+Hd-mb)/2}) rotate(-90)" text-anchor="middle">Construction workers (log)</text>`;
   const line=(fn,cls,from)=>{let d="";const l0=from?Math.log10(from):x0;for(let i=0;i<=40;i++){const m=Math.pow(10,l0+(x1-l0)*i/40),v=fn(m);if(v<50||v>5000)continue;d+=(d?"L":"M")+X(m).toFixed(1)+","+Y(v).toFixed(1)}return `<path class="${cls}" d="${d}"/>`};
