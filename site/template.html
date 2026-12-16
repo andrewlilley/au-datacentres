@@ -597,9 +597,9 @@ function finishMonth(f){return ymOf((f.end&&f.end.value)||f.year)}
 function estFinish(f,dur,today){
   const st=ymOf(f.start&&f.start.value),dec=ymOf(f.planning&&f.planning.determined);let s,how;
   if(st!=null){s=st;how="recorded construction start"}
-  else if(dec!=null){s=f.status==="approved"?Math.max(dec,today):dec;how=f.status==="approved"&&dec<today?"approved, assumed to start now":"planning approval date"}
+  else if(dec!=null&&!(f.status==="approved"&&dec<today)){s=dec;how="planning approval date"}
   else if(f.status==="under_construction"){s=today-Math.round(dur/2);how="assumed half built now"}
-  else {s=today;how="assumed to start now"}
+  else return {e:null,how:"start spread evenly over the next 18 months",spread:true,dec};
   let e=s+dur;if(f.status==="under_construction"&&e<=today)e=today+1;
   return {e,how};
 }
@@ -607,16 +607,21 @@ const shortName=n=>n.replace(/\s*\([^)]*\)/g,"").replace(/ Data Cent(re|er)s?\b/
 function renderTimeline(pool){
   const J=DATA.jobs_fit,svg=document.getElementById("jtl");if(!svg)return;
   const cand=pool.filter(f=>["operational","under_construction","approved"].includes(f.status));
-  const P=[],undated=[],nomw=[],today=ymOf(DATA.built);
+  const P=[],undated=[],nomw=[],spread=[],today=ymOf(DATA.built);
   cand.forEach(f=>{
     const pk=!!(f.jobs_c&&f.jobs_c.basis==="peak");
     if(!f.mw&&!pk){nomw.push(f);return}
     const dur=!f.mw||f.mw<30?12:f.mw<70?18:24;
     let fm=finishMonth(f),est=null;
     if(fm==null){est=estFinish(f,dur,today);fm=est.e;undated.push(f)}
+    if(est&&est.spread){spread.push({f,dur,est});return}
     const w=pk?f.jobs_c.value:J.a*Math.pow(f.mw,J.b);
     P.push({f,s:fm-dur,e:fm,dur,w,pk,est,small:!!f.mw&&f.mw<50});
   });
+  // approved projects with no start: starts spaced evenly across the next 18 months, earliest approval first
+  spread.sort((a,b)=>(a.est.dec??1e9)-(b.est.dec??1e9)||a.f.id.localeCompare(b.f.id));
+  spread.forEach((x,k)=>{const f=x.f,pk=!!(f.jobs_c&&f.jobs_c.basis==="peak"),s=today+Math.floor((k+0.5)*18/spread.length);
+    P.push({f,s,e:s+x.dur,dur:x.dur,w:pk?f.jobs_c.value:J.a*Math.pow(f.mw,J.b),pk,est:x.est,small:!!f.mw&&f.mw<50})});
   if(!P.length){svg.innerHTML="";return}
   const y0=Math.floor(Math.min(...P.map(p=>p.s))/12),y1=Math.ceil(Math.max(...P.map(p=>p.e))/12);
   const M0=y0*12,N=y1*12-M0;
@@ -659,7 +664,7 @@ function renderTimeline(pool){
   const yrs=[];for(let y=y0;y<y1;y++){const sl=tot.slice((y-y0)*12,(y-y0)*12+12);yrs.push(`${y}: ${fmtN(Math.round(Math.max(...sl)/100)*100)}`)}
   document.getElementById("tlyears").innerHTML=`<b>Busiest month in each year:</b> ${yrs.join(" · ")}`;
   const npk=P.filter(p=>p.pk).length,cnt=st=>undated.filter(f=>f.status===st).length;
-  document.getElementById("tlnote").innerHTML=`Each project is assumed to be under construction for 12 months (under 30 MW), 18 months (30–70 MW) or 24 months (70 MW and over) before its construction finish date, with its whole peak workforce on site for that time. Real builds ramp up and down, so this is potential peak workers, an upper bound rather than people on site. Workforce is the reliable peak published in planning documents for ${npk} projects, and otherwise the fitted ${sig1(J.a)} × MW^${sig1(J.b)}. Finish dates are the recorded construction end (by month where known, mid-year where only a year is known), falling back to the completion year; for projects not yet finished they are planned dates. Projects built in stages count each recorded stage separately. ${undated.length} projects have no finish date (${cnt("approved")} approved, ${cnt("under_construction")} under construction, ${cnt("operational")} built); they are drawn paler, with the same build lengths applied from their recorded construction start, otherwise from their planning approval date (approved projects that have not started are assumed to start now), otherwise an undated project under construction is assumed half built now. Left out: ${nomw.length?`${nomw.length} projects with no MW or workforce figure, and `:""}all cancelled, lodged and announced projects.`;
+  document.getElementById("tlnote").innerHTML=`Each project is assumed to be under construction for 12 months (under 30 MW), 18 months (30–70 MW) or 24 months (70 MW and over) before its construction finish date, with its whole peak workforce on site for that time. Real builds ramp up and down, so this is potential peak workers, an upper bound rather than people on site. Workforce is the reliable peak published in planning documents for ${npk} projects, and otherwise the fitted ${sig1(J.a)} × MW^${sig1(J.b)}. Finish dates are the recorded construction end (by month where known, mid-year where only a year is known), falling back to the completion year; for projects not yet finished they are planned dates. Projects built in stages count each recorded stage separately. ${undated.length} projects have no finish date (${cnt("approved")} approved, ${cnt("under_construction")} under construction, ${cnt("operational")} built); they are drawn paler, with the same build lengths applied from their recorded construction start, otherwise from their planning approval date, except that the ${spread.length} approved projects with no start date (and an approval already past) are given starts spread evenly over the next 18 months, earliest approval first; otherwise an undated project under construction is assumed half built now. Left out: ${nomw.length?`${nomw.length} projects with no MW or workforce figure, and `:""}all cancelled, lodged and announced projects.`;
 }
 function tlHide(){if(jt)jt.hidden=true;document.querySelectorAll("#jtl .band.hi").forEach(x=>x.classList.remove("hi"))}
 function tlTip(e){
