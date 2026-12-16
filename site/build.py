@@ -165,14 +165,15 @@ def main():
         bb = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
         jobs_fit = {"a": round(math.exp(my - bb * mx), 2), "b": round(bb, 3), "n": len(pts),
                     "median": sorted(j for _, j in pts)[len(pts) // 2]}
-    # US hyperscale comparison line: same log-log fit over the US rows of
-    # research/data_centre_workers.csv that give a construction workforce.
+    # Hyperscale comparison line: same log-log fit over every row of
+    # research/data_centre_workers.csv (US and Australian hyperscale campuses)
+    # that gives a construction workforce.
     jobs_fit_us = None
     wpath = os.path.join(ROOT, "research", "data_centre_workers.csv")
     if os.path.exists(wpath):
         us = [(float(r["Capacity MW"]), float(r["Construction workers"]), r["Site"])
               for r in csv.DictReader(open(wpath, encoding="utf-8"))
-              if r.get("Country") == "United States" and r.get("Construction workers") not in (None, "", "NA")]
+              if r.get("Construction workers") not in (None, "", "NA")]
         if len(us) >= 3:
             xs = [math.log(m) for m, _, _ in us]; ys = [math.log(j) for _, j, _ in us]
             mx = sum(xs) / len(xs); my = sum(ys) / len(ys)

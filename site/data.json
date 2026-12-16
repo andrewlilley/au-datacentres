@@ -21501,13 +21501,15 @@
   "median": 250
  },
  "jobs_fit_us": {
-  "a": 45.28,
-  "b": 0.605,
-  "n": 5,
-  "r2": 0.83,
+  "a": 11.92,
+  "b": 0.734,
+  "n": 7,
+  "r2": 0.38,
   "mw_min": 500.0,
   "mw_max": 5000.0,
   "sites": [
+   "Western Downs Digital Park",
+   "IREN Bundey",
    "Meta Hyperion",
    "Meta El Paso",
    "AWS New Carlisle",
