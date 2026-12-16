@@ -6,17 +6,19 @@ interchangeable.
 
 ## 1. This register's own figures (planning documents)
 
-17 projects publish both a peak on-site construction workforce and a design
-MW. A log-log least-squares fit gives
+18 projects publish both a peak on-site construction workforce and a design
+MW (NEXTDC D1's "over 200 jobs during construction", 5 MW, counted as a peak
+since 2026-12-16 on the register owner's decision). A log-log least-squares
+fit gives
 
-    peak on-site workforce ≈ 80 × MW^0.3      (n = 17; fitted a = 79.2, b = 0.317)
+    peak on-site workforce ≈ 100 × MW^0.3      (n = 18; fitted a = 101.2, b = 0.26)
 
-so workforce grows much more slowly than MW: about 280 at 50 MW, 460 at
-250 MW. The median is 4.9 peak workers per MW, falling with size. NEXTDC S4
-(250 MW, 1,800 peak) is the outlier at 7.2 per MW. `site/build.py` refits this
-on every build (`jobs_fit` in `site/data.json`). Applied to the 30 projects
-under construction (published peak where there is one), it gives about
-10,000 at peak. That is the figure on the summary tile.
+so workforce grows much more slowly than MW: about 150 at 5 MW, 280 at 50 MW,
+425 at 250 MW. (Before D1 was added: 80 × MW^0.3, a = 79.2, b = 0.317.)
+NEXTDC S4 (250 MW, 1,800 peak) is the outlier at 7.2 per MW. `site/build.py`
+refits this on every build (`jobs_fit` in `site/data.json`). Applied to the
+projects under construction (published peak where there is one), it gives
+about 11,000 at peak. That is the figure on the summary tile.
 
 ## 2. Public benchmarks
 
@@ -125,7 +127,7 @@ The site's "Potential peak workers over time" chart stacks every built, under-co
 
 - **Build window:** 12 months before the finish date for projects under 30 MW, 18 months for 30–70 MW and 24 months for 70 MW and over (assumption set by the register owner, 2026-12-16).
 - **Finish date:** the facility's `construction_end`, else `year_complete` from master.csv. Where only the year is known, the projects finishing in that year are spread evenly across its twelve months in name order (rule set by the register owner, 2026-12-16), so their starts don't all land in one month. Dates for unfinished projects are planned dates; projects still under construction whose finish has passed have their finishes spread evenly over the next 12 months in name order, and where a construction start is recorded the bar runs from that real start (2026-12-16).
-- **Workforce:** the published peak (`jobs_construction.basis = peak`) where there is one, else the fitted 80 × MW^0.3. The whole peak is counted for the whole window, so the series is an upper bound ("potential peak"), not a headcount.
+- **Workforce:** the published peak (`jobs_construction.basis = peak`) where there is one, else the fitted curve (currently 100 × MW^0.3). The whole peak is counted for the whole window, so the series is an upper bound ("potential peak"), not a headcount.
 - **Range:** the chart runs to the start of 2028 (user request, 2026-12-16).
 - **Bands:** all projects under 50 MW share one band; each project of 50 MW or more is its own band, coloured by status and stacked in order of construction start.
 - **No finish date (31 projects, drawn paler):** the same build lengths are applied from the recorded construction start; otherwise from the planning approval date. Approved projects have not started (they would otherwise be under construction), so every approved project with no start date, or whose recorded or computed start has already passed, is given a start spread evenly over the 18 months after the build date, earliest planning approval first, keeping its build length (register owner's rule, 2026-12-16). An undated project under construction is assumed half built on the build date.
