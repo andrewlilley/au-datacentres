@@ -38,13 +38,13 @@
   "note": ""
  },
  "mw_it": {
-  "value": 11,
-  "source": null,
-  "note": "ESTIMATE, not a published figure. 6,894 m2 of colocation space at the density of the neighbouring SY4 (12 MW over 7,445 m2). Low confidence: SY3 is older and may be less dense.",
+  "value": 10,
   "basis": "estimate",
-  "low": 6,
-  "high": 13,
-  "method": "colocation area x SY4 density"
+  "source": null,
+  "note": "ESTIMATE from Equinix engineering data: 12 MVA of UPS less one redundant 1 MVA block, x 0.9 power factor. Replaces an estimate from floor area (11 MW).",
+  "low": 8,
+  "high": 11,
+  "method": "UPS capacity less spare x 0.9"
  },
  "mw_grid": {
   "value": null,
@@ -110,7 +110,5 @@
   "precision": "year"
  },
  "last_checked": "2026-12-23",
- "open_questions": [
-  "mw_it is an estimate; Equinix does not publish MW for SY3"
- ]
+ "open_questions": []
 }

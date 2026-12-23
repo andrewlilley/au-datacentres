@@ -23406,14 +23406,14 @@
    "lon": 151.19288,
    "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
    "market": "Sydney",
-   "mw": 11.0,
-   "mw_note": "ESTIMATE, not a published figure. 6,894 m2 of colocation space at the density of the neighbouring SY4 (12 MW over 7,445 m2). Low confidence: SY3 is older and may be less dense.",
+   "mw": 10.0,
+   "mw_note": "ESTIMATE from Equinix engineering data: 12 MVA of UPS less one redundant 1 MVA block, x 0.9 power factor. Replaces an estimate from floor area (11 MW).",
    "jobs_mw": null,
    "mw_basis": "estimate",
    "mw_est": {
-    "low": 6.0,
-    "high": 13.0,
-    "method": "colocation area x SY4 density"
+    "low": 8.0,
+    "high": 11.0,
+    "method": "UPS capacity less spare x 0.9"
    },
    "mw_grid": null,
    "mw_grid_note": "",
@@ -23448,9 +23448,7 @@
    "confidence": "low",
    "review": "",
    "paused": "",
-   "questions": [
-    "mw_it is an estimate; Equinix does not publish MW for SY3"
-   ],
+   "questions": [],
    "checked": "2026-12-23",
    "sources": [
     {
@@ -23467,6 +23465,11 @@
      "n": 3,
      "url": "https://baxtel.com/data-center/equinix-sydney-sy3",
      "desc": "(accessed 2026-12-23) - built 2011"
+    },
+    {
+     "n": 4,
+     "url": "https://www.orionvm.com/wp-content/uploads/2015/05/SY3.pdf",
+     "desc": "(accessed 2026-12-23) - Equinix 2015 spec sheet: UPS 12 x 1,000 kVA N+1 block redundant; 10 x 2.25 MVA generators N+1; 3.84 kVA per cabinet"
     }
    ]
   },
@@ -23872,6 +23875,239 @@
      "n": 2,
      "url": "https://www.talentpartnership.com.au/data-centre-projects.html",
      "desc": "(accessed 2026-12-23) - lists 1,000 MW+ in a lodged application (Hernes Oak); conflicts with DC Info"
+    }
+   ]
+  },
+  {
+   "id": "polaris-springfield",
+   "name": "Polaris Data Centre",
+   "operator": "Springfield City Group",
+   "state": "QLD",
+   "suburb": "Springfield Central",
+   "status": "operational",
+   "address": "11 Mary Mackenroth Lane, Springfield Central QLD 4300",
+   "postcode": "4300",
+   "lat": -27.68119,
+   "lon": 152.89985,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Elsewhere",
+   "mw": 9.0,
+   "mw_note": "Designed to an IT capacity of 9 MW (operator). iTnews in 2009 gave a design load of about 20 MW at full capacity, which is total power.",
+   "jobs_mw": null,
+   "mw_basis": "it",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Springfield City Group",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2009,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2009",
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "installed load capacity was about 6 MW in 2018; current installed figure not found"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.polarisdatacentre.com.au/why-polaris/",
+     "desc": "(accessed 2026-12-23) - designed to an IT capacity of 9 MW; 7,307 m2 technical area"
+    },
+    {
+     "n": 2,
+     "url": "https://www.itnews.com.au/news/photos-inside-the-polaris-data-centre-162474",
+     "desc": "(accessed 2026-12-23) - opened late January 2009; design load about 20 MW"
+    },
+    {
+     "n": 3,
+     "url": "https://itbrief.com.au/story/interview-assessing-fundamentals-world-class-data-centre",
+     "desc": "(accessed 2026-12-23) - April 2018: current load capacity about 6 MW with room for expansion"
+    }
+   ]
+  },
+  {
+   "id": "keppel-gore-hill",
+   "name": "Gore Hill Data Centre",
+   "operator": "Keppel DC REIT",
+   "state": "NSW",
+   "suburb": "Artarmon",
+   "status": "operational",
+   "address": "5 Broadcast Way, Artarmon NSW 2064",
+   "postcode": "2064",
+   "lat": -33.82041,
+   "lon": 151.18555,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 6.0,
+   "mw_note": "ESTIMATE of fitted capacity. ASX hall up to 4 MW of power, plus four halls at about 1 MW each (iseek had 1 MW in the second largest), is about 8 MW total, divided by 1.43. The building receives 20 MW of power (iTnews), which would imply about 14 MW IT if fully fitted.",
+   "jobs_mw": null,
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 5.0,
+    "high": 14.0,
+    "method": "fitted halls, total power / 1.43"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Keppel DC REIT",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2011,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2011",
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "Keppel does not publish MW; the hall figures are from 2012-2013",
+    "20 MW may be the sum of two redundant feeds"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.itnews.com.au/news/iseek-offers-co-location-from-asx-building-312484",
+     "desc": "(accessed 2026-12-23) - 20 MW building; ASX has 1.5 floors, four other halls; iseek hall 730 m2 and 1 MW"
+    },
+    {
+     "n": 2,
+     "url": "https://www.itnews.com.au/gallery/photos-iseeks-sydney-data-centre-312549",
+     "desc": "(accessed 2026-12-23) - building receives 20 MW of power, 1 MW for iseek"
+    },
+    {
+     "n": 3,
+     "url": "https://www.itnews.com.au/gallery/photos-inside-the-asxs-custom-built-data-centre-339649",
+     "desc": "(accessed 2026-12-23) - ASX hall drew 2.8 MW in 2013, up to 4 MW at capacity"
+    },
+    {
+     "n": 4,
+     "url": "https://www.keppeldcreit.com/en/file/investor-relations/financial-results/2026/kdcr-3q-2026-operational-updates.pdf",
+     "desc": "(accessed 2026-12-23) - 90,955 sq ft lettable, 8 clients, Sep 2026"
+    }
+   ]
+  },
+  {
+   "id": "equinix-me1",
+   "name": "Equinix ME1",
+   "operator": "Equinix",
+   "state": "VIC",
+   "suburb": "Port Melbourne",
+   "status": "operational",
+   "address": "578 Lorimer Street, Port Melbourne VIC 3207",
+   "postcode": "3207",
+   "lat": -37.82219,
+   "lon": 144.91544,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Melbourne",
+   "mw": 5.4,
+   "mw_note": "ESTIMATE, not a published figure. 1,500 cabinets at the 4 kVA minimum, x 0.9 power factor: the method used for ME2. Average density of 3.5 kVA gives 4.7; five 2.25 MVA generators less one spare, / 1.43 and x 0.9, gives about 5.7.",
+   "jobs_mw": null,
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 4.7,
+    "high": 5.7,
+    "method": "cabinets x design density"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Equinix",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2015,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2015",
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "borderline against the 5 MW floor; Equinix does not publish MW"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/melbourne-data-centers/me1",
+     "desc": "(accessed 2026-12-23) - minimum cabinet density 4 kVA; 3,326 m2"
+    },
+    {
+     "n": 2,
+     "url": "https://www.datacenterdynamics.com/en/news/equinix-expands-data-centers-in-melbourne-and-sydney/",
+     "desc": "(accessed 2026-12-23) - final 375 cabinets, total 1,500 by Q3 2018"
+    },
+    {
+     "n": 3,
+     "url": "https://www.orionvm.com/wp-content/uploads/2017/09/me1.pdf",
+     "desc": "(accessed 2026-12-23) - 2.5-4.5 kVA per cabinet; 5 x 2,250 kVA generators, N+1"
     }
    ]
   }

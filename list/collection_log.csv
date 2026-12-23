@@ -283,3 +283,7 @@ dataspace-greystanes,melbourne-gap+pre-2016,"new row: Older site, added when the
 telstra-clayton,melbourne-gap+pre-2016,"new row: Building owned by Centuria. Older site, added when the 2016 cutoff was dropped",,2026-12-23
 telstra-st-leonards,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
 yallourn-energy-precinct,melbourne-gap+pre-2016,new row: Speculative: no operator named. Listed as announced by owner decision 2026-12-23,,2026-12-23
+polaris-springfield,melbourne-gap+pre-2016,new row: Size check 2026-12-23: operator publishes 9 MW IT,,2026-12-23
+keppel-gore-hill,melbourne-gap+pre-2016,"new row: Size check 2026-12-23. Contains the ASX Australian Liquidity Centre and the ex-iseek hall now DigiCo SYD2, so neither is a separate row",,2026-12-23
+equinix-me1,melbourne-gap+pre-2016,"new row: Size check 2026-12-23: borderline, 4.7 to 5.7 MW",,2026-12-23
+equinix-sy3,melbourne-gap+pre-2016,"mw_it 11 -> 10, now from the Equinix UPS specification",,2026-12-23
