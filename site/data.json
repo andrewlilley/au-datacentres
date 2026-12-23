@@ -23805,6 +23805,75 @@
      "desc": "(accessed 2026-12-23) - address"
     }
    ]
+  },
+  {
+   "id": "yallourn-energy-precinct",
+   "name": "Yallourn Energy Security Precinct data centres",
+   "operator": "EnergyAustralia (landowner)",
+   "state": "VIC",
+   "suburb": "Yallourn",
+   "status": "announced",
+   "address": "",
+   "postcode": "3825",
+   "lat": -38.18,
+   "lon": 146.34,
+   "geo_note": "approximate location of the Yallourn power station and mine site; not geocoded",
+   "market": "Elsewhere",
+   "mw": 2000.0,
+   "mw_note": "Land for two 1 GW data centres per a June 2026 EnergyAustralia fact sheet, as reported by DC Info; IT, total or grid basis not stated.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "EnergyAustralia (landowner)",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "no data centre operator named",
+    "one tracker says an application for 1,000 MW+ is lodged; DC Info says none published - check the ministerial permits register"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://dcinfo.com.au/project-yallourn-energy-security-precinct-data-centres-vic.html",
+     "desc": "(accessed 2026-12-23) - two 1 GW data centres on the 5,500 ha Yallourn site; EnergyAustralia would be landowner and energy supplier, not operator; no application published"
+    },
+    {
+     "n": 2,
+     "url": "https://www.talentpartnership.com.au/data-centre-projects.html",
+     "desc": "(accessed 2026-12-23) - lists 1,000 MW+ in a lodged application (Hernes Oak); conflicts with DC Info"
+    }
+   ]
   }
  ],
  "cancellations": [
