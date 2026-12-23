@@ -1,6 +1,6 @@
 {
   "id": "cdc-laverton-lv2",
-  "name": "Laverton LV2",
+  "name": "Laverton LA2 and LA3",
   "operator": "CDC Data Centres",
   "status": "under_construction",
   "location": {
@@ -38,10 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": 300,
-    "source": 1,
-    "note": "RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building",
-    "basis": "headline"
+    "value": 80,
+    "source": 9,
+    "basis": "derived",
+    "note": "230MW leasable (ICT) under construction in all of VIC at 30 Sep 2026, with Laverton the only active VIC site, minus LA1 150MW. The 230MW total is published; the split between buildings is inferred. Campus is over 400MW when complete, so further capacity has not started. Replaces 300: RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building"
   },
   "mw_grid": {
     "value": null,
@@ -106,15 +106,14 @@
     "note": "campus groundbreaking 17 Feb 2025 (CDC); RenewMap and ITK list Campus Two as under construction; no LV2-specific start date"
   },
   "construction_end": {
-    "value": null,
-    "source": null,
-    "precision": null,
-    "note": ""
+    "value": "2028",
+    "source": 10,
+    "precision": "year",
+    "note": "expected: buildings 2 and 3 across FY28 (Jul 2027 - Jun 2028)"
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-23",
   "open_questions": [
-    "scope: LV2-specific planning approval not confirmed (WYP14905/24 is earthworks/working platform); may rely on campus permit WYP14790/24",
-    "status under_construction per RenewMap/ITK but datacentermap (unverified) lists Planned",
-    "300MW Campus Two figure not confirmed by CDC"
+    "scope: building-specific planning approval not confirmed; may rely on campus permit WYP14790/24",
+    "MW split between LA1, LA2 and LA3 not published"
   ]
 }

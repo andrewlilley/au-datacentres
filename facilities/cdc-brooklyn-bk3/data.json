@@ -1,0 +1,119 @@
+{
+  "id": "cdc-brooklyn-bk3",
+  "name": "Brooklyn BK3",
+  "operator": "CDC Data Centres",
+  "status": "approved",
+  "location": {
+    "address": {
+      "value": "11A McDonald Road, Brooklyn VIC 3012",
+      "source": 1,
+      "note": "permit address; directly behind BK1 and BK2"
+    },
+    "suburb": "Brooklyn",
+    "state": "VIC",
+    "postcode": {
+      "value": "3012",
+      "source": null,
+      "note": ""
+    },
+    "lat": {
+      "value": -37.81667,
+      "source": null,
+      "note": "campus point copied from cdc-brooklyn-bk2; not building-specific"
+    },
+    "lon": {
+      "value": 144.84641,
+      "source": null,
+      "note": "campus point copied from cdc-brooklyn-bk2; not building-specific"
+    }
+  },
+  "builder": {
+    "value": null,
+    "source": null,
+    "note": "not found"
+  },
+  "developer": {
+    "value": "CDC Data Centres",
+    "source": 3,
+    "note": ""
+  },
+  "mw_it": {
+    "value": 195,
+    "source": 4,
+    "basis": "derived",
+    "note": "CDC's 'over 350 MW' for the finished Brooklyn campus minus BK1 34MW and BK2 121MW. No BK3 figure is published. Built basis"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": "not found"
+  },
+  "planning": {
+    "authority": {
+      "value": "Brimbank City Council",
+      "source": 1,
+      "note": ""
+    },
+    "pathway": {
+      "value": "council planning permit",
+      "source": 1,
+      "note": "development and use of the land for a data centre (DDO11) and car parking"
+    },
+    "reference": {
+      "value": "P588/2025",
+      "source": 1,
+      "note": "earlier permit P449/2024 (7 Mar 2025) covered earthworks only"
+    },
+    "lodged": {
+      "value": "2026-01-15",
+      "source": 1,
+      "precision": "day",
+      "note": "date in the council register; notice given 5 Mar 2026"
+    },
+    "determined": {
+      "value": "2026-05-28",
+      "source": 1,
+      "precision": "day",
+      "note": "permit issued by delegate"
+    },
+    "url": "https://www.planningalerts.org.au/applications/3454637"
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "no evidence of a start found at 2026-12-23. CDC's Melbourne page says 'the remaining Brooklyn Campus facilities' are under construction, but that text counts only BK1 as operational, so it predates BK2's opening (late 2025) and BK3's permit"
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": ""
+  },
+  "last_checked": "2026-12-23",
+  "open_questions": [
+    "status: check for a construction start; Infratil's Nov 2026 list of sites under construction omits Brooklyn",
+    "MW is a campus remainder, not a published BK3 figure"
+  ]
+}

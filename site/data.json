@@ -10374,6 +10374,97 @@
    ]
   },
   {
+   "id": "cdc-brooklyn-bk3",
+   "name": "Brooklyn BK3",
+   "operator": "CDC Data Centres",
+   "state": "VIC",
+   "suburb": "Brooklyn",
+   "status": "approved",
+   "address": "11A McDonald Road, Brooklyn VIC 3012",
+   "postcode": "3012",
+   "lat": -37.81667,
+   "lon": 144.84641,
+   "geo_note": "campus point copied from cdc-brooklyn-bk2; not building-specific",
+   "mw": 195.0,
+   "mw_note": "CDC's 'over 350 MW' for the finished Brooklyn campus minus BK1 34MW and BK2 121MW. No BK3 figure is published. Built basis",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "not found",
+   "builder": null,
+   "builder_note": "not found",
+   "developer": "CDC Data Centres",
+   "planning": {
+    "authority": "Brimbank City Council",
+    "pathway": "council planning permit",
+    "ref": "P588/2025",
+    "lodged": "2026-01-15",
+    "determined": "2026-05-28",
+    "url": "https://www.planningalerts.org.au/applications/3454637"
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": "no evidence of a start found at 2026-12-23. CDC's Melbourne page says 'the remaining Brooklyn Campus facilities' are under construction, but that text counts only BK1 as operational, so it predates BK2's opening (late 2025) and BK3's permit"
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "status: check for a construction start; Infratil's Nov 2026 list of sites under construction omits Brooklyn",
+    "MW is a campus remainder, not a published BK3 figure"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://serviceapi.brimbank.vic.gov.au/CMServiceAPI/Record/7603832/file/document",
+     "desc": "Brimbank City Council - Public Register of Planning Applications (search extract; direct fetch blocked) — supports: P588/2025, 11A McDonald Rd, notice 5 Mar 2026, permit issued by delegate 28 May 2026."
+    },
+    {
+     "n": 2,
+     "url": "https://www.planningalerts.org.au/applications/3454637",
+     "desc": "PlanningAlerts — supports: P588/2025 description and address."
+    },
+    {
+     "n": 3,
+     "url": "https://dbis.vic.gov.au/news-and-articles/cdcs-data-centres-fueling-jobs-and-growth-in-the-west",
+     "desc": "Victorian Government — 26 Feb 2026 - supports: planning under way for a third CDC facility on the Brooklyn site."
+    },
+    {
+     "n": 4,
+     "url": "https://cdc.com/locations/melbourne/",
+     "desc": "CDC - Melbourne locations page (undated) — supports: over 350MW at completion; 'remaining' Brooklyn facilities under construction (outdated wording, see data.json)."
+    },
+    {
+     "n": 5,
+     "url": "https://infratil.com/news-and-insights/interim-results-for-the-period-ended-30-september-2026/2-infratil-fy27-interim-results-presentation/",
+     "desc": "Infratil FY27 interim results presentation (Nov 2026) — supports: sites under construction are Laverton, Marsden Park and Maddington; Brooklyn not listed."
+    },
+    {
+     "n": 6,
+     "url": "https://certifiedstrategic.com/maps/melbourne",
+     "desc": "Certified Strategic - Melbourne map, 1 Dec 2026 — supports: BK3 listed as planned."
+    }
+   ]
+  },
+  {
    "id": "cdc-laverton-lv1",
    "name": "Laverton LV1",
    "operator": "CDC Data Centres",
@@ -10386,7 +10477,7 @@
    "lon": 144.7754,
    "geo_note": "geocoded: centroid of OSM construction polygon \"CDC Laverton\" (20-38 Leakes Rd); campus-level point",
    "mw": 150.0,
-   "mw_note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall",
+   "mw_note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall. Laverton total under construction is 230MW leasable at 30 Sep 2026 (source 11); remainder in cdc-laverton-lv2",
    "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": null,
@@ -10414,11 +10505,11 @@
     "note": "CDC release: groundbreaking 'Monday 17 February 2025'; Global Project Leader gives 18 Feb and itbrief 19 Feb (publication dates)"
    },
    "end": {
-    "value": null,
-    "precision": null,
-    "note": "not found; Baxtel lists campus 'Year Planned: 2027' (src 10)"
+    "value": "2027",
+    "precision": "year",
+    "note": "expected late FY27 (to Jun 2027). First tranche began operating end Oct 2026, size not published (source 13); stays under construction under the 75% rule"
    },
-   "year": null,
+   "year": "2027",
    "confidence": "high",
    "review": "",
    "paused": "",
@@ -10428,7 +10519,7 @@
     "cost 1500 is a union estimate; scope unclear",
     "building vs campus split of 150MW unclear"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -10479,12 +10570,27 @@
      "n": 10,
      "url": "https://baxtel.com/data-center/cdc-laverton-campus",
      "desc": "Baxtel — CDC: Laverton Campus Data Center — accessed 2026-09-27 — supports: 20-38 Leakes Rd, construction from Feb 2025, year planned 2027, $2.7bn investment"
+    },
+    {
+     "n": 11,
+     "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf",
+     "desc": "Infratil - CDC Independent Valuation 30 Sep 2026 — accessed 2026-12-23 - supports: 230MW leasable under construction in VIC."
+    },
+    {
+     "n": 12,
+     "url": "https://infratil.com/for-investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/",
+     "desc": "Infratil - CDC investor update 16 Sep 2026 — accessed 2026-12-23 - supports: first Laverton building late FY27, buildings 2 and 3 across FY28."
+    },
+    {
+     "n": 13,
+     "url": "https://infratil.com/news-and-insights/interim-results-for-the-period-ended-30-september-2026/2-infratil-fy27-interim-results-presentation/",
+     "desc": "Infratil FY27 interim results presentation (Nov 2026) — accessed 2026-12-23 - supports: Laverton the only active VIC site; first tranche of Laverton 1 operating end October 2026."
     }
    ]
   },
   {
    "id": "cdc-laverton-lv2",
-   "name": "Laverton LV2",
+   "name": "Laverton LA2 and LA3",
    "operator": "CDC Data Centres",
    "state": "VIC",
    "suburb": "Laverton North",
@@ -10494,10 +10600,14 @@
    "lat": -37.84152,
    "lon": 144.7754,
    "geo_note": "geocoded: centroid of OSM construction polygon \"CDC Laverton\" (20-38 Leakes Rd); campus-level point",
-   "mw": 300.0,
-   "mw_note": "RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 80.0,
+   "mw_note": "230MW leasable (ICT) under construction in all of VIC at 30 Sep 2026, with Laverton the only active VIC site, minus LA1 150MW. The 230MW total is published; the split between buildings is inferred. Campus is over 400MW when complete, so further capacity has not started. Replaces 300: RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -10523,20 +10633,19 @@
     "note": "campus groundbreaking 17 Feb 2025 (CDC); RenewMap and ITK list Campus Two as under construction; no LV2-specific start date"
    },
    "end": {
-    "value": null,
-    "precision": null,
-    "note": ""
+    "value": "2028",
+    "precision": "year",
+    "note": "expected: buildings 2 and 3 across FY28 (Jul 2027 - Jun 2028)"
    },
-   "year": null,
+   "year": "2028",
    "confidence": "low",
    "review": "",
    "paused": "",
    "questions": [
-    "scope: LV2-specific planning approval not confirmed (WYP14905/24 is earthworks/working platform); may rely on campus permit WYP14790/24",
-    "status under_construction per RenewMap/ITK but datacentermap (unverified) lists Planned",
-    "300MW Campus Two figure not confirmed by CDC"
+    "scope: building-specific planning approval not confirmed; may rely on campus permit WYP14790/24",
+    "MW split between LA1, LA2 and LA3 not published"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -10577,6 +10686,21 @@
      "n": 8,
      "url": "https://www.datacentermap.com/australia/melbourne/cdc-laverton-lv2/",
      "desc": "datacentermap — CDC Laverton LV2 — accessed 2026-09-27 — page blocked (HTTP 429); per master.csv lists LV2 as Planned (unverified)"
+    },
+    {
+     "n": 9,
+     "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf",
+     "desc": "Infratil - CDC Independent Valuation 30 Sep 2026 — accessed 2026-12-23 - supports: 230MW leasable under construction in VIC."
+    },
+    {
+     "n": 10,
+     "url": "https://infratil.com/for-investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/",
+     "desc": "Infratil - CDC investor update 16 Sep 2026 — accessed 2026-12-23 - supports: first Laverton building late FY27, buildings 2 and 3 across FY28."
+    },
+    {
+     "n": 11,
+     "url": "https://infratil.com/news-and-insights/interim-results-for-the-period-ended-30-september-2026/2-infratil-fy27-interim-results-presentation/",
+     "desc": "Infratil FY27 interim results presentation (Nov 2026) — accessed 2026-12-23 - supports: Laverton the only active VIC site; first tranche of Laverton 1 operating end October 2026."
     }
    ]
   },

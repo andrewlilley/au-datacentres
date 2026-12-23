@@ -10,3 +10,9 @@ Note: second pass (2026-09-27) fetched and verified sources 1-4 and 6-7. datacen
 6. RenewMap — VIC data centre projects — https://renewmap.com.au/resources/projects/vic/datacentre/ — accessed 2026-09-27 — supports: Laverton Campus Two 300MW, status Construction
 7. CDC — Melbourne locations page — https://cdc.com/locations/melbourne/ — accessed 2026-09-27 — supports: Laverton campus under construction, >400MW
 8. datacentermap — CDC Laverton LV2 — https://www.datacentermap.com/australia/melbourne/cdc-laverton-lv2/ — accessed 2026-09-27 — page blocked (HTTP 429); per master.csv lists LV2 as Planned (unverified)
+
+## Update 2026-12-23
+
+9. Infratil - CDC Independent Valuation 30 Sep 2026 - https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf - accessed 2026-12-23 - supports: 230MW leasable under construction in VIC.
+10. Infratil - CDC investor update 16 Sep 2026 - https://infratil.com/for-investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/ - accessed 2026-12-23 - supports: first Laverton building late FY27, buildings 2 and 3 across FY28.
+11. Infratil FY27 interim results presentation (Nov 2026) - https://infratil.com/news-and-insights/interim-results-for-the-period-ended-30-september-2026/2-infratil-fy27-interim-results-presentation/ - accessed 2026-12-23 - supports: Laverton the only active VIC site; first tranche of Laverton 1 operating end October 2026.

@@ -40,7 +40,7 @@
   "mw_it": {
     "value": 150,
     "source": 1,
-    "note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall",
+    "note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall. Laverton total under construction is 230MW leasable at 30 Sep 2026 (source 11); remainder in cdc-laverton-lv2",
     "basis": "headline"
   },
   "mw_grid": {
@@ -106,12 +106,12 @@
     "note": "CDC release: groundbreaking 'Monday 17 February 2025'; Global Project Leader gives 18 Feb and itbrief 19 Feb (publication dates)"
   },
   "construction_end": {
-    "value": null,
-    "source": null,
-    "precision": null,
-    "note": "not found; Baxtel lists campus 'Year Planned: 2027' (src 10)"
+    "value": "2027",
+    "source": 12,
+    "precision": "year",
+    "note": "expected late FY27 (to Jun 2027). First tranche began operating end Oct 2026, size not published (source 13); stays under construction under the 75% rule"
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "builder 'Built' from union social-media post only; confirm",
     "permit decision date not found",

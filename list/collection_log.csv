@@ -243,3 +243,5 @@ nextdc-d1,status-review,status->under_construction (owner decision),,2026-12-23
 cdc-hume-hu6,status-review,status->operational,,2026-12-23
 cdc-brooklyn-bk1,status-review,mw_it -> 34,,2026-12-23
 cdc-brooklyn-bk2,status-review,mw_it -> 121,,2026-12-23
+cdc-laverton-lv2,status-review,mw_it 300->80; covers LA2 and LA3,,2026-12-23
+cdc-brooklyn-bk3,status-review,"new row, approved, 195MW derived",,2026-12-23
