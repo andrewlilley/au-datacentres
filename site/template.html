@@ -337,17 +337,18 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 
   <section class="cx" id="dcbyte" aria-labelledby="dbh">
     <h2 id="dbh">How this compares with DC Byte</h2>
-    <p class="lede2">DC Byte and Data Centres Australia publish the most quoted national count. The two agree closely on what is operating or committed. They differ most on early-stage projects.</p>
+    <p class="lede2">DC Byte and Data Centres Australia publish the most quoted national count. The two broadly agree on what is operating or committed. They differ most on early-stage projects.</p>
     <div class="tablebox"><table class="dbt"><thead><tr><th>GW</th><th class="r">DC Byte</th><th class="r">Register</th><th class="r">Gap</th></tr></thead><tbody id="dbbody"></tbody></table></div>
     <p class="jnote">DC Byte figures are for October 2026, as reported by <a href="https://www.datacenterknowledge.com/data-center-site-selection/melbourne-overtakes-sydney-in-australia-s-data-center-pipeline" target="_blank" rel="noopener">Data Center Knowledge</a> (20 November 2026). Register figures update with the site. City figures for &ldquo;under way or committed&rdquo;, and all &ldquo;elsewhere&rdquo; figures, are DC Byte&rsquo;s totals less the other published stages.</p>
     <p class="jnote"><strong>Under way or committed</strong> is DC Byte&rsquo;s under construction plus committed, against this register&rsquo;s under construction plus approved. The sum is comparable but the split is not: DC Byte counts only halls being fitted out as under construction (0.4 GW), while the register counts whole buildings from first works. <strong>Early stage</strong> is lodged plus announced here, including paused projects. Large proposals are listed at full announced size.</p>
-    <p class="jnote">Sydney and Melbourne here mean within 60 km of the CBD. DC Byte&rsquo;s boundary is not published. The register counts full design capacity at 5 MW and above. DC Byte&rsquo;s cut-off and basis are not stated in the article.</p>
+    <p class="jnote">Sydney and Melbourne here mean within 60 km of the CBD. DC Byte&rsquo;s boundary is not published. <strong>Operating</strong> includes this register&rsquo;s estimate for sites under 5 MW, because DC Byte states no minimum size and counts 60 sites under 1 MW. The register counts the full design capacity of completed sites, while DC Byte counts only IT load in halls that are fitted out and available, so the register is higher.</p>
   </section>
 
   <footer class="foot">
     <div><h4>Map</h4><p>Zoomed-in coastline and suburb boundaries: Australian Bureau of Statistics, ASGS Edition 3 Suburbs and Localities 2021 (CC BY 4.0), simplified to about 60–100 m.</p></div><div><h4>Jobs</h4><p>The summary tile estimates the peak construction workforce across projects under construction: the published peak figure where there is one, otherwise jobs = a × MW<sup>b</sup>, fitted to the projects that publish both (hover the tile for the current values). It is a rough estimate. Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
     <div><h4>Scope</h4><p>One row per building or phase, 5 MW and above, whatever year it opened. Sites with no published size may be missing if 5 MW could not be established. <em>Lodged</em> means a planning application or SEARs request is in the system but undetermined; <em>announced</em> means a public announcement or land acquisition with no application found. Status reflects the latest source found.</p></div>
     <div><h4>Design MW</h4><p>The computing power a building or phase is meant to support once fully fitted out. It is not current power use, or capacity sold to customers. It is meant to be IT load: power for servers and chips, without cooling and other overheads. Operators publish different things, so some figures are headline numbers that do not say whether they are IT or total power, and a few are total power. A site is listed as completed when at least 75% of its MW is ready for chips, with a few exceptions, and is then counted at its full design MW.</p></div>
+    <div><h4>Small sites</h4><p>The register lists sites of 5 MW and above. The operational total also includes one group estimate for smaller operating sites: about 95 sites and 100 MW (range 65&ndash;140 MW). They are not in the table or on the map. The count starts from <a href="https://datacentres.org.au/wp-content/uploads/2026/10/2026_Australian-Data-Centre-Forecast-Report-Issue-2-30Oct2026.pdf" target="_blank" rel="noopener">DC Byte&rsquo;s 163 operating data centres</a> (30 September 2026), less those already listed here. The MW is this register&rsquo;s own estimate: an assumed 0.4 MW average for sites under 1 MW, and 2.5 MW for sites of 1&ndash;5 MW. If you filter by state, it is added only for NSW and Victoria. <a href="https://github.com/andrewlilley/au-datacentres/blob/main/research/small_sites.md">Method</a>.</p></div>
     <div><h4>Estimates</h4><p>Where no IT capacity is published, the register shows an estimate in italics marked <em>MW estimated</em>. Estimates count towards totals and charts, which always say how much is estimated. In order of preference: a published campus IT figure split across its buildings; published total power or maximum demand divided by 1.43 (the median ratio of total power to IT load across 23 projects here that publish both); or full development cost divided by A$13.2m per MW (the median across 23 recent builds here). Each estimate gives its method, inputs and range in the facility record.</p></div>
     <div><h4>Data</h4><p>Source data, per-facility records and method: <a href="https://github.com/andrewlilley/au-datacentres">github.com/andrewlilley/au-datacentres</a>. Coastline from Natural Earth (public domain). Locations are geocoded address points, not building footprints.</p></div>
   </footer>
@@ -411,12 +412,19 @@ function sorted(list){
   });
 }
 
+/* group estimate for unlisted operating sites under 5 MW (list/small_sites.json) */
+function smallSites(){
+  const g=(DATA.small_sites||{}).groups||{},v=st.state==="ALL"?Object.values(g):g[st.state]?[g[st.state]]:[];
+  return {n:v.reduce((a,x)=>a+x.n,0),mw:v.reduce((a,x)=>a+x.mw,0)};
+}
 function renderSummary(){
   const pool=F.filter(f=>st.state==="ALL"||f.state===st.state);
   const box=$("#summary");
   box.innerHTML=STATUS.slice(0,3).map(([s,l])=>{
     const rows=pool.filter(f=>f.status===s);
     const mw=rows.reduce((a,f)=>a+(f.mw||0),0),er=rows.filter(isEst),em=er.reduce((a,f)=>a+f.mw,0),miss=rows.filter(f=>f.mw==null).length;
+    const sm=s==="operational"?smallSites():{n:0,mw:0};
+    if(sm.n)return `<div class="stat"><span class="k"><i class="dot ${s}"></i>${l}</span><span class="n">~${rows.length+sm.n}</span><span class="s"><span class="num">~${fmtN(mw+sm.mw)}</span> design MW${miss?` · ${miss} unknown`:""}<br>${rows.length} listed (${fmtN(mw)} MW, incl. ~${fmtN(em)} estimated) + ~${sm.n} sites under 5 MW (~${fmtN(sm.mw)} MW, group estimate)</span></div>`;
     return `<div class="stat"><span class="k"><i class="dot ${s}"></i>${l}</span><span class="n">${rows.length}</span><span class="s"><span class="num">${fmtN(mw)}</span> design MW${er.length?` · incl. ~${fmtN(em)} MW estimated (${er.length})`:""}${miss?` · ${miss} unknown`:""}</span></div>`;
   }).join("")+(()=>{
     const live=pool.filter(f=>CORE.has(f.status));
@@ -808,11 +816,12 @@ function renderBars(){
   const val=rows=>{const e=rows.filter(isEst);const est=e.reduce((a,r)=>a+r.mw,0);return {n:rows.length,mw:rows.reduce((a,r)=>a+(r.mw||0),0)-est,est,ne:e.length,miss:rows.filter(r=>r.mw==null).length}};
   const live=pool.filter(f=>!f.paused);
   const D={};G.forEach(([,rs])=>rs.forEach(([k])=>{D[k]=val(k==="cancelled"?cancelPool():k==="paused"?pool.filter(f=>f.paused&&f.status!=="withdrawn"):live.filter(f=>f.status===k))}));
+  const sm=smallSites();if(sm.n){const d=D.operational;d.n+=sm.n;d.est+=sm.mw;d.ne+=sm.n;G[0][1][0][2]=`incl. ~${sm.n} sites under 5 MW`}
   const tot=d=>bmode==="n"?d.n:d.mw+d.est;
   const max=Math.max(1,...Object.values(D).map(tot));
   $("#bbody").innerHTML=G.map(([g,rs])=>`<div class="bgrp">${g}</div>`+rs.map(([k,l,sub])=>{const d=D[k],w=(bmode==="n"?d.n:d.mw)/max*100,we=bmode==="mw"?d.est/max*100:0;
     return `<div class="brow" data-k="${k}" data-tip="${esc(l)}: ${d.n} project${d.n===1?"":"s"} · ${fmtN(d.mw+d.est)} MW${d.ne?`, of which ~${fmtN(d.est)} MW estimated (${d.ne} project${d.ne===1?"":"s"})`:""}${d.miss?` · ${d.miss} unknown`:""}"><div class="bl">${l}${sub?`<small>${sub}</small>`:""}</div><div class="btrack"><span class="bfills" style="flex:0 0 ${Math.min(100,(w+we))}%"><div class="bfill ${k}${we?" joined":""}" style="width:${w+we?w/(w+we)*100:0}%"></div>${we?`<div class="bfill ${k} est" style="width:${we/(w+we)*100}%"></div>`:""}</span><span class="bv">${bmode==="n"?d.n+(d.n-d.miss>0?` <span class="bve">· avg ${fmtN(Math.round((d.mw+d.est)/(d.n-d.miss)))} MW</span>`:""):fmtN(d.mw+d.est)+" MW"+(d.est?` <span class="bve">(~${fmtN(d.est)} MW estimated)</span>`:"")}</span></div></div>`}).join("")).join("");
-  $("#bnote").textContent=bmode==="mw"?"Design IT capacity. The solid part of each bar is published figures; the paler outlined part is this register's estimates for projects with no published figure (see the method note below the table). Lodged and announced figures are headline numbers from applications and announcements, often whole campuses, so the planned bars overstate what is likely to be built.":"One project is one building or phase. The average is design MW per project, including this register's estimates and leaving out projects with no MW figure. Paused projects are shown only in the Paused bar, not their planning stage (they keep that stage in the table). Cancelled counts projects that stopped before construction (see Cancellations below).";
+  $("#bnote").textContent=bmode==="mw"?"Design IT capacity. The solid part of each bar is published figures; the paler outlined part is this register's estimates for projects with no published figure (see the method note below the table). Lodged and announced figures are headline numbers from applications and announcements, often whole campuses, so the planned bars overstate what is likely to be built. Completed includes a group estimate for sites under 5 MW (see Small sites below).":"One project is one building or phase. The average is design MW per project, including this register's estimates and leaving out projects with no MW figure. Paused projects are shown only in the Paused bar, not their planning stage (they keep that stage in the table). Cancelled counts projects that stopped before construction (see Cancellations below). Completed includes about 95 sites under 5 MW, estimated as a group and not listed one by one (see Small sites below).";
 }
 function renderCancels(){
   const C=(DATA.cancellations||[]).filter(c=>st.state==="ALL"||c.state===st.state).slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))||a.name.localeCompare(b.name));
@@ -912,6 +921,7 @@ const h=(location.hash||"").slice(1);if(h&&F.some(f=>f.id===h))openDetail(h,fals
   const f1=x=>x.toFixed(1),gap=d=>{const r=Math.round(d*10)/10;return r===0?"0.0":(r>0?"+":"\u2212")+Math.abs(r).toFixed(1)};
   document.getElementById("dbbody").innerHTML=Object.entries(DB).map(([m,db])=>{
     const o=ST.map(ss=>DATA.facilities.filter(f=>ss.includes(f.status)&&(m==="Australia"||f.market===m)).reduce((a,f)=>a+(f.mw||0),0)/1000);
+    o[0]+=Object.values((DATA.small_sites||{}).groups||{}).filter(g=>m==="Australia"||g.market===m).reduce((a,g)=>a+g.mw,0)/1000;
     o.push(o[0]+o[1]+o[2]);
     return `<tr class="g"><td colspan="4">${m}</td></tr>`+L.map((l,i)=>`<tr${i===3?' class="t"':""}><td>${l}</td><td class="r">${f1(db[i])}</td><td class="r">${f1(o[i])}</td><td class="r">${gap(+f1(o[i])-db[i])}</td></tr>`).join("");
   }).join("");

@@ -199,7 +199,8 @@ def main():
             jobs_fit_us = {"a": round(aa, 2), "b": round(bb, 3), "n": len(us), "r2": round(1 - res / ss, 2),
                            "mw_min": min(m for m, _, _ in us), "mw_max": max(m for m, _, _ in us),
                            "sites": [s for _, _, s in us]}
-    payload = {"built": built, "facilities": recs, "cancellations": cancels, "jobs_fit": jobs_fit, "jobs_fit_us": jobs_fit_us}
+    small = json.load(open(os.path.join(ROOT, "list", "small_sites.json"), encoding="utf-8"))
+    payload = {"built": built, "small_sites": small, "facilities": recs, "cancellations": cancels, "jobs_fit": jobs_fit, "jobs_fit_us": jobs_fit_us}
     json.dump(payload, open(os.path.join(SITE, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     coast = open(os.path.join(SITE, "australia.json"), encoding="utf-8").read()

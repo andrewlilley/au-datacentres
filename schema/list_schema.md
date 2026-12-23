@@ -12,6 +12,7 @@ Scope
   - `lodged` — planning application (or SEARs request / IDA endorsement) lodged, not determined. Pipeline; excluded from in-scope counts.
   - `announced` — publicly announced or land acquired, no planning application found. Pipeline; excluded from in-scope counts.
   - `withdrawn` — application withdrawn (or approval surrendered) before construction; kept so the record and its sources are not lost. Exclude from in-scope counts.
+- Sites under 5 MW are not listed. The site adds one group estimate for them to the operational total (`list/small_sites.json`, method in `research/small_sites.md`). Recalculate it if small rows change.
 - Out of scope: sub-5 MW sites (and sites where 5 MW cannot be established), other exclusions (record these in `list/excluded.csv` with a reason). Lodged and announced projects moved from excluded.csv to master.csv on 2026-09-28.
 
 Columns (candidate files use the same columns)

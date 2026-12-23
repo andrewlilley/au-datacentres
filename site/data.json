@@ -1,5 +1,29 @@
 {
  "built": "2026-12-23",
+ "small_sites": {
+  "as_of": "2026-12-23",
+  "source": "https://datacentres.org.au/wp-content/uploads/2026/10/2026_Australian-Data-Centre-Forecast-Report-Issue-2-30Oct2026.pdf",
+  "note": "Group estimate of operating sites under 5 MW that have no row in master.csv. Method: research/small_sites.md",
+  "low_mw": 65,
+  "high_mw": 140,
+  "groups": {
+   "NSW": {
+    "n": 30,
+    "mw": 40,
+    "market": "Sydney"
+   },
+   "VIC": {
+    "n": 10,
+    "mw": 10,
+    "market": "Melbourne"
+   },
+   "OTHER": {
+    "n": 55,
+    "mw": 50,
+    "market": "Elsewhere"
+   }
+  }
+ },
  "facilities": [
   {
    "id": "cdc-beard-be1",
