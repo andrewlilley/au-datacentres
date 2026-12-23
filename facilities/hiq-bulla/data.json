@@ -1,0 +1,113 @@
+{
+ "id": "hiq-bulla",
+ "name": "HiQ Nexus Bulla eco-hub data centre",
+ "operator": "HiQ Group",
+ "status": "announced",
+ "location": {
+  "address": {
+   "value": "580 Sunbury Road, Bulla VIC 3428",
+   "source": 1,
+   "note": ""
+  },
+  "suburb": "Bulla",
+  "state": "VIC",
+  "postcode": {
+   "value": "3428",
+   "source": null,
+   "note": "suburb postcode"
+  },
+  "lat": {
+   "value": -37.60962,
+   "source": null,
+   "note": "coordinates from the Data Centre Moratorium wiki"
+  },
+  "lon": {
+   "value": 144.77817,
+   "source": null,
+   "note": "see lat note"
+  }
+ },
+ "builder": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "developer": {
+  "value": "HiQ Group",
+  "source": 1,
+  "note": ""
+ },
+ "mw_it": {
+  "value": 1000,
+  "source": 1,
+  "note": "\"Up to one gigawatt\" in the HiQ brochure; IT or total not stated.",
+  "basis": "headline"
+ },
+ "mw_grid": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "cost_aud_m": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "planning": {
+  "authority": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "pathway": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "reference": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "lodged": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "determined": {
+   "value": null,
+   "source": null,
+   "note": "",
+   "precision": null
+  },
+  "url": null
+ },
+ "jobs_construction": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_construction_other": [],
+ "jobs_operational": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_operational_other": [],
+ "construction_start": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "precision": null
+ },
+ "construction_end": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "precision": null
+ },
+ "last_checked": "2026-12-23",
+ "open_questions": [
+  "no data centre operator named; no application found"
+ ]
+}

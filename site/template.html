@@ -173,6 +173,7 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 .cx td.reason a{font:500 11px var(--f-mono);margin-left:4px}
 .cx tr[data-id]{cursor:pointer}
 .cx th{padding:10px}
+.dbt td:first-child{min-width:150px}.dbt td.r{font-family:var(--f-mono);white-space:nowrap}.dbt tr.g td{background:var(--sunk);font:600 13px/1.2 var(--f-disp)}.dbt tr.t td{font-weight:600}
 .jobs{margin:36px 0 0}
 .jobs h2{font:700 22px/1.2 var(--f-disp);margin:0 0 4px}
 .jobs h3{margin:0 0 4px}
@@ -245,9 +246,9 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
 <div class="wrap">
   <header class="head">
     <div>
-      <p class="eyebrow">Built since 2016 · under construction · approved · pipeline · 5 MW and above</p>
+      <p class="eyebrow">Operating · under construction · approved · pipeline · 5 MW and above</p>
       <h1>Australian Data Centre Register</h1>
-      <p class="lede">Every data centre building or phase of 5 MW or more completed in Australia since January 2016, under construction, or holding planning approval, plus the lodged and announced pipeline. Each figure links back to its source: planning assessments, EIS documents, operator releases and contractor records.</p>
+      <p class="lede">Every data centre building or phase of 5 MW or more operating in Australia, under construction, or holding planning approval, plus the lodged and announced pipeline. Each figure links back to its source: planning assessments, EIS documents, operator releases and contractor records.</p>
     </div>
     <div class="built" id="built"></div>
   </header>
@@ -334,9 +335,18 @@ h3{font:600 13px/1.2 var(--f-disp);letter-spacing:.08em;text-transform:uppercase
     <p class="jnote">Direct and supply-chain jobs supported (headcount including part-time, not FTE), from an input-output model. Full method and sources: <a href="https://github.com/andrewlilley/au-datacentres/blob/main/research/construction_jobs.md">research/construction_jobs.md</a>.</p>
   </details>
 
+  <section class="cx" id="dcbyte" aria-labelledby="dbh">
+    <h2 id="dbh">How this compares with DC Byte</h2>
+    <p class="lede2">DC Byte and Data Centres Australia publish the most quoted national count. The two agree closely on what is operating or committed. They differ most on early-stage projects.</p>
+    <div class="tablebox"><table class="dbt"><thead><tr><th>GW</th><th class="r">DC Byte</th><th class="r">Register</th><th class="r">Gap</th></tr></thead><tbody id="dbbody"></tbody></table></div>
+    <p class="jnote">DC Byte figures are for October 2026, as reported by <a href="https://www.datacenterknowledge.com/data-center-site-selection/melbourne-overtakes-sydney-in-australia-s-data-center-pipeline" target="_blank" rel="noopener">Data Center Knowledge</a> (20 November 2026). Register figures update with the site. City figures for &ldquo;under way or committed&rdquo;, and all &ldquo;elsewhere&rdquo; figures, are DC Byte&rsquo;s totals less the other published stages.</p>
+    <p class="jnote"><strong>Under way or committed</strong> is DC Byte&rsquo;s under construction plus committed, against this register&rsquo;s under construction plus approved. The sum is comparable but the split is not: DC Byte counts only halls being fitted out as under construction (0.4 GW), while the register counts whole buildings from first works. <strong>Early stage</strong> is lodged plus announced here, including paused projects. Large proposals are listed at full announced size.</p>
+    <p class="jnote">Sydney and Melbourne here mean within 60 km of the CBD. DC Byte&rsquo;s boundary is not published. The register counts full design capacity at 5 MW and above. DC Byte&rsquo;s cut-off and basis are not stated in the article.</p>
+  </section>
+
   <footer class="foot">
     <div><h4>Map</h4><p>Zoomed-in coastline and suburb boundaries: Australian Bureau of Statistics, ASGS Edition 3 Suburbs and Localities 2021 (CC BY 4.0), simplified to about 60–100 m.</p></div><div><h4>Jobs</h4><p>The summary tile estimates the peak construction workforce across projects under construction: the published peak figure where there is one, otherwise jobs = a × MW<sup>b</sup>, fitted to the projects that publish both (hover the tile for the current values). It is a rough estimate. Planning documents report construction jobs on different bases. Each figure is tagged: <em>peak</em> on-site workforce, <em>avg</em> workforce over the build, <em>FTE-yrs</em>, <em>total</em> headcount, or <em>n/s</em> where the source gives no definition. Only like-for-like figures should be added together.</p></div>
-    <div><h4>Scope</h4><p>One row per building or phase. Completed facilities from 1 January 2016. <em>Lodged</em> means a planning application or SEARs request is in the system but undetermined; <em>announced</em> means a public announcement or land acquisition with no application found. Status reflects the latest source found.</p></div>
+    <div><h4>Scope</h4><p>One row per building or phase, 5 MW and above, whatever year it opened. Sites with no published size may be missing if 5 MW could not be established. <em>Lodged</em> means a planning application or SEARs request is in the system but undetermined; <em>announced</em> means a public announcement or land acquisition with no application found. Status reflects the latest source found.</p></div>
     <div><h4>Estimates</h4><p>Where no IT capacity is published, the register shows an estimate in italics marked <em>MW estimated</em>. Estimates count towards totals and charts, which always say how much is estimated. In order of preference: a published campus IT figure split across its buildings; published total power or maximum demand divided by 1.43 (the median ratio of total power to IT load across 23 projects here that publish both); or full development cost divided by A$13.2m per MW (the median across 23 recent builds here). Each estimate gives its method, inputs and range in the facility record.</p></div>
     <div><h4>Data</h4><p>Source data, per-facility records and method: <a href="https://github.com/andrewlilley/au-datacentres">github.com/andrewlilley/au-datacentres</a>. Coastline from Natural Earth (public domain). Locations are geocoded address points, not building footprints.</p></div>
   </footer>
@@ -793,7 +803,7 @@ function cancelPool(){
 }
 function renderBars(){
   const pool=F.filter(f=>st.state==="ALL"||f.state===st.state);
-  const G=[["Built",[["operational","Completed","since 2016"]]],["Confirmed",[["under_construction","Under construction",""],["approved","Approved","planning consent granted"]]],["Planned",[["lodged","Lodged","application in assessment"],["announced","Announced","no application found"]]],["Paused or stopped",[["paused","Paused","on hold, by operator or government"],["cancelled","Cancelled","withdrawn, refused or lapsed"]]]];
+  const G=[["Built",[["operational","Completed",""]]],["Confirmed",[["under_construction","Under construction",""],["approved","Approved","planning consent granted"]]],["Planned",[["lodged","Lodged","application in assessment"],["announced","Announced","no application found"]]],["Paused or stopped",[["paused","Paused","on hold, by operator or government"],["cancelled","Cancelled","withdrawn, refused or lapsed"]]]];
   const val=rows=>{const e=rows.filter(isEst);const est=e.reduce((a,r)=>a+r.mw,0);return {n:rows.length,mw:rows.reduce((a,r)=>a+(r.mw||0),0)-est,est,ne:e.length,miss:rows.filter(r=>r.mw==null).length}};
   const live=pool.filter(f=>!f.paused);
   const D={};G.forEach(([,rs])=>rs.forEach(([k])=>{D[k]=val(k==="cancelled"?cancelPool():k==="paused"?pool.filter(f=>f.paused&&f.status!=="withdrawn"):live.filter(f=>f.status===k))}));
@@ -893,4 +903,16 @@ window.addEventListener("hashchange",openFold);
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a){const d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true}});
 render();openFold();
 const h=(location.hash||"").slice(1);if(h&&F.some(f=>f.id===h))openDetail(h,false);
+
+/* DC Byte comparison: Oct 2026 figures, GW */
+(()=>{
+  const DB={Australia:[1.6,5.6,19.6,26.8],Sydney:[.9,2.7,4.2,7.8],Melbourne:[.5,2.4,7.8,10.7],Elsewhere:[.2,.5,7.6,8.3]};
+  const ST=[["operational"],["under_construction","approved"],["lodged","announced"]],L=["Operating","Under way or committed","Early stage","Total"];
+  const f1=x=>x.toFixed(1),gap=d=>{const r=Math.round(d*10)/10;return r===0?"0.0":(r>0?"+":"\u2212")+Math.abs(r).toFixed(1)};
+  document.getElementById("dbbody").innerHTML=Object.entries(DB).map(([m,db])=>{
+    const o=ST.map(ss=>DATA.facilities.filter(f=>ss.includes(f.status)&&(m==="Australia"||f.market===m)).reduce((a,f)=>a+(f.mw||0),0)/1000);
+    o.push(o[0]+o[1]+o[2]);
+    return `<tr class="g"><td colspan="4">${m}</td></tr>`+L.map((l,i)=>`<tr${i===3?' class="t"':""}><td>${l}</td><td class="r">${f1(db[i])}</td><td class="r">${f1(o[i])}</td><td class="r">${gap(+f1(o[i])-db[i])}</td></tr>`).join("");
+  }).join("");
+})();
 </script>

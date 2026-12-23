@@ -1,115 +1,115 @@
 {
-  "id": "cdc-ec1",
-  "name": "Eastern Creek 1 (EC1)",
-  "operator": "CDC Data Centres",
-  "status": "operational",
-  "location": {
-    "address": {
-      "value": "17 Roberts Road, Eastern Creek NSW 2766",
-      "source": 5,
-      "note": "Campus address; Lot 2 DP 1159804 per SSD-10330 SEARs request."
-    },
-    "suburb": "Eastern Creek",
-    "state": "NSW",
-    "postcode": {
-      "value": "2766",
-      "source": 6
-    },
-    "lat": {
-      "value": -33.81826,
-      "source": 9,
-      "note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot."
-    },
-    "lon": {
-      "value": 150.83863,
-      "source": 9,
-      "note": ""
-    }
+ "id": "cdc-ec1",
+ "name": "Eastern Creek 1 (EC1)",
+ "operator": "CDC Data Centres",
+ "status": "operational",
+ "location": {
+  "address": {
+   "value": "17 Roberts Road, Eastern Creek NSW 2766",
+   "source": 5,
+   "note": "Campus address; Lot 2 DP 1159804 per SSD-10330 SEARs request."
   },
-  "builder": {
-    "value": null,
-    "source": null,
-    "note": "Original building constructed for HP (Aurora, 2011-12); head contractor not found."
+  "suburb": "Eastern Creek",
+  "state": "NSW",
+  "postcode": {
+   "value": "2766",
+   "source": 6
   },
-  "developer": {
-    "value": "Hewlett-Packard (HP Enterprise Services)",
-    "source": 4,
-    "note": "Original developer of the building housing EC1; site later owned by DXC Technology and acquired by CDC 14 Dec 2018 (source 1)."
+  "lat": {
+   "value": -33.81826,
+   "source": 9,
+   "note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot."
   },
-  "mw_it": {
-    "value": 6,
-    "source": 2,
-    "note": "6 MW per CDC Oct 2019 deck; DCD Dec 2022 gives 7 MW (source 7)."
+  "lon": {
+   "value": 150.83863,
+   "source": 9,
+   "note": ""
+  }
+ },
+ "builder": {
+  "value": null,
+  "source": null,
+  "note": "Original building constructed for HP (Aurora, 2011-12); head contractor not found."
+ },
+ "developer": {
+  "value": "Hewlett-Packard (HP Enterprise Services)",
+  "source": 4,
+  "note": "Original developer of the building housing EC1; site later owned by DXC Technology and acquired by CDC 14 Dec 2018 (source 1)."
+ },
+ "mw_it": {
+  "value": 6,
+  "source": 2,
+  "note": "6 MW per CDC Oct 2019 deck; DCD Dec 2022 gives 7 MW (source 7).",
+  "basis": "headline"
+ },
+ "mw_grid": {
+  "value": null,
+  "source": null
+ },
+ "cost_aud_m": {
+  "value": null,
+  "source": null,
+  "note": "HP reported initial A$119m build, ~A$200m spent on whole Aurora site by 2012 (source 4); not specific to EC1."
+ },
+ "planning": {
+  "authority": {
+   "value": "NSW Minister for Planning",
+   "source": 10,
+   "note": "Project approval 10_0142 granted by 'The then Minister for Planning' on 7 December 2010 for 'Construction and operation of data storage facility, comprising two data storage cells and associated infrastructure' (SSD-10330 Assessment Report, Table 1). Ongoing operation of this existing data centre remains under 10_0142."
   },
-  "mw_grid": {
-    "value": null,
-    "source": null
+  "pathway": {
+   "value": "Part 3A (Major Project)",
+   "source": 12,
+   "note": "Mod-2 Modification Report calls it 'the Part 3A approval, MP10_0142'."
   },
-  "cost_aud_m": {
-    "value": null,
-    "source": null,
-    "note": "HP reported initial A$119m build, ~A$200m spent on whole Aurora site by 2012 (source 4); not specific to EC1."
+  "reference": {
+   "value": "MP10_0142",
+   "source": 10,
+   "note": "Covers the original ex-HP building with two data storage cells (inferred to be EC1 and EC2). CDC's later works to this building used complying development certificates, e.g. CDC-21-00315 'CDC 1 - Extension and internal alterations to class 5 part' (25 Feb 2021) and CDC-23-01195 'Construction of office space in EC1' (10 Aug 2023) (source 11)."
   },
-  "planning": {
-    "authority": {
-      "value": "NSW Minister for Planning",
-      "source": 10,
-      "note": "Project approval 10_0142 granted by 'The then Minister for Planning' on 7 December 2010 for 'Construction and operation of data storage facility, comprising two data storage cells and associated infrastructure' (SSD-10330 Assessment Report, Table 1). Ongoing operation of this existing data centre remains under 10_0142."
-    },
-    "pathway": {
-      "value": "Part 3A (Major Project)",
-      "source": 12,
-      "note": "Mod-2 Modification Report calls it 'the Part 3A approval, MP10_0142'."
-    },
-    "reference": {
-      "value": "MP10_0142",
-      "source": 10,
-      "note": "Covers the original ex-HP building with two data storage cells (inferred to be EC1 and EC2). CDC's later works to this building used complying development certificates, e.g. CDC-21-00315 'CDC 1 - Extension and internal alterations to class 5 part' (25 Feb 2021) and CDC-23-01195 'Construction of office space in EC1' (10 Aug 2023) (source 11)."
-    },
-    "lodged": {
-      "value": null,
-      "source": null,
-      "precision": null
-    },
-    "determined": {
-      "value": "2010-12-07",
-      "source": 10,
-      "precision": "day",
-      "note": "Per DPIE/DPHI Assessment Reports for SSD-10330 and Mod-1; the Mod-2 Modification Report (Urbis) says 7 December 2012, which is taken to be an error (the building opened 2011-12). NSW portal page for MP10_0142 not found."
-    },
-    "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330%2120200714T231209.227+GMT"
+  "lodged": {
+   "value": null,
+   "source": null,
+   "precision": null
   },
-  "jobs_construction": {
-    "value": null,
-    "source": null,
-    "note": "No figures for the original ex-HP building. The SSD-10330 jobs figures (448 construction, 10 operational) apply only to Buildings 4-6. CDC (ARN, Dec 2022): campus construction since 2018 'has created hundreds of jobs'.",
-    "basis": null,
-    "scope": null
+  "determined": {
+   "value": "2010-12-07",
+   "source": 10,
+   "precision": "day",
+   "note": "Per DPIE/DPHI Assessment Reports for SSD-10330 and Mod-1; the Mod-2 Modification Report (Urbis) says 7 December 2012, which is taken to be an error (the building opened 2011-12). NSW portal page for MP10_0142 not found."
   },
-  "jobs_construction_other": [],
-  "jobs_operational": {
-    "value": null,
-    "source": null,
-    "note": "",
-    "basis": null,
-    "scope": null
-  },
-  "jobs_operational_other": [],
-  "construction_start": {
-    "value": null,
-    "source": null,
-    "precision": null
-  },
-  "construction_end": {
-    "value": "2011-12",
-    "source": 4,
-    "precision": "month",
-    "note": "EC1 is inferred to be one of the two pre-existing ex-HP/DXC data halls (source 2); HP Aurora first services 1 Dec 2011, formal opening June 2012 (source 3). SSD-10330 Assessment Report: the existing data centre 'has been in operation since 2012' (source 10)."
-  },
-  "open_questions": [
-    "scope: excluded - pre-2018-09-01 completion (ex-HP 'Aurora' hall, MP10_0142, operational from 2011-12); removed from master.csv and listed in excluded.csv (decision 2026-09-27)",
-    "which of the two ex-HP data storage cells is EC1 vs EC2 is not stated in the planning documents",
-    "builder of the original HP building not found"
-  ],
-  "last_checked": "2026-09-27"
+  "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330%2120200714T231209.227+GMT"
+ },
+ "jobs_construction": {
+  "value": null,
+  "source": null,
+  "note": "No figures for the original ex-HP building. The SSD-10330 jobs figures (448 construction, 10 operational) apply only to Buildings 4-6. CDC (ARN, Dec 2022): campus construction since 2018 'has created hundreds of jobs'.",
+  "basis": null,
+  "scope": null
+ },
+ "jobs_construction_other": [],
+ "jobs_operational": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "basis": null,
+  "scope": null
+ },
+ "jobs_operational_other": [],
+ "construction_start": {
+  "value": null,
+  "source": null,
+  "precision": null
+ },
+ "construction_end": {
+  "value": "2011-12",
+  "source": 4,
+  "precision": "month",
+  "note": "EC1 is inferred to be one of the two pre-existing ex-HP/DXC data halls (source 2); HP Aurora first services 1 Dec 2011, formal opening June 2012 (source 3). SSD-10330 Assessment Report: the existing data centre 'has been in operation since 2012' (source 10)."
+ },
+ "open_questions": [
+  "which of the two ex-HP data storage cells is EC1 vs EC2 is not stated in the planning documents",
+  "builder of the original HP building not found"
+ ],
+ "last_checked": "2026-12-23"
 }

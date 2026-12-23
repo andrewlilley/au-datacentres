@@ -4,7 +4,7 @@ Scope
 - Australian data centre facilities (states, mainland territories and external territories), >= 5 MW IT capacity (design/ultimate for that building or phase).
 - One row per building or phase (e.g. NextDC S1, S2, S3 are separate rows).
 - Status in scope:
-  - `operational` — completed/commissioned on or after 2016-01-01 (cutoff moved from 2018-09-01 on 2026-09-27)
+  - `operational` — completed/commissioned, any year (the 2016-01-01 cutoff was dropped on 2026-12-23; the 5 MW floor stays)
     - 75% rule (2026-12-23): operational only if at least 75% of the row's MW is ready for chips. Otherwise `under_construction`, or split into a completed row and an expansion row. Kept operational by owner decision: Equinix SY5 and the Microsoft sites. A completed row may fall below 5 MW if it was split from a larger site.
   - `under_construction`
   - `approved` — planning approval (DA/SSD/permit) granted, construction not started
@@ -12,7 +12,7 @@ Scope
   - `lodged` — planning application (or SEARs request / IDA endorsement) lodged, not determined. Pipeline; excluded from in-scope counts.
   - `announced` — publicly announced or land acquired, no planning application found. Pipeline; excluded from in-scope counts.
   - `withdrawn` — application withdrawn (or approval surrendered) before construction; kept so the record and its sources are not lost. Exclude from in-scope counts.
-- Out of scope: facilities completed before 2016-01-01 (unless a new in-scope phase/building), sub-5 MW sites, other exclusions (record these in `list/excluded.csv` with a reason). Lodged and announced projects moved from excluded.csv to master.csv on 2026-09-28.
+- Out of scope: sub-5 MW sites (and sites where 5 MW cannot be established), other exclusions (record these in `list/excluded.csv` with a reason). Lodged and announced projects moved from excluded.csv to master.csv on 2026-09-28.
 
 Columns (candidate files use the same columns)
 | column | notes |

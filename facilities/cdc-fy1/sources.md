@@ -9,3 +9,7 @@ Sources marked "(search snippet)" were seen only in WebSearch results during the
 5. CDC Data Centres - About us (timeline). https://cdc.com/about-us/ (accessed 2026-09-27). Supports: '2012 Fyshwick site acquired', '2013 Construction of FY1 commences'
 6. CDC Investor Presentation, 26 March 2026. https://investorpa.com/announcement-pdf/20260326/273536.pdf (accessed 2026-09-27). Supports: '2015 Fyshwick - Fyshwick 1 becomes operational' (p.6)
 7. ACTmapi ArcGIS REST - ACTGOV_BLOCKS and ACTGOV_COMPLETED_DEVELOPMENT_APPLICATIONS layers (Fyshwick Section 85 Blocks 6 and 7). https://services1.arcgis.com/E5n4f1VY84i0xSjy/arcgis/rest/services/ACTGOV_BLOCKS/FeatureServer/0/query (accessed 2026-09-27). Supports: Block 6 Sec 85 = 2 Leonora St (12,564 sqm) and Block 7 Sec 85 = 11 Tom Price St, block centroid lat/lon, DA 201323908 dates
+
+## 2026-12-23
+
+8. https://cdc.com/locations/canberra/ (accessed 2026-12-23) - Fyshwick campus FY1 and FY2 45 MW operating

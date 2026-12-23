@@ -50,6 +50,19 @@ def est_range(obj, row):
             "method": obj.get("method") or row.get("mw_est_method") or row.get("mw_basis")}
 
 
+def market(state, lat, lon):
+    """Sydney / Melbourne = within 60 km of the CBD; used for the DC Byte comparison."""
+    c = {"NSW": ("Sydney", -33.87, 151.21), "VIC": ("Melbourne", -37.814, 144.963)}.get(state)
+    if not c:
+        return "Elsewhere"
+    if lat is None or lon is None:
+        return c[0]
+    import math
+    dy = (lat - c[1]) * 111.2
+    dx = (lon - c[2]) * 111.2 * math.cos(math.radians(c[1]))
+    return c[0] if math.hypot(dx, dy) <= 60 else "Elsewhere"
+
+
 def date(obj):
     if not isinstance(obj, dict):
         return None
@@ -102,6 +115,7 @@ def main():
             "lat": num(v(loc.get("lat"))),
             "lon": num(v(loc.get("lon"))),
             "geo_note": vn(loc.get("lat")),
+            "market": market(loc.get("state") or row["state"], num(v(loc.get("lat"))), num(v(loc.get("lon")))),
             "mw": num(v(d.get("mw_it"))) if d else num(row["mw_it"]),
             "mw_note": vn(d.get("mw_it")),
             # size the published workforce was planned for, where mw has since been revised

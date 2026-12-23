@@ -1,124 +1,121 @@
 {
-  "id": "airtrunk-donnybrook-road",
-  "name": "45 Donnybrook Road campus (Mickleham)",
-  "operator": "AirTrunk (reported)",
-  "status": "lodged",
-  "location": {
-    "address": {
-      "value": null,
-      "source": null,
-      "note": ""
-    },
-    "suburb": "Mickleham",
-    "state": "VIC",
-    "postcode": {
-      "value": "3064",
-      "source": null,
-      "note": "suburb postcode"
-    },
-    "lat": {
-      "value": -37.562,
-      "source": null,
-      "note": "approximate: centroid of Mickleham VIC (postcode 3064) from matthewproctor/australianpostcodes; site location not geocoded"
-    },
-    "lon": {
-      "value": 144.874,
-      "source": null,
-      "note": ""
-    }
+ "id": "airtrunk-donnybrook-road",
+ "name": "AirTrunk MEL3 Mickleham (45 Donnybrook Road)",
+ "operator": "AirTrunk (reported)",
+ "status": "lodged",
+ "location": {
+  "address": {
+   "value": null,
+   "source": null,
+   "note": ""
   },
-  "builder": {
-    "value": null,
-    "source": null,
-    "note": ""
+  "suburb": "Mickleham",
+  "state": "VIC",
+  "postcode": {
+   "value": "3064",
+   "source": null,
+   "note": "suburb postcode"
   },
-  "developer": {
-    "value": "AirTrunk (reported)",
-    "source": 1,
-    "note": ""
+  "lat": {
+   "value": -37.562,
+   "source": null,
+   "note": "approximate: centroid of Mickleham VIC (postcode 3064) from matthewproctor/australianpostcodes; site location not geocoded"
   },
-  "mw_it": {
-    "value": 379,
-    "basis": "estimate",
-    "low": 355,
-    "high": 500,
-    "method": "cost / A$13.2m per MW",
-    "source": null,
-    "note": "ESTIMATE, not a published figure. Published cost A$5000m (A$5bn+ (W.Media Jul 2026 said ~A$4bn); 7 buildings. A W.Media \"354 MW\" figure appears to be AirTrunk MEL2, not this site) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence."
+  "lon": {
+   "value": 144.874,
+   "source": null,
+   "note": ""
+  }
+ },
+ "builder": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "developer": {
+  "value": "AirTrunk (reported)",
+  "source": 1,
+  "note": ""
+ },
+ "mw_it": {
+  "value": 1000,
+  "basis": "headline",
+  "source": 5,
+  "note": "About 1 GW at full build per trade press and one tracker; AirTrunk's own federal documents give no MW, and no source says IT or total. Replaces a 379 MW estimate from cost, which was too low: 935,730 m2 GFA. Built one building at a time over about 10 years."
+ },
+ "mw_grid": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "cost_aud_m": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "planning": {
+  "authority": {
+   "value": "Minister for Planning (VIC)",
+   "source": 4,
+   "note": "Development Facilitation Program (ministerial permits register)"
   },
-  "mw_grid": {
-    "value": null,
-    "source": null,
-    "note": ""
+  "pathway": {
+   "value": "Development Facilitation Program (cl 53.22)",
+   "source": 4,
+   "note": ""
   },
-  "cost_aud_m": {
-    "value": null,
-    "source": null,
-    "note": ""
+  "reference": {
+   "value": "PA2604506",
+   "source": 1,
+   "note": ""
   },
-  "planning": {
-    "authority": {
-      "value": "Minister for Planning (VIC)",
-      "source": 4,
-      "note": "Development Facilitation Program (ministerial permits register)"
-    },
-    "pathway": {
-      "value": "Development Facilitation Program (cl 53.22)",
-      "source": 4,
-      "note": ""
-    },
-    "reference": {
-      "value": "PA2604506",
-      "source": 1,
-      "note": ""
-    },
-    "lodged": {
-      "value": null,
-      "source": null,
-      "note": ""
-    },
-    "determined": {
-      "value": null,
-      "source": null,
-      "precision": null,
-      "note": "not determined at 2026-11-18; EPBC preliminary documentation on exhibition to 18 Nov 2026"
-    },
-    "url": null
+  "lodged": {
+   "value": null,
+   "source": null,
+   "note": ""
   },
-  "jobs_construction": {
-    "value": null,
-    "source": null,
-    "note": ""
+  "determined": {
+   "value": null,
+   "source": null,
+   "precision": null,
+   "note": "not determined at 2026-11-18; EPBC preliminary documentation on exhibition to 18 Nov 2026"
   },
-  "jobs_construction_other": [],
-  "jobs_operational": {
-    "value": null,
-    "source": null,
-    "note": ""
-  },
-  "jobs_operational_other": [
-    {
-      "value": 1000,
-      "source": 4,
-      "basis": "ongoing_headcount",
-      "scope": "unstated",
-      "note": "'more than 1,000 ongoing local jobs' (AirTrunk statement via Baxtel, 9 Nov 2026); lower bound"
-    }
-  ],
-  "construction_start": {
-    "value": null,
-    "source": null,
-    "note": ""
-  },
-  "construction_end": {
-    "value": null,
-    "source": null,
-    "note": ""
-  },
-  "last_checked": "2026-11-18",
-  "open_questions": [
-    "pipeline record from discovery only; per-facility collection not yet done",
-    "EPBC referral number not found; DFP decision pending",
-    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
-  ]
+  "url": null
+ },
+ "jobs_construction": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_construction_other": [],
+ "jobs_operational": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_operational_other": [
+  {
+   "value": 1000,
+   "source": 4,
+   "basis": "ongoing_headcount",
+   "scope": "unstated",
+   "note": "'more than 1,000 ongoing local jobs' (AirTrunk statement via Baxtel, 9 Nov 2026); lower bound"
+  }
+ ],
+ "construction_start": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "construction_end": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "last_checked": "2026-12-23",
+ "open_questions": [
+  "pipeline record from discovery only; per-facility collection not yet done",
+  "EPBC referral number not found; DFP decision pending",
+  "MW: 1 GW is press/tracker reporting, not an AirTrunk figure; IT vs total not stated"
+ ]
 }

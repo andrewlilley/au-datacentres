@@ -1,10 +1,13 @@
 # Instructions for Claude sessions working on this repo
 
-This repo builds a database of Australian data centres (>= 5 MW; completed
-since 2016-01-01, under construction, or planning-approved). Read
+This repo builds a database of Australian data centres (>= 5 MW; operating,
+under construction, or planning-approved). Read
 `README.md`, `schema/list_schema.md` and `schema/facility_schema.md` first.
 
-## Phase 2b: 2016 cutoff extension (current phase)
+The 2016 completion cutoff was dropped on 2026-12-23 (owner decision): sites of
+any age count if they are >= 5 MW. Older mentions of a cutoff below are history.
+
+## Phase 2b: 2016 cutoff extension (done)
 
 On 2026-09-27 the completion cutoff moved from 2018-09-01 back to
 2016-01-01 (the 5 MW floor is unchanged). Batches 1-4 are done. One session
@@ -63,7 +66,7 @@ Method
 - Never guess. Unknown = `null`. Estimates only with an explicit `note`.
 - Where sources disagree, record the best-supported value and put the
   alternative in `note`.
-- If research shows a facility is out of scope (completed before 2016, < 5 MW, not
+- If research shows a facility is out of scope (< 5 MW, not
   approved) or is a duplicate, still write its folder, set
   `"open_questions": ["scope: ..."]`, and do not delete it from master.csv.
 - Use subagents to work several facilities in parallel (e.g. 4-6 agents,

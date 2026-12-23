@@ -1,0 +1,113 @@
+{
+ "id": "dataspace-greystanes",
+ "name": "Dataspace Western Sydney (ex Fujitsu)",
+ "operator": "Dataspace (Next Capital)",
+ "status": "operational",
+ "location": {
+  "address": {
+   "value": "Greystanes NSW 2145",
+   "source": 1,
+   "note": ""
+  },
+  "suburb": "Greystanes",
+  "state": "NSW",
+  "postcode": {
+   "value": "2145",
+   "source": null,
+   "note": "suburb postcode"
+  },
+  "lat": {
+   "value": -33.82435,
+   "source": null,
+   "note": "suburb centroid; geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)"
+  },
+  "lon": {
+   "value": 150.94751,
+   "source": null,
+   "note": "see lat note"
+  }
+ },
+ "builder": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "developer": {
+  "value": "Dataspace (Next Capital)",
+  "source": 1,
+  "note": ""
+ },
+ "mw_it": {
+  "value": 7,
+  "source": 1,
+  "note": "7 MW IT stated at the November 2026 launch. Fujitsu marketed 92 MW as an ultimate capacity.",
+  "basis": "it"
+ },
+ "mw_grid": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "cost_aud_m": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "planning": {
+  "authority": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "pathway": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "reference": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "lodged": {
+   "value": null,
+   "source": null,
+   "note": ""
+  },
+  "determined": {
+   "value": null,
+   "source": null,
+   "note": "",
+   "precision": null
+  },
+  "url": null
+ },
+ "jobs_construction": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_construction_other": [],
+ "jobs_operational": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_operational_other": [],
+ "construction_start": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "precision": null
+ },
+ "construction_end": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "precision": null
+ },
+ "last_checked": "2026-12-23",
+ "open_questions": [
+  "opening year not confirmed (believed about 2012)"
+ ]
+}

@@ -13,6 +13,7 @@
    "lat": -35.34022,
    "lon": 149.20925,
    "geo_note": "Centroid of the ACT cadastre polygon for Block 25 Section 11 Beard (ACTmapi ArcGIS REST ACTGOV_BLOCKS/FeatureServer/0, query DIVISION_NAME='BEARD' AND SECTION_NUMBER=11 AND BLOCK_NUMBER=25, outSR=4326; returnCentroid and a computed area-weighted polygon centroid agree to <1 m), 2026-09-27. Block-level point; the BE1 building occupies the northern part of the block (BE2 site is the undeveloped southern ~9,010 sqm)",
+   "market": "Elsewhere",
    "mw": 39.0,
    "mw_note": "CDC Canberra page: Beard campus (BE1) 'Total capacity 39 MW'; Infratil investor day Mar 2024 lists Canberra under construction 39 MW (= BE1, source 11). Alternatives: Stantec traffic report for BE2 DA (Mar 2026) calls BE1 'a 35 MW, two storey data centre with 10 data halls' (source 9); ABC Aug 2026 says 40 MW (source 4); Infratil 2025 cites 110 MW for Beard (whole campus incl. BE2)",
    "jobs_mw": null,
@@ -147,6 +148,7 @@
    "lat": -35.33804,
    "lon": 149.18315,
    "geo_note": "Geocoded 2026-09-27 from '11 Tom Price Street, Fyshwick ACT 2609' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('Fyshwick 2, 11, Tom Price Street, Fyshwick, Canberra, Distri') is 25m away.",
+   "market": "Elsewhere",
    "mw": 20.0,
    "mw_note": "'Fyshwick 2 data centre will have 20MW of capacity' at ground-breaking Aug 2017 (iTWire, GovTechReview, Canberra Times). Alternatives: Hindmarsh project page '21MW Capacity' (source 2); Infratil Feb 2022 investor day 26 MW (master.csv lead, not re-accessed); CDC lists Fyshwick campus FY1+FY2 at 45 MW",
    "jobs_mw": null,
@@ -272,6 +274,7 @@
    "lat": -35.39576,
    "lon": 149.16328,
    "geo_note": "Geocoded 2026-09-27 from '7 Tralee Street, Hume ACT 2620' with the ArcGIS World Geocoder (PointAddress, score 100). 5 Tralee St geocodes to the same point.",
+   "market": "Elsewhere",
    "mw": 29.0,
    "mw_note": "Infratil Feb 2022 (master.csv lead, not re-accessed; infratil.com returns 403). Hindmarsh project page gives '25MW total capacity' (source 2). CDC lists Hume Campus Two (HU4+HU5) at 51 MW operating (source 5)",
    "jobs_mw": null,
@@ -367,6 +370,7 @@
    "lat": -35.39576,
    "lon": 149.16328,
    "geo_note": "Geocoded 2026-09-27 from '7 Tralee Street, Hume ACT 2620' with the ArcGIS World Geocoder (PointAddress, score 100). Site-level point for the Tralee St campus; 5 Tralee St geocodes to the same point.",
+   "market": "Elsewhere",
    "mw": 22.0,
    "mw_note": "Infratil Feb 2022 (master.csv lead, not re-accessed; infratil.com returns 403); = Hume Campus Two 51 MW (CDC, source 11) minus HU4 29 MW",
    "jobs_mw": null,
@@ -485,6 +489,7 @@
    "lat": -35.39711,
    "lon": 149.16392,
    "geo_note": "Geocoded 2026-09-27 from '62 Sawmill Circuit, Hume ACT 2620' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "market": "Elsewhere",
    "mw": 14.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 20 MW (\"calculated demand for the Hu6 development is circa 20MVA\", Stantec infrastructure report 17 Oct 2024 (MVA taken as MW)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -584,6 +589,7 @@
    "lat": -33.80614,
    "lon": 151.1484,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 1 SIRIUS ROAD LANE COVE WEST; the service returns two address points for this address (-33.80614,151.14840 and -33.80779,151.14472); first used. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 50.0,
    "mw_note": "derived: campus >120 MW (AirTrunk June 2023 release, source 13) minus 70 MW final-two-phase expansion (separate row airtrunk-syd2-expansion); phases 1 and 2 opened early 2021 and early 2023. Not stated per phase by any source. Consent (as modified) caters for 138 MW across the site (source 14); Beyond Fire gives 'designed Electrical Capacity of 130 Megawatt' (source 12)",
    "jobs_mw": null,
@@ -756,6 +762,7 @@
    "lat": -33.80614,
    "lon": 151.1484,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 1 SIRIUS ROAD LANE COVE WEST; the service returns two address points for this address (-33.80614,151.14840 and -33.80779,151.14472); first used. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 30.0,
    "mw_note": "AirTrunk 29 Aug 2024: third phase 'adds an additional 30MW of custom-built capacity'. Topping-out release (source 4) said the expansion 'adds more than 30MW'",
    "jobs_mw": null,
@@ -868,6 +875,7 @@
    "lat": -33.80614,
    "lon": 151.1484,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 1 SIRIUS ROAD LANE COVE WEST; the service returns two address points for this address (-33.80614,151.14840 and -33.80779,151.14472); first used. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 37.0,
    "mw_note": "DERIVED: AirTrunk Dec 2025 gives SYD2 at \"158 MW+\"; minus Apollo Place (41 MW IT), initial phases (~50 MW) and phase 3 (30 MW) = ~37 MW. Previously 40 (70 MW final two phases minus phase 3). Assumes the 158 MW includes Apollo Place",
    "jobs_mw": null,
@@ -991,6 +999,7 @@
    "lat": -33.808191,
    "lon": 151.145625,
    "geo_note": "Geocoded via NSW Spatial Services Geocoded Addressing Theme (GNAF) address point for '1 APOLLO PLACE LANE COVE WEST' (returned -33.808191, 151.145625). '2 APOLLO PLACE LANE COVE WEST' returns no address point (absorbed into 1 Sirius Road). Address point, not building centroid",
+   "market": "Sydney",
    "mw": 41.0,
    "mw_note": "AR Table 2: 'Total power consumption of 45 megawatts (MW), with IT load of 41 MW'",
    "jobs_mw": null,
@@ -1146,6 +1155,7 @@
    "lat": -33.79898,
    "lon": 150.87542,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 51 HUNTINGWOOD DRIVE HUNTINGWOOD. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 330.0,
    "mw_note": "AirTrunk Dec 2025: \"SYD3 (330 MW+)\". Earlier: \"320+ MW of IT load\" (Nov 2021 release); marketing also quotes 400+ MW; consent is for 400 MW total power (mw_grid)",
    "jobs_mw": null,
@@ -1290,6 +1300,7 @@
    "lat": -33.81034,
    "lon": 150.83895,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 10 EASTERN CREEK DRIVE EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 35.2,
    "mw_note": "EIS s3.2.1: 'The data centre would deliver capacity for approximately 35.2 megawatts of IT equipment'; the same 35.2 MW is also described as 'total power demand ... when fully operational' (EIS) and 'Power Consumption 35.2 MW' (assessment report). Taylor site says 'up to 35 MW of IT load'",
    "jobs_mw": null,
@@ -1466,6 +1477,7 @@
    "lat": -33.75992,
    "lon": 150.85293,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 2 GLENDENNING ROAD GLENDENNING. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 79.2,
    "mw_note": "DC01 IT capacity per EIS: 'A total IT capacity of approximately 193.6MW (DC01 - 79.2MW, DC02 - 35.2MW and DC03 - 79.2MW)'; same split in Submissions Report.",
    "jobs_mw": null,
@@ -1682,6 +1694,7 @@
    "lat": -33.75992,
    "lon": 150.85293,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 2 GLENDENNING ROAD GLENDENNING. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 35.2,
    "mw_note": "DC02 IT capacity per EIS: 'A total IT capacity of approximately 193.6MW (DC01 - 79.2MW, DC02 - 35.2MW and DC03 - 79.2MW)'; same split in Submissions Report. SEARs-stage (2024) figure for DC02 was 44 MW (source 4)",
    "jobs_mw": null,
@@ -1899,6 +1912,7 @@
    "lat": -33.75992,
    "lon": 150.85293,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 2 GLENDENNING ROAD GLENDENNING. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 79.2,
    "mw_note": "DC03 IT capacity per EIS: 'A total IT capacity of approximately 193.6MW (DC01 - 79.2MW, DC02 - 35.2MW and DC03 - 79.2MW)'; same split in Submissions Report.",
    "jobs_mw": null,
@@ -2115,6 +2129,7 @@
    "lat": -34.02783,
    "lon": 150.76106,
    "geo_note": "Geocoded from street address via NSW Spatial Services GNAF address point for '43 TURNER ROAD GREGORY HILLS' (-34.027825, 150.761057); '61 TURNER ROAD GREGORY HILLS' is at -34.028755, 150.762693. SSD application form (source 3) gives site coordinates -34.028123, 150.762. Address point, not building centroid.",
+   "market": "Sydney",
    "mw": 53.0,
    "mw_note": "Assessment Report Table 1: 'Construction and operation of a 61.7 MW (53 MW IT Load) data centre containing 12 data halls over two-storeys'. EIS, application form and project page describe the proposal as ~53 MW 'power consumption/capacity' (sources 1-3); the SEARs request (source 12) gives 'IT MW capacity | approximately 53MW'.",
    "jobs_mw": null,
@@ -2300,6 +2315,7 @@
    "lat": -34.03063,
    "lon": 150.75997,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 52 TURNER ROAD SMEATON GRANGE. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 40.0,
    "mw_note": "portal description: 'data centre with a capacity of 40 MW'; IT vs total not specified. Baxtel/DCD also report 40 MW",
    "jobs_mw": null,
@@ -2409,6 +2425,7 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 13.0,
    "mw_note": "13 MW per CDC Oct 2019 deck; DCD Dec 2022 gives 20 MW (source 6) - may reflect later upgrade.",
    "jobs_mw": null,
@@ -2533,6 +2550,7 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 42.0,
    "mw_note": "42 MW per DCD Dec 2022 and Baxtel (source 2); CDC Oct 2019 deck reportedly 25 MW (per master.csv notes, not re-verified).",
    "jobs_mw": null,
@@ -2667,6 +2685,7 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 54.0,
    "mw_note": "54 MW per DCD Dec 2022; RenewMap lists 78 MW (per master.csv, not re-verified). CEMP (Sept 2020) describes Hindmarsh's four-building scope as '150MW capacity' (source 18). The planning documents give no per-building IT MW.",
    "jobs_mw": null,
@@ -2884,6 +2903,7 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 54.0,
    "mw_note": "ESTIMATE, not a published figure. CDC discloses EC5 + EC6 together as 108 MW IT load (ITK); split evenly. The 79 MW per building previously listed (headline, operators file) is described by ITK as nameplate/connected MVA, not IT.",
    "jobs_mw": null,
@@ -3127,6 +3147,7 @@
    "lat": -33.81826,
    "lon": 150.83863,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 54.0,
    "mw_note": "ESTIMATE, not a published figure. Same as cdc-ec5: 108 MW IT combined, split evenly; 79 MW per building is reportedly nameplate MVA.",
    "jobs_mw": null,
@@ -3370,6 +3391,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services GNAF address point for '105 HOLLINSWORTH ROAD MARSDEN PARK' (-33.722609, 150.836600). Address point for the whole campus lot, not the building centroid (same point as cdc-mp1).",
+   "market": "Sydney",
    "mw": 5.0,
    "mw_note": "Panel/DA description: 'Construction of a 5-megawatt data centre facility'; SSD EIS Table 4: 'two (2) data halls with a capacity of 5MW' (source 5); Built CEMP: 'single storey data centre building with 2 data halls a capacity of 5-megawatts' (source 6). Treated as IT capacity because the campus 504 MW IT total = 79 MW (MP1.S2) + 5 x 84 MW + 5 MW (this building); sources do not label the 5 MW explicitly as IT load. CEMP drawings also show an adjoining 'MP1.EXT 7.5MW PORTION' (not part of this DA).",
    "jobs_mw": null,
@@ -3516,6 +3538,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 105 HOLLINSWORTH ROAD MARSDEN PARK (113 Hollinsworth Rd is at -33.72446,150.83675). Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 140.0,
    "mw_note": "560MW split evenly over the four buildings under construction, MP2 to MP5 (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Jobs model uses the consent size 79MW. Numbering follows CDC's Sep 2026 site map. The 2024-25 consent documents number the buildings differently: consent MP1.S2 (79MW) is now MP2, consent MP4 becomes a two-storey administration building with a 5MW hall (Modification 1, undetermined), and consent MP2 and MP3 are inferred to be today's MP3 and MP4. Earlier consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 2 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 2' = MP2 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
    "jobs_mw": 79.0,
@@ -3832,6 +3855,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 105 HOLLINSWORTH ROAD MARSDEN PARK (113 Hollinsworth Rd is at -33.72446,150.83675). Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 140.0,
    "mw_note": "560MW split evenly over the four buildings under construction, MP2 to MP5 (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Jobs model uses the consent size 84MW. Numbering follows CDC's Sep 2026 site map. The 2024-25 consent documents number the buildings differently: consent MP1.S2 (79MW) is now MP2, consent MP4 becomes a two-storey administration building with a 5MW hall (Modification 1, undetermined), and consent MP2 and MP3 are inferred to be today's MP3 and MP4. Earlier consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 3 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 3' = MP3 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
    "jobs_mw": 84.0,
@@ -4148,6 +4172,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 105 HOLLINSWORTH ROAD MARSDEN PARK (113 Hollinsworth Rd is at -33.72446,150.83675). Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 140.0,
    "mw_note": "560MW split evenly over the four buildings under construction, MP2 to MP5 (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Jobs model uses the consent size 84MW. Numbering follows CDC's Sep 2026 site map. The 2024-25 consent documents number the buildings differently: consent MP1.S2 (79MW) is now MP2, consent MP4 becomes a two-storey administration building with a 5MW hall (Modification 1, undetermined), and consent MP2 and MP3 are inferred to be today's MP3 and MP4. Earlier consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 4 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 4' = MP4 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
    "jobs_mw": 84.0,
@@ -4464,6 +4489,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 105 HOLLINSWORTH ROAD MARSDEN PARK (113 Hollinsworth Rd is at -33.72446,150.83675). Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 140.0,
    "mw_note": "560MW split evenly over the four buildings under construction, MP2 to MP5 (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Jobs model uses the consent size 84MW. Numbering follows CDC's Sep 2026 site map. The 2024-25 consent documents number the buildings differently: consent MP1.S2 (79MW) is now MP2, consent MP4 becomes a two-storey administration building with a 5MW hall (Modification 1, undetermined), and consent MP2 and MP3 are inferred to be today's MP3 and MP4. Earlier consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 5 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 5' = MP5 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
    "jobs_mw": 84.0,
@@ -4780,6 +4806,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 105 HOLLINSWORTH ROAD MARSDEN PARK (113 Hollinsworth Rd is at -33.72446,150.83675). Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 84.0,
    "mw_note": "EIS Figure 16 GFA table lists 'Development 6 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 6' = MP6 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
    "jobs_mw": null,
@@ -5074,6 +5101,7 @@
    "lat": -33.80506,
    "lon": 150.88637,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 90 PETER BROCK DRIVE EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 63.0,
    "mw_note": "ESD Energy & GHG report (Mod 2, App J, SSD-21342738-Mod-2): \"a revised data centre design of 63MW IT capacity\"; halls 4x4.5 + 4x9 + 2x4.5 MW. Approved original design was 32 MW IT. Planning documents call the building SYD02 (90 Peter Brock Dr); staging 9 MW Q3 2027 + 54 MW Q4 2027",
    "jobs_mw": null,
@@ -5245,6 +5273,7 @@
    "lat": -33.87558,
    "lon": 151.1977,
    "geo_note": "Geocoded from street address via NSW Spatial Services address point for 390-422 HARRIS STREET ULTIMO (273 Pyrmont St is at -33.87536,151.19802). Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
    "mw": 45.5,
    "mw_note": "EIS: 'Increase in the total power consumption capacity from 42.5MW to 88 MW (45.5MW increase)' and 'will operate as an 88MW (IT load) data centre'. The consent/portal description says 'increase in power consumption of 47.5 megawatts (MW)' (source 11); DCD/master.csv give +47.5 MW (West +24.5, East +23). Site total after expansion 88 MW IT. DGT (15 Oct 2026, source 15) calls it the 'SYD1 52MW capacity expansion' and says SYD1 is '100% contracted across 88MW of total capacity' (71MW contract with a global technology firm)",
    "jobs_mw": null,
@@ -5397,6 +5426,7 @@
    "lat": -33.81714,
    "lon": 150.79547,
    "geo_note": "geocoded: OSM building 'Digital Erskine Park 2, 13-23 Templar Road'",
+   "market": "Sydney",
    "mw": 17.4,
    "mw_note": "17.4 MW critical IT power per Nov 2018 opening release. Alternatives: 19 MW (datacentermap/baxtel), 14 MW (A W Edwards).",
    "jobs_mw": null,
@@ -5487,6 +5517,7 @@
    "lat": -33.82337,
    "lon": 151.03347,
    "geo_note": "geocoded: NSW address point for 8 Grand Avenue Rosehill (the western part of the shared SY9/SY10 site, where SY10 is proposed)",
+   "market": "Sydney",
    "mw": 31.2,
    "mw_note": "EIS: '31.2MW (IT Load) data centre facility'; assessment report: 'operational capacity of 31.2 MW'. Equinix Jun 2022 release said 'more than 28 MW' power capacity (source 1).",
    "jobs_mw": null,
@@ -5599,6 +5630,7 @@
    "lat": -33.91825,
    "lon": 151.1894,
    "geo_note": "geocoded: address point for 200 Bourke Road (marketed address); DA address 506 Gardeners Rd point is -33.91948,151.18993, ~140 m away",
+   "market": "Sydney",
    "mw": 54.0,
    "mw_note": "Stated as 'designed electrical capacity 54 MW' at full build (9,220-9,225 cabinets) - may be total electrical rather than IT load",
    "jobs_mw": null,
@@ -5702,6 +5734,7 @@
    "lat": -33.82358,
    "lon": 151.0349,
    "geo_note": "geocoded: NSW address point for 8A Grand Avenue (eastern part of the 8 Grand Ave site; SY10 occupies the western part). Previous value -33.82198,151.03614 was the 10 Grand Avenue address point, which is now a separate property.",
+   "market": "Sydney",
    "mw": 28.0,
    "mw_note": "'More than 28 MW' power capacity at full build; >14 MW at opening (Jun 2022). Equinix states 'power capacity' - may not be strictly IT load. datacenters.com lists 24 MW.",
    "jobs_mw": null,
@@ -5818,6 +5851,7 @@
    "lat": -33.78159,
    "lon": 151.1311,
    "geo_note": "geocoded: address point for 4 Talavera Road (site is 4-10)",
+   "market": "Sydney",
    "mw": 94.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 135 MW (\"Total power consumption of up to 135 megawatts\", Assessment Report) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -5948,6 +5982,7 @@
    "lat": -33.81833,
    "lon": 151.18628,
    "geo_note": "geocoded: address point for 2 Lanceley Place (site also includes 4-8 Lanceley Pl and 14 Campbell St)",
+   "market": "Sydney",
    "mw": 61.0,
    "mw_note": "61MW IT across five 12.2MW data halls (Goodman, Mar 2026). The SSD Assessment Report Table 1 lists 'IT Power consumption 80 MW' for the original consent - that figure is the feeder/total capacity (80MVA) and the modified consent (MOD 2) increased feeder capacity to 90MVA",
    "jobs_mw": null,
@@ -6099,6 +6134,7 @@
    "lat": -33.92087,
    "lon": 151.18368,
    "geo_note": "geocoded: address point for 10-22 Kent Road (site also includes 2 Kent Rd and 685 Gardeners Rd)",
+   "market": "Sydney",
    "mw": 85.0,
    "mw_note": "Assessment Report Table 1: 'Total power consumption of 120 megawatts (MW), with IT load of up to 85 MW' (amended scheme)",
    "jobs_mw": null,
@@ -6218,6 +6254,7 @@
    "lat": -33.73253,
    "lon": 150.96802,
    "geo_note": "geocoded: address point for 3 Brookhollow Avenue",
+   "market": "Sydney",
    "mw": 96.0,
    "mw_note": "EIS: 'has an IT load of 96 megawatts (MW)'; three x four-storey buildings (B, C, D). Whole campus ~110MW with 14.9MW Stage 1",
    "jobs_mw": null,
@@ -6349,6 +6386,7 @@
    "lat": -33.73253,
    "lon": 150.96802,
    "geo_note": "geocoded: address point for 3 Brookhollow Avenue",
+   "market": "Sydney",
    "mw": 14.9,
    "mw_note": "'Alterations and additions to the existing 4MW data centre to provide for a 14.9MW data centre' (SSD-81928961 EIS Table 3, summarising 1382/2025/JP); operator/press round to 15MW; datacentermap lists 10.9MW phase",
    "jobs_mw": null,
@@ -6470,6 +6508,7 @@
    "lat": -33.78084,
    "lon": 151.12728,
    "geo_note": "geocoded: address point for 17-23 Talavera Road (campus-level; not building-specific)",
+   "market": "Sydney",
    "mw": 12.0,
    "mw_note": "current 12MW IT per operator IC3 East page (fetched 2026-09-27); Phase 1 delivered 11MW IT",
    "jobs_mw": null,
@@ -6569,6 +6608,7 @@
    "lat": -33.78084,
    "lon": 151.12728,
    "geo_note": "geocoded: address point for 17-23 Talavera Road (campus-level; not building-specific)",
+   "market": "Sydney",
    "mw": 55.0,
    "mw_note": "AFR 15 Dec 2026: IC3 has 55MW after an additional 10MW was added; contracted in full to Anthropic (sole tenant, 15-year initial term), delivered in three phases. Earlier: 47MW IT (operator marketing 2025-26, source 4/11); 32MW IT (2021-2024). Article says Macquarie Park total rose 65 -> 73MW (IC1 6 + IC2 12 + IC3 55), which implies +8MW not +10MW; phase split not stated",
    "jobs_mw": null,
@@ -6743,6 +6783,7 @@
    "lat": -33.83591,
    "lon": 150.77442,
    "geo_note": "centroid of Lot 2 DP 1293204 (NSW cadastre), the lot containing the 769 Mamre Rd address point on the west side of Mamre Rd; matches Assessment Report (The Yards fronts Mamre Rd on its east and adjoins South Creek to the west; site = southernmost Lot 2). The 706-752 Mamre Rd address point (-33.83458,150.78671) falls in Lot 10 DP 1280592 on the east side and was rejected. Campus-level, not building-specific",
+   "market": "Sydney",
    "mw": 96.0,
    "mw_note": "Arup Services Infrastructure Assessment (EIS App 22, SSD-10101987): \"three data centres for a total of (3 x 48MW) 144MW capacity\"; Table 5 \"IT Load 144 MW; Total Load 187 MW; PUE 1.3\". EIS places SYD05 and SYD06 in the northern-most building (this row), so 2 x 48 MW IT. 2021 design figures. Replaces the 190 MW campus \"operational capacity\" reading",
    "jobs_mw": null,
@@ -6871,6 +6912,7 @@
    "lat": -33.83591,
    "lon": 150.77442,
    "geo_note": "centroid of Lot 2 DP 1293204 (NSW cadastre), the lot containing the 769 Mamre Rd address point on the west side of Mamre Rd; matches Assessment Report (The Yards fronts Mamre Rd on its east and adjoins South Creek to the west; site = southernmost Lot 2). The 706-752 Mamre Rd address point (-33.83458,150.78671) falls in Lot 10 DP 1280592 on the east side and was rejected. Campus-level, not building-specific",
+   "market": "Sydney",
    "mw": 48.0,
    "mw_note": "Same Arup assessment: Building 2 is SYD07, the third 48 MW IT data centre (\"future build\"). Previous 96 MW headline (operators file) appears misattributed: the planning documents put 96 MW in Building 1. 2021 design figures; SYD07 may since have been redesigned",
    "jobs_mw": null,
@@ -6999,6 +7041,7 @@
    "lat": -33.77896,
    "lon": 150.94826,
    "geo_note": "geocoded: address point for 57 Station Road (site-level; not building-specific)",
+   "market": "Sydney",
    "mw": 1.2,
    "mw_note": "EIS: 'approved data centre has a data storage capacity of 1.2MW' / 'small scale 1.2MW data centre comprising 630sqm of GFA' (Table 7 lists 1.2MW as power consumption). Below the 5MW threshold",
    "jobs_mw": null,
@@ -7122,6 +7165,7 @@
    "lat": -33.77896,
    "lon": 150.94826,
    "geo_note": "geocoded: address point for 57 Station Road (site-level; not building-specific)",
+   "market": "Sydney",
    "mw": 19.2,
    "mw_note": "CTMP: 'data-storage capacity of 19.2 megawatts'; EIS (source 8) describes the same 19.2MW as 'Total power consumption capacity up to 19.2 MW', so it may be total load rather than IT",
    "jobs_mw": null,
@@ -7260,6 +7304,7 @@
    "lat": -33.78635,
    "lon": 151.12521,
    "geo_note": "geocoded: address point for 6 Giffnock Avenue",
+   "market": "Sydney",
    "mw": 30.0,
    "mw_note": "",
    "jobs_mw": null,
@@ -7381,6 +7426,7 @@
    "lat": -33.81913,
    "lon": 151.18448,
    "geo_note": "geocoded: address point for 2 Broadcast Way",
+   "market": "Sydney",
    "mw": 80.0,
    "mw_note": "ultimate capacity; fit-out phased (about 60 MW built at 1H26 per master.csv notes)",
    "jobs_mw": null,
@@ -7510,6 +7556,7 @@
    "lat": -33.82917,
    "lon": 150.82692,
    "geo_note": "geocoded: address point for 16 Johnston Crescent (large lot; campus-level)",
+   "market": "Sydney",
    "mw": 250.0,
    "mw_note": "portal project description: 'six data centre buildings ... operational capacity of 250 MW'. The Assessment Report (source 8) describes the approved amended development as 'power consumption of 294 MW' (original EIS 232 MW); NEXTDC now markets S4 at 365 MW IT (source 11), which appears to include the separate Phase 2 SSD-108864209 (134.4 MW max power consumption, source 12). Multiplex says 350 MW; the 2021 ASX release targeted 300 MW",
    "jobs_mw": null,
@@ -7684,6 +7731,7 @@
    "lat": -33.81944,
    "lon": 151.18602,
    "geo_note": "geocoded: address point for 3 Broadcast Way",
+   "market": "Sydney",
    "mw": 2.7,
    "mw_note": "2.7MW built at 30 Jun 2026. Kept although under 5MW: phase of a 13.5MW building. Row split 2026-12-23; before the split: ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress",
    "jobs_mw": null,
@@ -7802,6 +7850,7 @@
    "lat": -33.81944,
    "lon": 151.18602,
    "geo_note": "geocoded: address point for 3 Broadcast Way",
+   "market": "Sydney",
    "mw": 10.8,
    "mw_note": "13.5MW planned minus 2.7MW built; all 10.8MW in progress at 30 Jun 2026",
    "jobs_mw": null,
@@ -7906,6 +7955,7 @@
    "lat": -33.77947,
    "lon": 151.12538,
    "geo_note": "geocoded: address point for 11 Khartoum Road (site is 11-17 Khartoum Rd and 33-39 Talavera Rd)",
+   "market": "Sydney",
    "mw": 32.0,
    "mw_note": "AECOM GHG report (EIS App M, SSD-10467): at full load \"311,315 MWh per annum, of which 280,320 MWh is attributed to IT equipment\"; 280,320 MWh / 8,760 h = 32.0 MW IT. Matches the 32 MW cooling load capacity (AECOM noise report)",
    "jobs_mw": null,
@@ -8065,6 +8115,7 @@
    "lat": -33.78154,
    "lon": 151.12468,
    "geo_note": "geocoded: address point for 1 Khartoum Road (site is 1-5)",
+   "market": "Sydney",
    "mw": 51.4,
    "mw_note": "Assessment Report Table 1: 'Maximum power capacity 76.4 MW (51.4 MW IT Load)'; EIS: '76.4 MVA (total power), 51.4 MW (IT Load)'. Re-verified 2026-12-15 from the Assessment Report PDF (Table 1: \"Maximum power capacity 76.4 MW (51.4 MW IT Load)\"; development summary \"a 76.4 MW data centre containing 24 data halls over six-storeys\") and the EIS (\"76.4 MVA (total power), 51.4 MW (IT Load)\")",
    "jobs_mw": null,
@@ -8205,6 +8256,7 @@
    "lat": -33.83794,
    "lon": 150.90728,
    "geo_note": "geocoded: NSW address point for 3 Davis Road Wetherill Park (previous value -33.83821,150.91044 was the 2 Davis Road point)",
+   "market": "Sydney",
    "mw": 132.0,
    "mw_note": "EIS: two buildings each 'power consumption of 80 megawatts (MW) (each with approximately 66MW IT load)' plus tape storage building 0.85 MW (~430 kW IT). Lendlease describes a 60 MW first building with provision for a second.",
    "jobs_mw": null,
@@ -8329,6 +8381,7 @@
    "lat": null,
    "lon": null,
    "geo_note": "not geocoded: street address unknown (candidate 42 Sargents Rd address point -33.78572,150.8178, source 7, not linked to this project by any source; candidate site only (see open_questions))",
+   "market": "Sydney",
    "mw": 62.0,
    "mw_note": "",
    "jobs_mw": null,
@@ -8424,6 +8477,7 @@
    "lat": -12.45675,
    "lon": 130.84357,
    "geo_note": "Geocoded 2026-09-27 from '2 Harvey Street, Darwin City NT 0800' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('NEXTDC Darwin D1, 2, Harvey Street, One Mile Dam, Darwin Cit') is 67m away.",
+   "market": "Elsewhere",
    "mw": 7.0,
    "mw_note": "target capacity 7 MW (opening release; facility page says 7+ MW design, source 3). Groundbreaking release and Kapitol page said 8 MW (sources 1,7). Facility page shows 1MW+ built.",
    "jobs_mw": null,
@@ -8558,6 +8612,7 @@
    "lat": -12.4568,
    "lon": 130.84357,
    "geo_note": "Geocoded 2026-09-27 from '2 Ryko Court, Darwin City NT 0800' with the ArcGIS World Geocoder (PointAddress, score 100). Point is 2 Ryko Court, which sits beside D1 (2 Harvey St), about 10 m from D1's geocode.",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "NEXTDC: 'will add a further 6 MW of capacity'; results presentations: ~6MW+ planned, ~1.5MW initial (sources 6,7)",
    "jobs_mw": null,
@@ -8663,6 +8718,7 @@
    "lat": -27.45372,
    "lon": 153.03302,
    "geo_note": "Geocoded 2026-09-27 from '454 St Pauls Terrace, Fortitude Valley QLD 4006' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('454, Saint Pauls Terrace, Fortitude Valley, Brisbane, Queens') is 18m away. Point for 454 St Pauls Tce (existing B2); the DA site also takes in Misterton/Constance St lots.",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "increment: B2 total power planned 12 MW with 6 MW built (FY26 results, source 8); Multiplex also says 6 MW to 12 MW (source 1). Only 2 MW of Stage 2 currently under construction.",
    "jobs_mw": null,
@@ -8767,6 +8823,7 @@
    "lat": -26.66002,
    "lon": 153.09247,
    "geo_note": "Geocoded 2026-09-27 from '10 South Sea Islander Way, Maroochydore QLD 4558' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "NEXTDC facility page 6MW; results presentations: ~6MW planned, ~1MW initial (sources 6,7)",
    "jobs_mw": null,
@@ -8872,6 +8929,7 @@
    "lat": -27.53614,
    "lon": 151.84269,
    "geo_note": "Taken 2026-09-27 from the map pin (data-lat/data-lng) on Pulse DC's own contact page (-27.5361436, 151.8426896). Cross-check: ArcGIS World Geocoder 'Pipe Street, Wellcamp QLD 4350' returns the street (StreetName match, score 100) at -27.53621, 151.84258 (~12 m away); QLD cadastre Lot 1 SP353522 centroid -27.53747, 151.84100 (~220 m) and Lot 3 SP329715 -27.53762, 151.84378 (~190 m). Approximate to ~200 m.",
+   "market": "Elsewhere",
    "mw": 2.5,
    "mw_note": "2.5MW IT in the first building (FKG; ECD Online Apr 2018). Kept although under 5MW: first stage of a 7.5MW design. Row split 2026-12-23; before the split: Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW.",
    "jobs_mw": null,
@@ -8967,6 +9025,7 @@
    "lat": -27.53614,
    "lon": 151.84269,
    "geo_note": "Taken 2026-09-27 from the map pin (data-lat/data-lng) on Pulse DC's own contact page (-27.5361436, 151.8426896). Cross-check: ArcGIS World Geocoder 'Pipe Street, Wellcamp QLD 4350' returns the street (StreetName match, score 100) at -27.53621, 151.84258 (~12 m away); QLD cadastre Lot 1 SP353522 centroid -27.53747, 151.84100 (~220 m) and Lot 3 SP329715 -27.53762, 151.84378 (~190 m). Approximate to ~200 m.",
+   "market": "Elsewhere",
    "mw": 5.0,
    "mw_note": "7.5MW design minus 2.5MW first stage",
    "jobs_mw": null,
@@ -9063,6 +9122,7 @@
    "lat": -34.9257,
    "lon": 138.60786,
    "geo_note": "Geocoded 2026-09-27 from '125 Frome Street, Adelaide SA 5000' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('NextDC A1, 125, Frome Street, Adelaide, South Australia, 500') is 1m away.",
+   "market": "Elsewhere",
    "mw": 5.0,
    "mw_note": "tech specs: 'Total power planned 5MW', 'IT load target capacity of 5 MW'. Announced in Feb 2022 as up to 10 MW (source 6). FY26 results (source 9): 'Additional 2MW in progress to support AI deployment'; datacentermap now lists 6 MW.",
    "jobs_mw": null,
@@ -9177,6 +9237,7 @@
    "lat": -41.15611,
    "lon": 146.92628,
    "geo_note": "Centroid of OpenStreetMap way 1529513865 (12.4 ha polygon tagged landuse=industrial, industrial=data_centre, operator=Firmus), computed 2026-09-27. Cross-check: that polygon lies inside the westernmost part (265 ha) of title CT 152001/1 queried from the TAS LIST CadastreParcels ArcGIS REST service (source 10), next to the old pulp-mill stormwater ponds and the end of Pulp Mill Access Road. This places the point on the development platform named in the council report; it is not a surveyed building position (accuracy about +/-200 m).",
+   "market": "Elsewhere",
    "mw": 201.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 288 MW (\"maximum demand of 288MW\", Firmus FAQ) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -9335,6 +9396,7 @@
    "lat": -41.44088,
    "lon": 147.17577,
    "geo_note": "Geocoded 2026-09-27 from '23 Killafaddy Road, St Leonards TAS 7250' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('Firmus LST01, 23, Killafaddy Road, Killafaddy, St Leonards, ') is 65m away.",
+   "market": "Elsewhere",
    "mw": 90.0,
    "mw_note": "w.media (read in full): 'Stage 1 ... will deliver a combined 90MW of AI infrastructure ... beginning with 44MW in Stage 1a and expanding to 90MW in Stage 1b. A further 300MW is planned in a future second stage, subject to approvals.' The source does not say whether this is IT or grid MW. The council agenda gives no MW figure.",
    "jobs_mw": null,
@@ -9478,6 +9540,7 @@
    "lat": -37.80074,
    "lon": 144.77263,
    "geo_note": "geocoded: centroid of OSM site polygon \"AirTrunk MEL 1\" (176 Swann Dr); campus-level point, not building 1 specifically",
+   "market": "Melbourne",
    "mw": 85.0,
    "mw_note": "DERIVED: AirTrunk Aug 2024 said the >100 MW expansion (Building 2) takes MEL1 to 185 MW, so phases 1-3 are ~85 MW; consistent with FDC \"more than 84MW\". Replaces the 25 MW aggregator figure (datacentermap), which appears to be an early phase only",
    "jobs_mw": null,
@@ -9615,6 +9678,7 @@
    "lat": -37.80074,
    "lon": 144.77263,
    "geo_note": "geocoded: centroid of OSM site polygon \"AirTrunk MEL 1\" (176 Swann Dr); campus-level point, not building 2 specifically",
+   "market": "Melbourne",
    "mw": 105.0,
    "mw_note": "aggregator figure (datacentermap, not re-fetchable: HTTP 429); AirTrunk says 'over 100MW of new IT load' (source 1, verified); campus total 185MW (Aug 2024). AirTrunk's Dec 2025 MEL2 release quotes MEL1 at 276MW+ (source 7)",
    "jobs_mw": null,
@@ -9726,6 +9790,7 @@
    "lat": -37.80074,
    "lon": 144.77263,
    "geo_note": "geocoded: centroid of OSM site polygon \"AirTrunk MEL 1\" (176 Swann Dr); campus-level point, not building 2 specifically",
+   "market": "Melbourne",
    "mw": 86.0,
    "mw_note": "DERIVED: AirTrunk Dec 2025 \"MEL1 (276 MW+)\" minus Building 1 (~85 MW, derived) and Building 2 (105 MW) = ~86 MW",
    "jobs_mw": null,
@@ -9798,6 +9863,7 @@
    "lat": -37.70681,
    "lon": 144.86181,
    "geo_note": "geocoded: Nominatim building match for 85 Sharps Road, Tullamarine (permit address); site spans 85-95 Sharps Rd",
+   "market": "Melbourne",
    "mw": 354.0,
    "mw_note": "AirTrunk: 'Over 354MW capacity' (source 1, verified) / 'total capacity of 354+MW' (source 10); not explicitly stated as IT load",
    "jobs_mw": null,
@@ -9927,6 +9993,7 @@
    "lat": -37.83881,
    "lon": 144.75604,
    "geo_note": "geocoded: Nominatim address point for 22 Delivery Drive, Truganina",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "not published",
    "jobs_mw": null,
@@ -10006,6 +10073,7 @@
    "lat": -37.81667,
    "lon": 144.84641,
    "geo_note": "geocoded: OSM address point 598B Geelong Road, Brooklyn (no OSM point for 594); approximate campus location. PeeringDB gives -37.818303, 144.842294 for BK1 (~400 m WSW) - not adopted, precision unclear",
+   "market": "Melbourne",
    "mw": 34.0,
    "mw_note": "Infratil investor day 1 Sep 2025 names 'BK1 (34MW)', equal to the whole Melbourne operating figure while only BK1 was running. Oct 2022 deck planned 30MW. Built basis: includes redundancy and power losses. On CDC's leasable (ICT) basis BK1 + BK2 = 130MW (30 Sep 2026, rounded to 10MW), split not published. Replaces 155: RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building",
    "jobs_mw": null,
@@ -10119,6 +10187,7 @@
    "lat": -37.81667,
    "lon": 144.84641,
    "geo_note": "geocoded: OSM address point 598B Geelong Road, Brooklyn (sources give 594 or 598; no OSM point for 594); approximate campus location",
+   "market": "Melbourne",
    "mw": 121.0,
    "mw_note": "155MW under construction in Melbourne in Mar 2024 when BK1 and BK2 were the only builds, minus BK1 34MW. Same 121MW reported as Melbourne development after BK1 opened (DCD May 2026, dated figures). Built basis: includes redundancy and power losses. On CDC's leasable (ICT) basis BK1 + BK2 = 130MW (30 Sep 2026, rounded to 10MW), split not published. Replaces 200: RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build",
    "jobs_mw": null,
@@ -10241,6 +10310,7 @@
    "lat": -37.81667,
    "lon": 144.84641,
    "geo_note": "campus point copied from cdc-brooklyn-bk2; not building-specific",
+   "market": "Melbourne",
    "mw": 195.0,
    "mw_note": "CDC's 'over 350 MW' for the finished Brooklyn campus minus BK1 34MW and BK2 121MW. No BK3 figure is published. Built basis",
    "jobs_mw": null,
@@ -10337,6 +10407,7 @@
    "lat": -37.84152,
    "lon": 144.7754,
    "geo_note": "geocoded: centroid of OSM construction polygon \"CDC Laverton\" (20-38 Leakes Rd); campus-level point",
+   "market": "Melbourne",
    "mw": 150.0,
    "mw_note": "CDC: '150 megawatt data campus' (first phase, campus-level); RenewMap 'Laverton Campus One' 150MW under construction (src 9); CDC site says campus >400MW overall. Laverton total under construction is 230MW leasable at 30 Sep 2026 (source 11); remainder in cdc-laverton-lv2",
    "jobs_mw": null,
@@ -10462,6 +10533,7 @@
    "lat": -37.84152,
    "lon": 144.7754,
    "geo_note": "geocoded: centroid of OSM construction polygon \"CDC Laverton\" (20-38 Leakes Rd); campus-level point",
+   "market": "Melbourne",
    "mw": 80.0,
    "mw_note": "230MW leasable (ICT) under construction in all of VIC at 30 Sep 2026, with Laverton the only active VIC site, minus LA1 150MW. The 230MW total is published; the split between buildings is inferred. Campus is over 400MW when complete, so further capacity has not started. Replaces 300: RenewMap 'CDC Laverton Campus Two' 300MW, status Construction (src 6, verified); ITK 'Campus Two' 300MW (src 1) and notes Campus One/Two are phasing of one master plan, not separate sites; CDC says Laverton >400MW overall; not confirmed by CDC per building",
    "jobs_mw": null,
@@ -10579,6 +10651,7 @@
    "lat": -37.65091,
    "lon": 145.08236,
    "geo_note": "geocoded: OSM address point 765 Plenty Road, South Morang; site also includes 525-535 McDonalds Rd",
+   "market": "Melbourne",
    "mw": 120.0,
    "mw_note": "'up to 120MW'",
    "jobs_mw": null,
@@ -10705,6 +10778,7 @@
    "lat": -37.82219,
    "lon": 144.91544,
    "geo_note": "geocoded: centroid of OSM building \"Equinix ME2\" (OSM address 522-578 Lorimer St vs 552-578 in sources)",
+   "market": "Melbourne",
    "mw": 10.8,
    "mw_note": "ESTIMATE, not a published figure. Equinix: ~3,000 cabinets at full build (after phase 3), minimum 4 kVA per cabinet = 12 MVA IT; x0.9 power factor = 10.8 MW. Low end is the aggregator figure \"Total power 3000 kW\" (inflect), probably phase 1 only.",
    "jobs_mw": null,
@@ -10829,6 +10903,7 @@
    "lat": -37.56478,
    "lon": 144.95114,
    "geo_note": "geocoded: Nominatim address point 80B Kinloch Court, Craigieburn (nearest match to 80 Kinloch Ct)",
+   "market": "Melbourne",
    "mw": 38.0,
    "mw_note": "ESTIMATE, not a published figure. Published GFA 20,359 m2 (two data centre buildings 8,449 + 11,910 m2 (delegate report); shared 8,000 m2 substation) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence.",
    "jobs_mw": null,
@@ -10877,9 +10952,10 @@
     "Feb 2026 Craigieburn data centre site sale (~$40m, Green Street) may relate to this site",
     "MW, cost, jobs not found",
     "construction status unknown",
-    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears"
+    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears",
+    "directories give 200 MW for the campus; the permit covers two buildings of 20,359 m2, so the 38 MW estimate is kept until Goodman publishes a figure"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -10915,6 +10991,16 @@
      "n": 7,
      "url": "https://maribyrnongriver.org.au/wp-content/uploads/2025/09/MRWA-Data-Centre-Position-Statement-2-Sep.pdf",
      "desc": "Maribyrnong River Waterkeepers Alliance: Data Centre Position Statement (Sep 2025) — accessed 2026-09-27 — supports: refers to 'Amazon Planning Permit No. PA2403014' (conflicting developer attribution)"
+    },
+    {
+     "n": 8,
+     "url": "https://datacentremoratorium.net/index.php/Resources:Goodman_Melbourne_North_Data_Center_Campus",
+     "desc": "(accessed 2026-12-23) - lists 200 MW, 142,000 m2, A$1.2bn"
+    },
+    {
+     "n": 9,
+     "url": "https://dcpulse.com/project/goodman-melbourne-north-data-center-campus-australia",
+     "desc": "(accessed 2026-12-23) - approximately 200 MW on 14.2 ha; same site calls it utility power elsewhere"
     }
    ]
   },
@@ -10930,6 +11016,7 @@
    "lat": -37.82254,
    "lon": 144.85884,
    "geo_note": "geocoded: centroid of OSM building \"Microsoft MEL04\", 20-28 Cawley Rd",
+   "market": "Melbourne",
    "mw": 11.4,
    "mw_note": "ESTIMATE, not a published figure. Published cost A$150m (\"$150 million\" at lodgement (Urban Developer, 22 Mar 2022); ~5,000 m2 data and plant area) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
    "jobs_mw": null,
@@ -11028,6 +11115,7 @@
    "lat": -37.82134,
    "lon": 144.85743,
    "geo_note": "geocoded: centroid of OSM building \"Microsoft MEL05\" (addr 385-397 Francis Street, Brooklyn 3012)",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "Microsoft does not publish MW per building",
    "jobs_mw": null,
@@ -11132,6 +11220,7 @@
    "lat": -37.68555,
    "lon": 144.87492,
    "geo_note": "geocoded: centroid of OSM building \"Microsoft MEL07\", 70-90 Garden Dr",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "Microsoft does not publish MW per building",
    "jobs_mw": null,
@@ -11230,6 +11319,7 @@
    "lat": -37.80932,
    "lon": 144.72247,
    "geo_note": "geocoded: centroid of OSM building named \"Microsoft MEL11\" at 283 Woods Rd",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "Microsoft does not publish MW per building",
    "jobs_mw": null,
@@ -11321,6 +11411,7 @@
    "lat": -37.80478,
    "lon": 144.86562,
    "geo_note": "geocoded: centroid of OSM building \"NEXTDC M3 Melbourne Data Centre\" (building=data_center)",
+   "market": "Melbourne",
    "mw": 60.0,
    "mw_note": "60MW built at 30 Jun 2026 (NEXTDC 'built' = design power of fitted-out halls). Row split 2026-12-23; before the split: current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)",
    "jobs_mw": null,
@@ -11463,6 +11554,7 @@
    "lat": -37.80478,
    "lon": 144.86562,
    "geo_note": "geocoded: centroid of OSM building \"NEXTDC M3 Melbourne Data Centre\" (building=data_center)",
+   "market": "Melbourne",
    "mw": 165.0,
    "mw_note": "165MW in progress at 30 Jun 2026 = 225MW planned minus 60MW built. May include stages 6-7 (nextdc-m3-paramount-road, still awaiting a permit)",
    "jobs_mw": null,
@@ -11612,6 +11704,7 @@
    "lat": -37.82816,
    "lon": 144.91019,
    "geo_note": "geocoded: Photon/OSM feature \"127-169 Todd Road\", Port Melbourne; site-level point",
+   "market": "Melbourne",
    "mw": 162.0,
    "mw_note": "162MW per NEXTDC approval release (19 Jan 2026) and Urban Developer; NEXTDC's June 2025 release, current M4 site page (150MW IT, 26,400 m2 technical space, 'In Planning'), Architectus and Mingtiandi say 150MW",
    "jobs_mw": null,
@@ -11763,6 +11856,7 @@
    "lat": -37.8013,
    "lon": 144.8698,
    "geo_note": "geocoded: centroid of OSM building \"Goldsborough Mort Wool Store\", 63 Sunshine Rd - inside the development site, but Woolpert/Greenbox say the new data centre is 'sited adjacent to' the heritage woolstore, so the DC building itself is likely slightly south/west of this point; kept as site-level point",
+   "market": "Melbourne",
    "mw": 61.0,
    "mw_note": "ESTIMATE, not a published figure. Published cost A$800m (\"development cost of $800 million\" (Urban Developer 24 Jan 2025); ~32 backup generators, 3+ data halls over 4 storeys) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
    "jobs_mw": null,
@@ -11867,6 +11961,7 @@
    "lat": -37.77746,
    "lon": 144.68009,
    "geo_note": "geocoded: OSM building tagged 1 Oroya Drive, Truganina; a second OSM address point for 1 Oroya Dr lies ~500 m west (-37.77582,144.67473); approximate",
+   "market": "Melbourne",
    "mw": 80.0,
    "mw_note": "realestatesource (23 Sep 2026): 'With an 80-megawatt capacity, it will contain 43,357 square metres'; PGIM (Laughlin): 'the initial 80 megawatts that we have planned', more subject to power",
    "jobs_mw": null,
@@ -11971,6 +12066,7 @@
    "lat": -37.81993,
    "lon": 144.74764,
    "geo_note": "geocoded: centroid of OSM building \"Stack Infrastructure MEL01A\", 399 Palmers Rd",
+   "market": "Melbourne",
    "mw": 36.0,
    "mw_note": "STACK MEL01 page: MEL01A 36MW, North building, 9 data halls across 3 floors; confirmed by Hickory project page (source 3)",
    "jobs_mw": null,
@@ -12100,6 +12196,7 @@
    "lat": -37.82048,
    "lon": 144.7476,
    "geo_note": "geocoded: centroid of OSM building \"Stack Infrastructure MEL01B\", 399 Palmers Rd",
+   "market": "Melbourne",
    "mw": 36.0,
    "mw_note": "STACK MEL01 page: MEL01B 36MW, South building, 12 data halls across 3 levels, onsite substation with diverse feeders; Hickory pages (sources 4,5): 36MW critical capacity, three-level, air-cooled",
    "jobs_mw": null,
@@ -12214,6 +12311,7 @@
    "lat": -37.82131,
    "lon": 144.74743,
    "geo_note": "geocoded: centroid of OSM building \"Stack Infrastructure MEL01C\", 369 Palmers Rd",
+   "market": "Melbourne",
    "mw": 54.0,
    "mw_note": "STACK MEL01 page: MEL01C and MEL01D 54MW each (campus 180MW with A and B)",
    "jobs_mw": null,
@@ -12313,6 +12411,7 @@
    "lat": -37.82175,
    "lon": 144.74738,
    "geo_note": "geocoded: centroid of OSM building \"Stack Infrastructure MEL01D\", 369 Palmers Rd",
+   "market": "Melbourne",
    "mw": 54.0,
    "mw_note": "STACK MEL01 page: MEL01C and MEL01D 54MW each (campus 180MW with A and B)",
    "jobs_mw": null,
@@ -12423,6 +12522,7 @@
    "lat": -37.8322,
    "lon": 144.74819,
    "geo_note": "geocoded: Nominatim address point 200A Palmers Rd (east side of Palmers Rd); approximate - no OSM building for MEL02",
+   "market": "Melbourne",
    "mw": 252.0,
    "mw_note": "STACK MEL02 page (fetched): 252MW critical capacity, 1 building, 21,000 m2 technical space, 3,000 m2 office/storage, 14 acres (5.6ha)",
    "jobs_mw": null,
@@ -12539,6 +12639,7 @@
    "lat": null,
    "lon": null,
    "geo_note": "not geocoded: no street number known (only \"Leakes Road\"); site unverified",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -12635,6 +12736,7 @@
    "lat": -37.70818,
    "lon": 144.8719,
    "geo_note": "geocoded: OSM feature (man_made=works) at 43-45 Tullamarine Park Rd, Tullamarine",
+   "market": "Melbourne",
    "mw": 64.0,
    "mw_note": "Vantage's own campus page (fetched 2026-09-27) now states '64MW of critical IT load' across 270K sq ft / 25K m2 ('1 data center'); ITK reads 64MW as the full campus. Earlier figure 48MW (iTWire Jan 2022 quoting Vantage; Baxtel) - previous value 48 recorded here",
    "jobs_mw": null,
@@ -12731,6 +12833,7 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
+   "market": "Elsewhere",
    "mw": 25.0,
    "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 4 of 24 halls = 25.0 MW; by floor area (9,429 of 63,210 m2) = 22.4 MW. Range spans the two.",
    "jobs_mw": null,
@@ -12871,6 +12974,7 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
+   "market": "Elsewhere",
    "mw": 50.0,
    "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 8 of 24 halls = 50.0 MW; by floor area (19,694 of 63,210 m2) = 46.7 MW. Range spans the two.",
    "jobs_mw": null,
@@ -13004,6 +13108,7 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
+   "market": "Elsewhere",
    "mw": 38.0,
    "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 6 of 24 halls = 37.5 MW; by floor area (16,220 of 63,210 m2) = 38.5 MW. Range spans the two.",
    "jobs_mw": null,
@@ -13137,6 +13242,7 @@
    "lat": -32.03248,
    "lon": 116.00415,
    "geo_note": "Geocoded 2026-09-27 from '307 Kenwick Road, Maddington WA 6109' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for the lot at 307 Kenwick Rd; the building's position on the campus is unknown.",
+   "market": "Elsewhere",
    "mw": 38.0,
    "mw_note": "ESTIMATE, not a published figure. Campus 150 MW IT (CDC deputation to City of Gosnells) split by data halls: 6 of 24 halls = 37.5 MW; by floor area (17,867 of 63,210 m2) = 42.4 MW. Range spans the two.",
    "jobs_mw": null,
@@ -13270,6 +13376,7 @@
    "lat": -32.05965,
    "lon": 115.91607,
    "geo_note": "Geocoded 2026-09-27 from '1 Martin Place, Canning Vale WA 6155' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('Pier Data Centre, 1, Martin Place, Canning Vale, Perth, West') is 29m away.",
+   "market": "Elsewhere",
    "mw": 8.0,
    "mw_note": "'up to 8MW' per Datacentermap/RenewMap listings (aggregators, not read in full). ECD Oct 2017 (read in full) gives no MW figure, only 1000 racks and >2500 m2. Other listings: 6 MW ICT load (Inflect), 2 MW (datacenterHawk).",
    "jobs_mw": null,
@@ -13343,6 +13450,7 @@
    "lat": -31.95482,
    "lon": 115.79755,
    "geo_note": "Geocoded 2026-09-27 from '37 Lemnos Street, Shenton Park WA 6008' with the ArcGIS World Geocoder (PointAddress, score 100). Cross-check: the OpenStreetMap building footprint ('37, Lemnos Street, Shenton Park, Perth, Western Australia, 6') is 187m away.",
+   "market": "Elsewhere",
    "mw": 5.0,
    "mw_note": "ASSUMED, not sourced: set to 5 MW by project decision 2026-09-27 so PE3 stays in scope. Equinix publishes no MW (press release gives only cabinets/m2). DC Atlas estimates ~3 MW live (source 6). Full build per IPS: 12,000 m2 GFA, 1,720 cabinets across 6 data halls; press release says 1,650 cabinets / >10,600 m2 colocation",
    "jobs_mw": null,
@@ -13441,6 +13549,7 @@
    "lat": -31.9488,
    "lon": 115.92211,
    "geo_note": "Geocoded 2026-09-27 from '37 Abernethy Road, Belmont WA 6104' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for 37-39 Abernethy Rd.",
+   "market": "Elsewhere",
    "mw": 48.0,
    "mw_note": "'two 48MW buildings, with approval to expand to 150MW' (iTnews). 96MW campus over two phases (src 8, 2)",
    "jobs_mw": null,
@@ -13570,6 +13679,7 @@
    "lat": -31.9488,
    "lon": 115.92211,
    "geo_note": "Geocoded 2026-09-27 from '37 Abernethy Road, Belmont WA 6104' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for 37-39 Abernethy Rd.",
+   "market": "Elsewhere",
    "mw": 48.0,
    "mw_note": "'two 48MW buildings, with approval to expand to 150MW' (iTnews). 96MW campus over two phases (src 8, 2)",
    "jobs_mw": null,
@@ -13699,6 +13809,7 @@
    "lat": -31.8644,
    "lon": 115.89593,
    "geo_note": "Geocoded 2026-09-27 from '4 Millrose Drive, Malaga WA 6090' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "incremental IT capacity: Multiplex project page (source 1, search extract only; page blocks automated fetch) says Stage 2 doubles P1 long-term IT capacity from 6 MW to 12 MW with a new 1,069 sqm data hall; press releases read in full say it will 'double the data centre's current IT capacity' (sources 3, 7). NEXTDC 1H26 ASX release lists 2 MW 'continues to be progressed' at P1 Perth at 31 Dec 2025 (source 8) - likely the initial fit-out tranche, not total stage capacity. DAP presentation: six-storey building, approx. 6,670 sqm floor area, data halls on floors 1-3 (source 6)",
    "jobs_mw": null,
@@ -13812,6 +13923,7 @@
    "lat": -31.95009,
    "lon": 115.86819,
    "geo_note": "Geocoded 2026-09-27 from '11 Newcastle Street, Perth WA 6000' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "6MW built at 30 Jun 2026. Row split 2026-12-23; before the split: 20 MW design capacity, 10,000 sqm technical space (source 2; source 8 '20MW hyperscale'). Multiplex 2022 fit-out gave 3.9 MW initial IT capacity with 3.5 MW reserved (source 3, search extract); NEXTDC 1H26 release: further 4 MW 'continues to be progressed' at P2 at 31 Dec 2025 (source 10)",
    "jobs_mw": null,
@@ -13931,6 +14043,7 @@
    "lat": -31.95009,
    "lon": 115.86819,
    "geo_note": "Geocoded 2026-09-27 from '11 Newcastle Street, Perth WA 6000' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "market": "Elsewhere",
    "mw": 14.0,
    "mw_note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported. All 14MW treated as under construction (owner decision 2026-12-23)",
    "jobs_mw": null,
@@ -14050,6 +14163,7 @@
    "lat": -31.79616,
    "lon": 115.82479,
    "geo_note": "Geocoded 2026-09-27 from '92 Windsor Road, Wangara WA 6065' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for 92 Windsor Rd.",
+   "market": "Elsewhere",
    "mw": 8.0,
    "mw_note": "STACK Perth campus brochure: 'PER01, an 8MW building, and PER02, a 16MW building, for a combined total of 24MW' on a 2.2 ha campus (source 6). This record = PER01; Datacentermap calls the buildings PER01A/PER01B (source 5)",
    "jobs_mw": null,
@@ -14169,6 +14283,7 @@
    "lat": -31.79616,
    "lon": 115.82479,
    "geo_note": "Geocoded 2026-09-27 from '92 Windsor Road, Wangara WA 6065' with the ArcGIS World Geocoder (PointAddress, score 100). Campus-level point for 92 Windsor Rd.",
+   "market": "Elsewhere",
    "mw": 16.0,
    "mw_note": "STACK Perth campus brochure: 'PER01, an 8MW building, and PER02, a 16MW building, for a combined total of 24MW' on a 2.2 ha campus (source 6). This record = PER02; Datacentermap calls the buildings PER01A/PER01B (source 5)",
    "jobs_mw": null,
@@ -14289,6 +14404,7 @@
    "lat": -33.79961,
    "lon": 150.88157,
    "geo_note": "Geocoded 2026-09-27 from '35 Huntingwood Drive, Huntingwood NSW 2148' with the ArcGIS World Geocoder (PointAddress, score 100); point is the address point for the whole SYD1 campus lot.",
+   "market": "Sydney",
    "mw": 20.0,
    "mw_note": "phase 1 only: 'The first phase boasts 20MW of capacity' (iTnews 20 Sep 2017; Richard Crookes: 8 data halls, 20MW). Later phases are separate rows: airtrunk-syd1-phase2 (10MW, due mid-2018), airtrunk-syd1-phase3-4 (grouped, ~60MW derived) and airtrunk-syd1-healey (24 Healey Circuit, fifth building, 40+MW, July 2022). 2017 master plan >80MW over four phases; campus now 130MW+ across five buildings / 42 data halls (sources 5, 6)",
    "jobs_mw": null,
@@ -14427,6 +14543,7 @@
    "lat": -37.70883,
    "lon": 144.87543,
    "geo_note": "Geocoded 2026-09-27 from '75 Sharps Road, Tullamarine VIC 3043' with the ArcGIS World Geocoder (PointAddress, score 100); PeeringDB facility point (-37.70803, 144.87569) is ~90m away.",
+   "market": "Melbourne",
    "mw": 10.0,
    "mw_note": "Stages 1 and 2 merged into one row (decision 2026-09-27) because Stage 1 alone (~4 MW, derived) is below the 5 MW floor. NEXTDC FY20 deck: M2 'Installed capacity 10MW' at 30 Jun 2020 (source 11) = Stage 1 + Stage 2 (Stage 2 'added an additional 6MW', source 6). Earlier figures are whole-site targets: 2MW initial / 25MW planned (May 2016, source 1); 40MW target (FY17 AR, source 3). Later stages are separate rows: nextdc-m2-stage4 (18MW), -stage5 (15MW), -stage6 (8MW), -stage9-11 (60MW, under construction); campus now marketed as 120MW+ (source 7)",
    "jobs_mw": null,
@@ -14573,6 +14690,7 @@
    "lat": -27.45372,
    "lon": 153.03302,
    "geo_note": "Geocoded 2026-09-27 from '454 St Pauls Terrace, Fortitude Valley QLD 4006' with the ArcGIS World Geocoder (PointAddress, score 100); PeeringDB facility point is ~20m away.",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "FDC: '6MW data centre'. May 2016: 1.5MW initial, 6MW target (source 4). FY17 AR (Aug 2017) raised B2 target to 12MW (source 6); the additional 6MW is row nextdc-b2-stage2. Passes the 5 MW floor",
    "jobs_mw": null,
@@ -14686,6 +14804,7 @@
    "lat": -35.38886,
    "lon": 149.16782,
    "geo_note": "Geocoded 2026-09-27 from '54 Sheppard Street, Hume ACT 2620' with the ArcGIS World Geocoder (PointAddress, score 100). PeeringDB campus point is -35.388831, 149.1683 (about 45 m away).",
+   "market": "Elsewhere",
    "mw": 9.0,
    "mw_note": "Infratil investor briefing 19 May 2016: 'CDC's fourth data centre (Hume 3, 9 MW) currently under construction'; also '27MW greenfield development pipeline including a 9MW facility under construction and due to be completed in mid-2016'. Not stated whether IT or total; treated as IT capacity. CDC lists Hume Campus One (HU1+HU2+HU3) at 21 MW (source 2). datacenterslist.com gives an 'AI estimate' of 3.292 MW (not used).",
    "jobs_mw": null,
@@ -14786,6 +14905,7 @@
    "lat": -37.78837,
    "lon": 144.78616,
    "geo_note": "Geocoded 2026-09-27 from '2 Davis Court, Derrimut VIC 3026' with the ArcGIS World Geocoder (PointAddress, score 100). Point for the site address, not the Stage 2 building specifically.",
+   "market": "Melbourne",
    "mw": 7.6,
    "mw_note": "Icon: '7.6MW installed', 'ultimate designed capacity of 18MW' (whether the 18 MW is for Stage 2 or the whole site is unclear). Press coverage calls it a new '8MW hyper-scale facility' (source 3, snippet). The original 2012 Melbourne2 building supported up to 12 MW (source 2) and is out of scope.",
    "jobs_mw": null,
@@ -14881,6 +15001,7 @@
    "lat": -33.91825,
    "lon": 151.1894,
    "geo_note": "Geocoded 2026-09-27 from '200 BOURKE ROAD ALEXANDRIA' via NSW Spatial Services Geocoded Addressing Theme (address point type 1). Address point for the whole 200 Bourke Rd site (shared with SY5), not the SY4 building centroid.",
+   "market": "Sydney",
    "mw": 12.0,
    "mw_note": "datacenterHawk (search snippet only; page 403): '12,000 kW of critical power'. Equinix releases give cabinets not MW: 3,000 cabinets at full build (1,500 per phase). iTnews 2016 gallery: 1,800 kW UPS units and 3.0 MVA generators. Medium confidence.",
    "jobs_mw": null,
@@ -14984,6 +15105,7 @@
    "lat": -33.87536,
    "lon": 151.19802,
    "geo_note": "Geocoded 2026-09-27 from '273 PYRMONT STREET ULTIMO' via NSW Spatial Services Geocoded Addressing Theme (address point type 1); address point, not building centroid",
+   "market": "Sydney",
    "mw": 13.5,
    "mw_note": "ESTIMATE, not a published figure. Icon gives the whole SYD1 East building a \"total I.T. electrical load of 21.375MW\"; Stages 2-3 added 18,894 of 31,226 m2 (12.9 MW pro rata). iTnews: ~22 MW contractable, Stage One \"about a third\" (so stages 2-3 ~14.7 MW).",
    "jobs_mw": null,
@@ -15098,6 +15220,7 @@
    "lat": -33.79961,
    "lon": 150.88157,
    "geo_note": "Geocoded 2026-09-27 from '35 Huntingwood Drive, Huntingwood NSW 2148' with the ArcGIS World Geocoder (PointAddress, score 100). Address point for the whole 35 Huntingwood Drive lot, not this phase's building footprint (building position within the lot not known).",
+   "market": "Sydney",
    "mw": 10.0,
    "mw_note": "iTnews 20 Sep 2017: phase 2 'will add a further 10MW' when it launches in mid-2018; CIO (source 3): 'The next phase of construction has already begun - which will add a further 10MW'",
    "jobs_mw": null,
@@ -15193,6 +15316,7 @@
    "lat": -33.79961,
    "lon": 150.88157,
    "geo_note": "Geocoded 2026-09-27 from '35 Huntingwood Drive, Huntingwood NSW 2148' with the ArcGIS World Geocoder (PointAddress, score 100). Address point for the whole 35 Huntingwood Drive lot, not this phase's building footprint (building position within the lot not known).",
+   "market": "Sydney",
    "mw": 51.0,
    "mw_note": "DERIVED: AirTrunk Dec 2025 gives SYD1 at \"121 MW+\"; minus phase 1 (20 MW), phase 2 (10 MW) and the Healey Circuit phase (40+ MW) = ~51 MW. Replaces 60 MW derived from an older \"130+ MW\" campus figure",
    "jobs_mw": null,
@@ -15328,6 +15452,7 @@
    "lat": -33.80065,
    "lon": 150.88067,
    "geo_note": "Geocoded 2026-09-27 from '24 Healey Circuit, Huntingwood NSW 2148' with the ArcGIS World Geocoder (PointAddress, score 100); address point, not the building centroid",
+   "market": "Sydney",
    "mw": 40.0,
    "mw_note": "'40+MW phase' (fifth and last SYD1 building, completed July 2022). That the fifth building is the 24 Healey Circuit building is an inference: AirTrunk bought land adjacent to SYD1 in 2019 to take it to 130+ MW (source 7); the Healey Circuit DA (approved Mar 2020) is the only SYD1 DA after the original 8-stage consent; its 10,166 sqm data hall plus the original DA's 23,080 sqm (source 12) (~33,250 sqm) is close to the campus 35,000 sqm technical space (source 8); Cordell lists a project 'AIRTRUNK SYD1 PHASE 5' that came up in a Healey Circuit search (source 10, title only)",
    "jobs_mw": null,
@@ -15454,6 +15579,7 @@
    "lat": -37.70883,
    "lon": 144.87543,
    "geo_note": "Same point as nextdc-m2 (geocoded 2026-09-27 from '75 Sharps Road, Tullamarine VIC 3043', ArcGIS PointAddress score 100); the stage's own building footprint on the site was not located",
+   "market": "Melbourne",
    "mw": 18.0,
    "mw_note": "Kapitol case study: 'the building was constructed to have an IT cooling capacity of 18 megawatts, equating to 6 megawatts for each data hall'. The same page's summary says six data halls 'including a 10-megawatt data hall' (read earlier as +10MW); 18 MW taken as the building's design IT capacity. Both >= 5 MW. NEXTDC fitted it out progressively: FY20 '15MW of new capacity currently being fitted out' (source 4); FY21 9MW built and commissioned (source 6); FY22 +6MW, M2 built 25MW (source 7). Building/phase within the NEXTDC M2 campus; stages 1-2 are nextdc-m2 (Stage 2 merged 2026-09-27); other stages: nextdc-m2-stage4, nextdc-m2-stage5, nextdc-m2-stage6, nextdc-m2-stage9-11.",
    "jobs_mw": null,
@@ -15577,6 +15703,7 @@
    "lat": -37.70883,
    "lon": 144.87543,
    "geo_note": "Same point as nextdc-m2 (geocoded 2026-09-27 from '75 Sharps Road, Tullamarine VIC 3043', ArcGIS PointAddress score 100); the stage's own building footprint on the site was not located",
+   "market": "Melbourne",
    "mw": 15.0,
    "mw_note": "'added an additional 3750m2 of technical space and 15MW to the 60MW M2 facility' (five data halls, rack-ready fit-out). Kapitol also lists separate 'Stage 5 Expansion Works' (design and build of several data halls, due July 2024, MW not stated); not included here and not given a row. Building/phase within the NEXTDC M2 campus; stages 1-2 are nextdc-m2 (Stage 2 merged 2026-09-27); other stages: nextdc-m2-stage4, nextdc-m2-stage5, nextdc-m2-stage6, nextdc-m2-stage9-11.",
    "jobs_mw": null,
@@ -15681,6 +15808,7 @@
    "lat": -37.70883,
    "lon": 144.87543,
    "geo_note": "Same point as nextdc-m2 (geocoded 2026-09-27 from '75 Sharps Road, Tullamarine VIC 3043', ArcGIS PointAddress score 100); the stage's own building footprint on the site was not located",
+   "market": "Melbourne",
    "mw": 8.0,
    "mw_note": "'Stage 6 of the project will add 8MW of new capacity'; basement, three levels and rooftop plant deck (source 2, snippet). Building/phase within the NEXTDC M2 campus; stages 1-2 are nextdc-m2 (Stage 2 merged 2026-09-27); other stages: nextdc-m2-stage4, nextdc-m2-stage5, nextdc-m2-stage6, nextdc-m2-stage9-11.",
    "jobs_mw": null,
@@ -15791,6 +15919,7 @@
    "lat": -37.70883,
    "lon": 144.87543,
    "geo_note": "Same point as nextdc-m2 (geocoded 2026-09-27 from '75 Sharps Road, Tullamarine VIC 3043', ArcGIS PointAddress score 100); the stage's own building footprint on the site was not located",
+   "market": "Melbourne",
    "mw": 60.0,
    "mw_note": "NEXTDC FY26: 'a further 60 megawatts of high-density liquid-to-chip capacity in progress'. Kapitol calls it a '72MW M2 data centre facility expansion' (source 1). One row for Stages 9-11 because Kapitol groups them ('three new two-storey buildings'); no per-stage split found. The master.csv note for nextdc-m2 (from the NEXTDC FY26 results announcement on Listcorp, not re-read here) says the expansion is 'within existing building', which conflicts with Kapitol's 'three new two-storey buildings'. Stages 7 and 8 were not found. Building/phase within the NEXTDC M2 campus; stages 1-2 are nextdc-m2 (Stage 2 merged 2026-09-27); other stages: nextdc-m2-stage4, nextdc-m2-stage5, nextdc-m2-stage6, nextdc-m2-stage9-11.",
    "jobs_mw": null,
@@ -15908,6 +16037,7 @@
    "lat": -33.72261,
    "lon": 150.8366,
    "geo_note": "Geocoded from street address via NSW Spatial Services GNAF address point for '105 HOLLINSWORTH ROAD MARSDEN PARK' (-33.722609, 150.836600), same point as cdc-mp1 and cdc-mp1-s1. Address point for the whole lot, not the building centroid.",
+   "market": "Sydney",
    "mw": 7.5,
    "mw_note": "SEE Table 3 'Total Power Consumption 7.5MW' and s4.3: 'The Proposal would have a total power consumption of 7.5MW' (used to show it is below the 15 MW SSD threshold). Risk screening (source 3): 'change the use of the MP1.EXT extension from Warehouse to a Data Centre with capacity of 7.5 MW'; CEMP drawings: 'DEVELOPMENT 01 MP1.EXT 7.5MW PORTION'. Not labelled as IT load; the SEE wording ('total power consumption') could mean facility power, in which case IT load is below 7.5 MW. Recorded here as the only capacity figure, consistent with how the 5 MW MP1.S1 figure is treated.",
    "jobs_mw": null,
@@ -16047,6 +16177,7 @@
    "lat": -33.7935,
    "lon": 151.1345,
    "geo_note": "approximate: centroid of Macquarie Park NSW (postcode 2113) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 80.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16120,6 +16251,7 @@
    "lat": -33.793673,
    "lon": 150.834788,
    "geo_note": "geocoded with ArcGIS World Geocoder (findAddressCandidates) from \"1 Kangaroo Avenue, Eastern Creek NSW 2766\": match \"1 Kangaroo Avenue, Eastern Creek, Sydney, New South Wales, 2766\", PointAddress, score 100",
+   "market": "Sydney",
    "mw": 550.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16208,6 +16340,7 @@
    "lat": -33.8746,
    "lon": 150.7987,
    "geo_note": "approximate: centroid of Kemps Creek NSW (postcode 2178) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 1200.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16286,6 +16419,7 @@
    "lat": -33.8746,
    "lon": 150.7987,
    "geo_note": "approximate: centroid of Kemps Creek NSW (postcode 2178) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 1008.0,
    "mw_note": "six two-storey buildings, KC1 to KC6. Replaces 144MW, which was the single-building plan filed in Aug 2026",
    "jobs_mw": null,
@@ -16369,6 +16503,7 @@
    "lat": -35.2292,
    "lon": 147.3871,
    "geo_note": "approximate: centroid of Gregadoo NSW (postcode 2650) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 1400.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16442,6 +16577,7 @@
    "lat": -33.8132,
    "lon": 150.8014,
    "geo_note": "approximate: centroid of Erskine Park NSW (postcode 2759) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 450.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16525,6 +16661,7 @@
    "lat": -33.798605,
    "lon": 150.895166,
    "geo_note": "geocoded with ArcGIS World Geocoder (findAddressCandidates) from \"6 Honeman Close, Huntingwood NSW 2148\": match \"6 Honeman Close, Huntingwood, Sydney, New South Wales, 2148\", PointAddress, score 100",
+   "market": "Sydney",
    "mw": 96.0,
    "mw_note": "assessment report: \"IT consumption: 96 megawatts (MW)\"",
    "jobs_mw": null,
@@ -16624,6 +16761,7 @@
    "lat": -33.7935,
    "lon": 151.1345,
    "geo_note": "approximate: centroid of Macquarie Park NSW (postcode 2113) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 115.2,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16697,6 +16835,7 @@
    "lat": -33.8115,
    "lon": 151.1527,
    "geo_note": "approximate: centroid of Lane Cove West NSW (postcode 2066) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 81.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -16774,6 +16913,7 @@
    "lat": -33.8072,
    "lon": 150.8515,
    "geo_note": "approximate: centroid of Eastern Creek NSW (postcode 2766) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 350.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 500 MW (\"500MVA data centre\", NSW portal; \"up to 500 MW of power capacity\", w.media) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -16847,6 +16987,7 @@
    "lat": -33.781538,
    "lon": 151.124679,
    "geo_note": "geocoded with ArcGIS World Geocoder (findAddressCandidates) from \"1-5 Khartoum Road, Macquarie Park NSW 2113\": match \"5 Khartoum Road, Macquarie Park, Sydney, New South Wales, 2113\", PointAddress, score 100",
+   "market": "Sydney",
    "mw": 34.3,
    "mw_note": "assessment report: \"49 MW (34.3 MW IT Load)\"",
    "jobs_mw": null,
@@ -16937,6 +17078,7 @@
    "lat": -33.836822,
    "lon": 150.799779,
    "geo_note": "geocoded with ArcGIS World Geocoder (findAddressCandidates) from \"90 Aldington Road, Kemps Creek NSW 2178\": match \"90 Aldington Road, Kemps Creek, Sydney, New South Wales, 2178\", PointAddress, score 100",
+   "market": "Sydney",
    "mw": 360.0,
    "mw_note": "amended SEARs 15 Sep 2026: \"maximum IT load to approximately 360 megawatts\"; previously 168 MW (IDA list / DCM)",
    "jobs_mw": null,
@@ -17019,6 +17161,7 @@
    "lat": -33.7935,
    "lon": 151.1345,
    "geo_note": "approximate: centroid of Macquarie Park NSW (postcode 2113) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 70.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 100 MW (\"MPark Stage 2 holds roughly 100MW of secured power\", Stockland 1Q27 via w.media; may duplicate stockland-road-1 or stockland-khartoum-1-5) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -17092,6 +17235,7 @@
    "lat": -33.8227,
    "lon": 151.1942,
    "geo_note": "approximate: centroid of St Leonards NSW (postcode 1590) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 81.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -17160,6 +17304,7 @@
    "lat": -33.8181,
    "lon": 150.7331,
    "geo_note": "approximate: centroid of Orchard Hills NSW (postcode 2748) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -17223,6 +17368,7 @@
    "lat": -33.7386,
    "lon": 150.9503,
    "geo_note": "approximate: centroid of Bella Vista NSW (postcode 2153) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -17286,6 +17432,7 @@
    "lat": -33.812247,
    "lon": 151.147102,
    "geo_note": "geocoded with ArcGIS World Geocoder (findAddressCandidates) from \"16 Mars Road, Lane Cove West NSW 2066\": match \"16 Mars Road, Lane Cove West, Sydney, New South Wales, 2066\", PointAddress, score 100",
+   "market": "Sydney",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -17354,6 +17501,7 @@
    "lat": -33.786752,
    "lon": 151.131858,
    "geo_note": "geocoded with ArcGIS World Geocoder (findAddressCandidates) from \"23-25 Waterloo Road, Macquarie Park NSW 2113\": match \"25 Waterloo Road, Macquarie Park, Sydney, New South Wales, 2113\", PointAddress, score 100",
+   "market": "Sydney",
    "mw": 70.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -17428,6 +17576,7 @@
    "lat": -33.7935,
    "lon": 151.1345,
    "geo_note": "approximate: centroid of Macquarie Park NSW (postcode 2113) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 100.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -17501,6 +17650,7 @@
    "lat": -33.908,
    "lon": 151.1903,
    "geo_note": "approximate: centroid of Alexandria NSW (postcode 1435) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Sydney",
    "mw": 38.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -17564,6 +17714,7 @@
    "lat": null,
    "lon": null,
    "geo_note": "no location",
+   "market": "Sydney",
    "mw": 200.0,
    "mw_note": "SSD scoping figure; replaces the 150 MW announcement figure",
    "jobs_mw": null,
@@ -17628,7 +17779,7 @@
   },
   {
    "id": "airtrunk-donnybrook-road",
-   "name": "45 Donnybrook Road campus (Mickleham)",
+   "name": "AirTrunk MEL3 Mickleham (45 Donnybrook Road)",
    "operator": "AirTrunk (reported)",
    "state": "VIC",
    "suburb": "Mickleham",
@@ -17638,15 +17789,12 @@
    "lat": -37.562,
    "lon": 144.874,
    "geo_note": "approximate: centroid of Mickleham VIC (postcode 3064) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": 379.0,
-   "mw_note": "ESTIMATE, not a published figure. Published cost A$5000m (A$5bn+ (W.Media Jul 2026 said ~A$4bn); 7 buildings. A W.Media \"354 MW\" figure appears to be AirTrunk MEL2, not this site) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "market": "Melbourne",
+   "mw": 1000.0,
+   "mw_note": "About 1 GW at full build per trade press and one tracker; AirTrunk's own federal documents give no MW, and no source says IT or total. Replaces a 379 MW estimate from cost, which was too low: 935,730 m2 GFA. Built one building at a time over about 10 years.",
    "jobs_mw": null,
-   "mw_basis": "estimate",
-   "mw_est": {
-    "low": 355.0,
-    "high": 500.0,
-    "method": "cost / A$13.2m per MW"
-   },
+   "mw_basis": "headline",
+   "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -17691,9 +17839,9 @@
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "EPBC referral number not found; DFP decision pending",
-    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
+    "MW: 1 GW is press/tracker reporting, not an AirTrunk figure; IT vs total not stated"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -17714,6 +17862,26 @@
      "n": 4,
      "url": "https://baxtel.com/news/airtrunk-confirms-operator-role-for-seven-building-mickleham-campus",
      "desc": "Baxtel news - AirTrunk confirms operator role for seven-building Mickleham campus (9 Nov 2026) — accessed 2026-11-18 — supports: AirTrunk confirmed as operator (statement 9 Nov 2026); DFP permit application, subject to approvals; EPBC preliminary documentation public comment to 18 Nov 2026; up to 7 buildings, 935,730 m2 GFA; 67.1 ha site bought for A$350m; A$26.5m community package; 'more than 1,000 ongoing local jobs'"
+    },
+    {
+     "n": 5,
+     "url": "https://www.talentpartnership.com.au/data-centre-projects.html",
+     "desc": "(accessed 2026-12-23) - tracker: ultimate capacity understood to exceed one gigawatt across seven buildings; measure not stated"
+    },
+    {
+     "n": 6,
+     "url": "https://dailyaibrief.com/news/airtrunk-european-energy-650-mw-melbourne-data-center-EUstKkc2",
+     "desc": "(accessed 2026-12-23) - 17 Dec 2026, citing DCD: seven buildings and a capacity of 1 GW or more"
+    },
+    {
+     "n": 7,
+     "url": "https://www.realestatesource.com.au/green-light-for-data-centre-half-the-size-of-the-rialto/",
+     "desc": "(accessed 2026-12-23) - Sep 2026: AirTrunk planning a one gigawatt campus at Mickleham"
+    },
+    {
+     "n": 8,
+     "url": "https://certifiedstrategic.com/insights/airtrunk-mickleham-mel3-data-centre-4-3bn",
+     "desc": "(accessed 2026-12-23) - A$4.3bn per federal documents; seven buildings one after another over about 10 years; 132 kV supply; no MW in the documents"
     }
    ]
   },
@@ -17729,6 +17897,7 @@
    "lat": -37.76866,
    "lon": 144.67559,
    "geo_note": "geocoded: ArcGIS World Geocoder, PointAddress score 100 for \"433 Mount Atkinson Road, Truganina VIC 3029\" (2026-11-18)",
+   "market": "Melbourne",
    "mw": 126.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 180 MW (about 180 MVA, federal AIPP summary for Goodman MEL02 Building A (search snippet, PDF not opened; site link inferred from applicant)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -17812,6 +17981,7 @@
    "lat": -37.828,
    "lon": 144.7855,
    "geo_note": "approximate: centroid of Laverton North VIC (postcode 3026) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": 250.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -17895,6 +18065,7 @@
    "lat": -37.81728,
    "lon": 144.85739,
    "geo_note": "geocoded: ArcGIS World Geocoder, PointAddress score 100 for \"412 Francis Street, Brooklyn VIC 3012\" (2026-11-18)",
+   "market": "Melbourne",
    "mw": 250.0,
    "mw_note": "register describes '250MVA ultimate power capacity' - the 250 figure is grid/power, not confirmed IT load",
    "jobs_mw": null,
@@ -17977,6 +18148,7 @@
    "lat": -37.8292,
    "lon": 144.8814,
    "geo_note": "approximate: centroid of Spotswood VIC (postcode 3015) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": 240.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -18054,17 +18226,18 @@
    "lat": -37.6651,
    "lon": 144.9557,
    "geo_note": "approximate: centroid of Campbellfield VIC (postcode 3061) from matthewproctor/australianpostcodes; site location not geocoded",
-   "mw": 83.0,
-   "mw_note": "ESTIMATE, not a published figure. Published cost A$1100m (A$1.1bn, 6 buildings, former Ford site) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "market": "Melbourne",
+   "mw": 235.0,
+   "mw_note": "ESTIMATE from published total power: 336 MW divided by 1.43, the register's median total-to-IT ratio. Replaces an 83 MW cost-based estimate.",
    "jobs_mw": null,
    "mw_basis": "estimate",
    "mw_est": {
-    "low": 78.0,
-    "high": 110.0,
-    "method": "cost / A$13.2m per MW"
+    "low": 230.0,
+    "high": 275.0,
+    "method": "total power / 1.43"
    },
-   "mw_grid": null,
-   "mw_grid_note": "",
+   "mw_grid": 336.0,
+   "mw_grid_note": "total power at completion of six stages",
    "cost": null,
    "cost_note": "",
    "builder": null,
@@ -18097,10 +18270,9 @@
    "review": "",
    "paused": "",
    "questions": [
-    "pipeline record from discovery only; per-facility collection not yet done",
-    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
+    "pipeline record from discovery only; per-facility collection not yet done"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -18116,12 +18288,27 @@
      "n": 3,
      "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/1113a299-b13f-f111-88b4-7c1e5262e60a",
      "desc": "Victorian ministerial permits register, PA2604362 (search snippet; site returns 403 to scripts) — accessed 2026-11-18 — supports: Zerra DC, Campbellfield; six-building campus; received 24 Apr 2026; no decision shown"
+    },
+    {
+     "n": 4,
+     "url": "https://www.realestatesource.com.au/epa-lodges-first-data-centre-objection/",
+     "desc": "(accessed 2026-12-23) - Project Dune proposed power capacity 336 MW; about A$1.1bn; EPA objection"
+    },
+    {
+     "n": 5,
+     "url": "https://newshub.medianet.com.au/?p=166366",
+     "desc": "(accessed 2026-12-23) - 14 Aug 2026: would draw 336 MW once complete, six stages"
+    },
+    {
+     "n": 6,
+     "url": "https://dcinfo.com.au/projects.html",
+     "desc": "(accessed 2026-12-23) - 336 MW, total facility"
     }
    ]
   },
   {
    "id": "galileo-clyde-north",
-   "name": "585 Berwick-Cranbourne Road",
+   "name": "Casey Data Park (585 Berwick-Cranbourne Road)",
    "operator": "Galileo Group (applicant)",
    "state": "VIC",
    "suburb": "Clyde North",
@@ -18131,15 +18318,12 @@
    "lat": -38.08936,
    "lon": 145.33028,
    "geo_note": "geocoded: ArcGIS World Geocoder, PointAddress score 100 for \"585 Berwick-Cranbourne Road, Clyde North VIC 3978\" (2026-11-18)",
-   "mw": 85.0,
-   "mw_note": "ESTIMATE, not a published figure. Published cost A$1120m (A$1.12bn project value (W.Media); 2 buildings) divided by A$13.2m per IT MW, the median across 23 recent builds in this register (quartiles A$10.0-14.1m). Low confidence.",
+   "market": "Melbourne",
+   "mw": 488.0,
+   "mw_note": "Combined maximum IT load of two buildings per council papers; about 125 MW first, 488 MW by 2034. Replaces an 85 MW cost-based estimate.",
    "jobs_mw": null,
-   "mw_basis": "estimate",
-   "mw_est": {
-    "low": 79.0,
-    "high": 112.0,
-    "method": "cost / A$13.2m per MW"
-   },
+   "mw_basis": "it",
+   "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": 1120.0,
@@ -18176,10 +18360,9 @@
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "developer: some reports say Goodman submitted the proposal (two buildings on 16.2 ha of a 53.2 ha site); Galileo Group owns land",
-    "MW not stated",
-    "mw_it is an estimate (cost / A$13.2m per MW); replace with a published IT figure if one appears"
+    "refused by Casey Council 8 Dec 2026 against officer advice; under VCAT review - move to cancellations if VCAT upholds the refusal"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -18210,6 +18393,21 @@
      "n": 6,
      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates",
      "desc": "ArcGIS World Geocoder, 585 Berwick-Cranbourne Road, Clyde North VIC 3978 — accessed 2026-11-18 — supports: lat/lon (PointAddress, score 100)"
+    },
+    {
+     "n": 7,
+     "url": "https://dandenong.starcommunity.com.au/news/2026-12-09/casey-rejects-1-1b-data-centre/",
+     "desc": "(accessed 2026-12-23) - Casey Council refused the application 8 Dec 2026; two buildings, combined maximum IT load 488 MW"
+    },
+    {
+     "n": 8,
+     "url": "https://berwicknews.starcommunity.com.au/news/2026-12-18/developers-take-1b-clyde-north-data-centre-to-vcat-after-council-rejection/",
+     "desc": "(accessed 2026-12-23) - 18 Dec 2026: Galileo lodged a VCAT review of the refusal"
+    },
+    {
+     "n": 9,
+     "url": "https://www.vibewire.com.au/?p=624531",
+     "desc": "(accessed 2026-12-23) - initial IT capacity about 125 MW, potentially 488 MW by 2034"
     }
    ]
   },
@@ -18225,6 +18423,7 @@
    "lat": -37.9212,
    "lon": 145.1321,
    "geo_note": "approximate: centroid of Clayton VIC (postcode 3168) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": 40.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -18304,6 +18503,7 @@
    "lat": -37.64351,
    "lon": 145.08129,
    "geo_note": "geocoded: ArcGIS World Geocoder, PointAddress score 100 for \"165 Williamsons Road, South Morang VIC 3752\" (2026-11-18)",
+   "market": "Melbourne",
    "mw": 200.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -18387,6 +18587,7 @@
    "lat": -37.8007,
    "lon": 144.8717,
    "geo_note": "approximate: centroid of West Footscray VIC (postcode 3012) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -18465,6 +18666,7 @@
    "lat": -37.562,
    "lon": 144.874,
    "geo_note": "approximate: centroid of Mickleham VIC (postcode 3064) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -18521,12 +18723,13 @@
    "operator": "Amazon Web Services",
    "state": "VIC",
    "suburb": "Cobblebank",
-   "status": "announced",
+   "status": "under_construction",
    "address": "",
    "postcode": "3338",
    "lat": -37.7062,
    "lon": 144.602,
    "geo_note": "approximate: centroid of Cobblebank VIC (postcode 3338) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -18542,9 +18745,9 @@
    "planning": {
     "authority": null,
     "pathway": null,
-    "ref": null,
+    "ref": "PA2403016",
     "lodged": null,
-    "determined": null,
+    "determined": "2024-10-03",
     "url": null
    },
    "jobs_c": null,
@@ -18566,9 +18769,10 @@
    "review": "",
    "paused": "",
    "questions": [
-    "pipeline record from discovery only; per-facility collection not yet done"
+    "pipeline record from discovery only; per-facility collection not yet done",
+    "construction status rests on trackers and a contractor listing, not AWS; MW not published"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -18584,6 +18788,21 @@
      "n": 3,
      "url": "https://www.datacentermap.com/australia/melbourne/",
      "desc": ""
+    },
+    {
+     "n": 4,
+     "url": "https://dcinfo.com.au/project-aws-ferris-road-data-centre-vic.html",
+     "desc": "(accessed 2026-12-23) - DFP permit PA2403016 lodged 29 Jun 2024, issued 3 Oct 2024; Lendlease reported as head contractor on MEL064 Cobblebank; enabling works tendered Sep 2024"
+    },
+    {
+     "n": 5,
+     "url": "https://certifiedstrategic.com/maps/melbourne",
+     "desc": "(accessed 2026-12-23) - lists AWS Cobblebank as under construction (17 Dec 2026)"
+    },
+    {
+     "n": 6,
+     "url": "https://www.talentpartnership.com.au/data-centre-projects.html",
+     "desc": "(accessed 2026-12-23) - under construction, late 2027 or early 2028 (indirect)"
     }
    ]
   },
@@ -18599,6 +18818,7 @@
    "lat": -37.694,
    "lon": 144.752,
    "geo_note": "approximate: centroid of Plumpton VIC (postcode 3037) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": 2400.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -18666,6 +18886,7 @@
    "lat": -37.6838,
    "lon": 145.0108,
    "geo_note": "approximate: centroid of Thomastown VIC (postcode 3074) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -18728,6 +18949,7 @@
    "lat": -37.8198,
    "lon": 144.8814,
    "geo_note": "approximate: centroid of Yarraville VIC (postcode 3013) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -18790,6 +19012,7 @@
    "lat": -38.0667,
    "lon": 144.333,
    "geo_note": "approximate: centroid of Lovely Banks VIC (postcode 3213) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 1200.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -18868,6 +19091,7 @@
    "lat": -37.8171,
    "lon": 144.9419,
    "geo_note": "approximate: centroid of Docklands VIC (postcode 3008) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Melbourne",
    "mw": 1.1,
    "mw_note": "\"currently operates with 1.1MW of power\" (W.Media, 23 Jun 2026); 1.25 MW at launch. Below the 5 MW floor",
    "jobs_mw": null,
@@ -18935,6 +19159,7 @@
    "lat": -27.1137,
    "lon": 150.8936,
    "geo_note": "approximate: centroid of Kogan QLD (postcode 4406) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 2160.0,
    "mw_note": "2.16 GW ultimate: the HDR Infrastructure Services Report in the DA designs the electrical supply for six 360 MW data buildings (2.16 GW IT). The DA buildings applied for are four x 360 MW = 1.44 GW (w.media). Headline figure; not per-facility verified",
    "jobs_mw": null,
@@ -19035,6 +19260,7 @@
    "lat": -27.6667,
    "lon": 152.8167,
    "geo_note": "approximate: centroid of Swanbank QLD (postcode 4306) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 153.0,
    "mw_note": "ESTIMATE, not a published figure. Published GFA 82,576 m2 (82,576 m2 GFA, 10 storeys (2285/2026/MCU)) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence.",
    "jobs_mw": null,
@@ -19113,6 +19339,7 @@
    "lat": -27.9655,
    "lon": 153.4036,
    "geo_note": "approximate: centroid of Southport QLD (postcode 4215) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 6.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -19191,6 +19418,7 @@
    "lat": -27.31856,
    "lon": 152.9726,
    "geo_note": "Geocoded 2026-09-27 from '83 Kremzow Road, Brendale QLD 4500' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "market": "Elsewhere",
    "mw": 500.0,
    "mw_note": "ESTIMATE, not a published figure. Quinbrook affiliate states \"500 MW-IT potential data centre capacity on-site\" (a site-potential figure, not a designed load); 800 MW site supply / 1.43 = 559 gives the high end",
    "jobs_mw": null,
@@ -19308,6 +19536,7 @@
    "lat": -27.41547,
    "lon": 153.09147,
    "geo_note": "Geocoded 2026-09-27 from '6 Cycas Lane, Brisbane Airport QLD 4008' with the ArcGIS World Geocoder (StreetAddressExt, score 98.9). Street-interpolated (StreetAddressExt), not an address point: approximate.",
+   "market": "Elsewhere",
    "mw": 19.6,
    "mw_note": "PDS (Dec 2024), where the site was called BNE4: 'greenfield development estimated to deliver 19.6MW of IT Capacity and 2,496 approximately racks across on 9,786 square metres of land', tier 4. FY25 results (Aug 2025, source 5), after renaming to BNE3: '~10,000sqm ... expected to deliver 20MW of IT Capacity'.",
    "jobs_mw": null,
@@ -19410,6 +19639,7 @@
    "lat": -35.34012,
    "lon": 149.21035,
    "geo_note": "Geocoded 2026-11-18 from '23 Tantalum Street, Beard ACT 2620' with the ArcGIS World Geocoder (PointAddress, score 100)",
+   "market": "Elsewhere",
    "mw": 84.0,
    "mw_note": "'84MW across 12 data halls' (W.Media); generators up to 20MW",
    "jobs_mw": null,
@@ -19497,6 +19727,7 @@
    "lat": -35.387,
    "lon": 149.17,
    "geo_note": "approximate: centroid of Hume ACT (postcode 2620) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 28.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -19574,6 +19805,7 @@
    "lat": -41.1851,
    "lon": 146.4435,
    "geo_note": "approximate: centroid of Wesley Vale TAS (postcode 7307) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 52.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -19647,6 +19879,7 @@
    "lat": -41.4584,
    "lon": 147.2008,
    "geo_note": "approximate: centroid of St Leonards TAS (postcode 7250) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 300.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -19715,6 +19948,7 @@
    "lat": -33.8811,
    "lon": 139.2751,
    "geo_note": "approximate: centroid of Bundey SA (postcode 5320) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 800.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -19804,6 +20038,7 @@
    "lat": -35.2533,
    "lon": 139.4561,
    "geo_note": "approximate: centroid of Tailem Bend SA (postcode 5259) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 1000.0,
    "mw_note": "InDaily (6 Nov 2026) gives 1,000 MW for Tailem Bend; with Stirling North (1,300 MW) this sums to Firmus's stated \"2.3 GW planned critical IT load across our two SA sites\". IT basis inferred from that sum. Firmus site page headline is 1.2 GW (probably total)",
    "jobs_mw": null,
@@ -19882,6 +20117,7 @@
    "lat": -35.3781,
    "lon": 139.5597,
    "geo_note": "approximate: centroid of Cooke Plains SA (postcode 5261) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 800.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -19944,6 +20180,7 @@
    "lat": -32.4952,
    "lon": 137.7894,
    "geo_note": "approximate: centroid of Port Augusta SA (postcode 5700) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 833.0,
    "mw_note": "ESTIMATE, not a published figure. Published headline 1000 MW (\"could ultimately scale to 1GW\") does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
    "jobs_mw": null,
@@ -20017,6 +20254,7 @@
    "lat": -34.7185,
    "lon": 138.6289,
    "geo_note": "approximate: centroid of Edinburgh SA (postcode 5111) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 15.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -20085,6 +20323,7 @@
    "lat": -12.455,
    "lon": 130.931,
    "geo_note": "approximate: centroid of Wishart NT (postcode 0822) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 10.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -20152,6 +20391,7 @@
    "lat": -12.6734,
    "lon": 131.0478,
    "geo_note": "approximate: centroid of Weddell NT (postcode 0822) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 2000.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -20214,6 +20454,7 @@
    "lat": -31.90615,
    "lon": 115.99748,
    "geo_note": "Geocoded 2026-11-18 from '196 Bushmead Road, Hazelmere WA 6055' with the ArcGIS World Geocoder (PointAddress, score 100); 178 Bushmead Road geocodes ~140 m north (-31.90491, 115.99685)",
+   "market": "Elsewhere",
    "mw": 192.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -20303,6 +20544,7 @@
    "lat": -17.9644,
    "lon": 122.2304,
    "geo_note": "approximate: centroid of Broome WA (postcode 6725) from matthewproctor/australianpostcodes; site location not geocoded",
+   "market": "Elsewhere",
    "mw": 240.0,
    "mw_note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
    "jobs_mw": null,
@@ -20370,6 +20612,7 @@
    "lat": -33.851132,
    "lon": 150.955,
    "geo_note": "site co-ordinates stated in SSD application form (not independently geocoded)",
+   "market": "Sydney",
    "mw": 68.0,
    "mw_note": "Assessment Report: 'Total power consumption of 100 MW with an IT Load of 68 MW'. Application form/EIS described 126 MW load capacity (source 3); approved scheme is 100 MW total",
    "jobs_mw": null,
@@ -20461,6 +20704,7 @@
    "lat": -32.790799,
    "lon": 151.479,
    "geo_note": "site co-ordinates in SSD application form",
+   "market": "Elsewhere",
    "mw": 385.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 550.5 MW (\"total power consumption of 550.5 megawatts\", application form) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -20560,6 +20804,7 @@
    "lat": -33.80862,
    "lon": 151.146,
    "geo_note": "site co-ordinates in SEARs request form",
+   "market": "Sydney",
    "mw": 140.0,
    "mw_note": "\"140-megawatt data centre\" (NSW planning portal, SSD-108835458); IT vs total not stated",
    "jobs_mw": null,
@@ -20649,6 +20894,7 @@
    "lat": -34.061877,
    "lon": 150.790134,
    "geo_note": "geocoded with ArcGIS World Geocoder (PointAddress, score 100) from 192 Narellan Road, Campbelltown",
+   "market": "Sydney",
    "mw": 70.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 100 MW (\"Ultimate Power Capacity 100 Megawatts (MW) total load\", scoping report) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -20730,6 +20976,7 @@
    "lat": -35.192879,
    "lon": 147.363734,
    "geo_note": "geocoded with ArcGIS World Geocoder (PointAddress) from 286 Boiling Down Road, Rowan; one of several site lots",
+   "market": "Elsewhere",
    "mw": 600.0,
    "mw_note": "'approximately 600 MW of IT load'; ~50 MW IT blocks every ~6 months, 2029-2035",
    "jobs_mw": null,
@@ -20814,6 +21061,7 @@
    "lat": -33.831375,
    "lon": 150.826,
    "geo_note": "site co-ordinates in SSD application form",
+   "market": "Sydney",
    "mw": 94.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 134.4 MW (\"maximum power consumption of 134.4 megawatts\", application form) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -20904,6 +21152,7 @@
    "lat": -33.841,
    "lon": 150.912,
    "geo_note": "site co-ordinates in SEARs request form (3 decimals)",
+   "market": "Sydney",
    "mw": 170.0,
    "mw_note": "portal: 'total capacity of approx 238 MW, an IT Load of 170 MW'",
    "jobs_mw": null,
@@ -20983,8 +21232,8 @@
   },
   {
    "id": "hyperdc-mbl1",
-   "name": "HyperDC MBL1 (Moorabool)",
-   "operator": "HyperDC",
+   "name": "CDC Moorabool (ex HyperDC MBL1)",
+   "operator": "CDC Data Centres",
    "state": "VIC",
    "suburb": "Moorabool",
    "status": "lodged",
@@ -20993,6 +21242,7 @@
    "lat": -38.034804,
    "lon": 144.290991,
    "geo_note": "geocoded with ArcGIS World Geocoder (PointAddress, score 100) from 715 Ballan Road, Moorabool",
+   "market": "Elsewhere",
    "mw": 480.0,
    "mw_note": "\"a proposed IT capacity of 480MW\" (W.Media, 8 Dec 2026); earlier reports said 400 MW IT",
    "jobs_mw": null,
@@ -21051,7 +21301,7 @@
     "MW: 400 vs 480 MW across sources",
     "planning.vic.gov.au returns 403; register details from search snippet"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -21072,6 +21322,11 @@
      "n": 4,
      "url": "https://w.media/cdc-moves-to-take-over-hyperdcs-480mw-moorabool-data-centre-proposal/",
      "desc": "W.Media, 'CDC moves to take over HyperDC's 480MW Moorabool data centre proposal', 8 Dec 2026 — accessed 2026-12-15 — supports: MW figure: a proposed IT capacity of 480MW"
+    },
+    {
+     "n": 5,
+     "url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+     "desc": "(accessed 2026-12-23) - 11 Dec 2026: CDC takes over HyperDC's Moorabool project, two buildings, 480 MW"
     }
    ]
   },
@@ -21087,6 +21342,7 @@
    "lat": -34.8229956,
    "lon": 139.0693601,
    "geo_note": "geocoded with ArcGIS World Geocoder: postcode 5236 centroid (Tungkillo); site not geocoded",
+   "market": "Elsewhere",
    "mw": 1000.0,
    "mw_note": "ESTIMATE, not a published figure. Published headline 1200 MW (\"approximately 1.2GW data centre and energy hub\") does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
    "jobs_mw": null,
@@ -21160,6 +21416,7 @@
    "lat": -32.5175101,
    "lon": 137.8166318,
    "geo_note": "geocoded with ArcGIS World Geocoder: postcode 5710 centroid; site is ~4.5 km SE of Stirling North, not geocoded",
+   "market": "Elsewhere",
    "mw": 1300.0,
    "mw_note": "InDaily (6 Nov 2026) gives 1,300 MW for Stirling North; sums with Tailem Bend to Firmus's \"2.3 GW planned critical IT load across our two SA sites\". IT basis inferred. Firmus page headline 1.5 GW (probably total)",
    "jobs_mw": null,
@@ -21229,6 +21486,7 @@
    "lat": -35.3929,
    "lon": 149.164,
    "geo_note": "geocoded with ArcGIS World Geocoder: Hume ACT 2620 locality centroid; site not geocoded",
+   "market": "Elsewhere",
    "mw": 480.0,
    "mw_note": "ESTIMATE, not a published figure. Published headline 576 MW (\"combined capacity of 576MW\", w.media) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
    "jobs_mw": null,
@@ -21303,6 +21561,7 @@
    "lat": -16.836,
    "lon": 132.8107,
    "geo_note": "geocoded with ArcGIS World Geocoder: Murranji locality; site not geocoded",
+   "market": "Elsewhere",
    "mw": 1000.0,
    "mw_note": "\"total information technology (IT) capacity of 1 gigawatt\", two 500 MW phases (NT EPA referral, via RenewEconomy/EDO)",
    "jobs_mw": null,
@@ -21377,6 +21636,7 @@
    "lat": -38.2345026,
    "lon": 146.394531,
    "geo_note": "geocoded with ArcGIS World Geocoder: Morwell postcode 3840 centroid; 123 ha site next to former Hazelwood Power Station not geocoded",
+   "market": "Elsewhere",
    "mw": 503.0,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 720 MW (\"a gross power capacity of up to 720 MW\", Keppel release 15 Jan 2026) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -21445,6 +21705,7 @@
    "lat": -37.8050766,
    "lon": 144.6775985,
    "geo_note": "geocoded with ArcGIS World Geocoder from \"1005 Boundary Road, Tarneit VIC 3029\" (match \"1005 Boundary Road, Tarneit, Melbourne, Victoria, 3029\", score 100)",
+   "market": "Melbourne",
    "mw": 720.0,
    "mw_note": "ESTIMATE, not a published figure. Published headline 864 MW (\"4x216MW data centre campus with four buildings\" (Debtwire, 15 Oct 2026); Debtwire quotes MEL02 at 252 MW where STACK says 250 MW critical, so 864 MW may well be IT, but it is not stated) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
    "jobs_mw": null,
@@ -21517,6 +21778,7 @@
    "lat": -35.3810366,
    "lon": 149.1929734,
    "geo_note": "APPROXIMATE: ArcGIS World Geocoder has no Wolsley Way (new Poplars precinct road); point is its match \"2 Wolseley Place, Jerrabomberra\" (score 95). Verify against the SSD site plan",
+   "market": "Elsewhere",
    "mw": 25.4,
    "mw_note": "25.4 MW per SSD description",
    "jobs_mw": null,
@@ -21580,6 +21842,7 @@
    "lat": -33.2612946,
    "lon": 151.447938,
    "geo_note": "geocoded with ArcGIS World Geocoder from \"30 Lucca Road, Wyong NSW 2259\" (match \"30 Lucca Road, Wyong, Central Coast, New South Wales, 2259\", score 100)",
+   "market": "Elsewhere",
    "mw": 80.0,
    "mw_note": "ESTIMATE, not a published figure. Published headline 96 MW (\"load capacity of 96 MW\", NSW portal SSD-148199991) does not say whether it is IT or total power. Estimate takes the middle case (/1.2); range runs from total power (/1.46) to IT (as stated).",
    "jobs_mw": null,
@@ -21652,6 +21915,7 @@
    "lat": -37.8020958,
    "lon": 144.6679914,
    "geo_note": "geocoded with ArcGIS World Geocoder from \"1265 Boundary Road, Tarneit VIC 3029\" (match \"1265 Boundary Road, Tarneit, Melbourne, Victoria, 3029\", score 100)",
+   "market": "Melbourne",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -21719,6 +21983,7 @@
    "lat": -10.4217,
    "lon": 105.6791,
    "geo_note": "APPROXIMATE: Flying Fish Cove settlement centroid; site not published",
+   "market": "Elsewhere",
    "mw": 4.9,
    "mw_note": "ESTIMATE, not a published figure. Published total power or demand 7 MW (energy supply requested for a \"7 MW data facility\" (Reuters, Nov 2025)) divided by 1.43, the median total-to-IT ratio across 23 projects in this register that publish both (quartiles 1.22-1.46).",
    "jobs_mw": null,
@@ -21792,6 +22057,7 @@
    "lat": -33.787,
    "lon": 150.829,
    "geo_note": "Minchinbury suburb centroid (approximate); exact site not published",
+   "market": "Sydney",
    "mw": null,
    "mw_note": "",
    "jobs_mw": null,
@@ -21850,6 +22116,1693 @@
      "n": 3,
      "url": "https://mlq.ai/data-centers/australia/",
      "desc": "MLQ.ai, Data centers in Australia — page text pasted by user 2026-12-15 — supports: \"Keppel DC Sydney 3\", under construction, no MW"
+    }
+   ]
+  },
+  {
+   "id": "coravel-mel11-12",
+   "name": "Leakes Road MEL11 and MEL12",
+   "operator": "Coravel (ACS / GIP)",
+   "state": "VIC",
+   "suburb": "Truganina",
+   "status": "under_construction",
+   "address": "114-146 Leakes Road, Truganina VIC 3029",
+   "postcode": "3029",
+   "lat": -37.83896,
+   "lon": 144.75853,
+   "geo_note": "coordinates from the Data Centre Moratorium wiki",
+   "market": "Melbourne",
+   "mw": 80.0,
+   "mw_note": "Two adjoining 40 MW buildings per CPB job ads (via DC Info); not published by the owner. The site permit allows up to 210 MW IT.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": "CPB Contractors / UGL",
+   "builder_note": "",
+   "developer": "Coravel (ACS / GIP)",
+   "planning": {
+    "authority": "Wyndham City Council",
+    "pathway": "council planning permit",
+    "ref": "WYP15036/25",
+    "lodged": "2025-03-28",
+    "determined": "2025-09-25",
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": "2028",
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2028",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "owner identified from ASIC records by a campaign wiki; Coravel has not announced the site",
+    "completion 2028 inferred from Symal package (FY27-FY28)",
+    "not the same as Microsoft MEL11 (Woods Road) or Digital Realty MEL11/MEL12"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://datacentremoratorium.net/index.php/Resources:ACS_Truganina",
+     "desc": "(accessed 2026-12-23) - permit WYP15036/25 lodged 28 Mar 2025, approved 25 Sep 2025; up to 210 MW IT (240 MVA); owner traced to ACS / GIP joint venture Coravel through ASIC records"
+    },
+    {
+     "n": 2,
+     "url": "https://www.ausnetservices.com.au/projects-and-innovation/major-projects/laverton-north-transmission-works",
+     "desc": "(accessed 2026-12-23) - AusNet 220 kV cable and substation for the site"
+    },
+    {
+     "n": 3,
+     "url": "https://dcinfo.com.au/project-leakes-road-data-centre-mel11-mel12-truganina-vic.html",
+     "desc": "(accessed 2026-12-23) - CPB 2026 job ads describe 80 MW in two adjoining 40 MW buildings; CPB/UGL joint venture; Symal package FY27-FY28"
+    },
+    {
+     "n": 4,
+     "url": "https://www.marketindex.com.au/news/asx-200-live-today-monday-14th-december",
+     "desc": "(accessed 2026-12-23) - Symal ASX release 14 Dec 2026: MEL11 and MEL12 civil and structural package, early works under way"
+    }
+   ]
+  },
+  {
+   "id": "coravel-truganina-later",
+   "name": "Leakes Road later buildings",
+   "operator": "Coravel (ACS / GIP)",
+   "state": "VIC",
+   "suburb": "Truganina",
+   "status": "approved",
+   "address": "114-146 Leakes Road, Truganina VIC 3029",
+   "postcode": "3029",
+   "lat": -37.83896,
+   "lon": 144.75853,
+   "geo_note": "coordinates from the Data Centre Moratorium wiki",
+   "market": "Melbourne",
+   "mw": 130.0,
+   "mw_note": "Permit allows up to 210 MW IT; minus the 80 MW under construction (MEL11 and MEL12).",
+   "jobs_mw": null,
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Coravel (ACS / GIP)",
+   "planning": {
+    "authority": "Wyndham City Council",
+    "pathway": "council planning permit",
+    "ref": "WYP15036/25",
+    "lodged": "2025-03-28",
+    "determined": "2025-09-25",
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "permit amendment WYP15036/25.02 would reduce building scale; the 210 MW may fall"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://datacentremoratorium.net/index.php/Resources:ACS_Truganina",
+     "desc": "(accessed 2026-12-23) - permit WYP15036/25 lodged 28 Mar 2025, approved 25 Sep 2025; up to 210 MW IT (240 MVA); owner traced to ACS / GIP joint venture Coravel through ASIC records"
+    },
+    {
+     "n": 2,
+     "url": "https://www.ausnetservices.com.au/projects-and-innovation/major-projects/laverton-north-transmission-works",
+     "desc": "(accessed 2026-12-23) - AusNet 220 kV cable and substation for the site"
+    },
+    {
+     "n": 3,
+     "url": "https://dcinfo.com.au/project-leakes-road-data-centre-mel11-mel12-truganina-vic.html",
+     "desc": "(accessed 2026-12-23) - CPB 2026 job ads describe 80 MW in two adjoining 40 MW buildings; CPB/UGL joint venture; Symal package FY27-FY28"
+    },
+    {
+     "n": 4,
+     "url": "https://www.marketindex.com.au/news/asx-200-live-today-monday-14th-december",
+     "desc": "(accessed 2026-12-23) - Symal ASX release 14 Dec 2026: MEL11 and MEL12 civil and structural package, early works under way"
+    }
+   ]
+  },
+  {
+   "id": "cdc-laverton-later",
+   "name": "Laverton later stages",
+   "operator": "CDC Data Centres",
+   "state": "VIC",
+   "suburb": "Laverton North",
+   "status": "announced",
+   "address": "20-38 Leakes Road, Laverton North VIC 3026",
+   "postcode": "3026",
+   "lat": -37.84152,
+   "lon": 144.7754,
+   "geo_note": "same as cdc-laverton-lv2",
+   "market": "Melbourne",
+   "mw": 170.0,
+   "mw_note": "CDC says the campus is over 400 MW when complete; minus LA1 (150) and LA2-LA3 (80).",
+   "jobs_mw": null,
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "CDC Data Centres",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "permit status of the later stages not checked; may already be covered by the campus permits"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://certifiedstrategic.com/maps/melbourne",
+     "desc": "(accessed 2026-12-23) - CDC Laverton 400 MW campus"
+    },
+    {
+     "n": 2,
+     "url": "https://dcinfo.com.au/projects.html",
+     "desc": "(accessed 2026-12-23) - CDC Laverton campus 400+ MW, LA1-LA3"
+    }
+   ]
+  },
+  {
+   "id": "hiq-bulla",
+   "name": "HiQ Nexus Bulla eco-hub data centre",
+   "operator": "HiQ Group",
+   "state": "VIC",
+   "suburb": "Bulla",
+   "status": "announced",
+   "address": "580 Sunbury Road, Bulla VIC 3428",
+   "postcode": "3428",
+   "lat": -37.60962,
+   "lon": 144.77817,
+   "geo_note": "coordinates from the Data Centre Moratorium wiki",
+   "market": "Melbourne",
+   "mw": 1000.0,
+   "mw_note": "\"Up to one gigawatt\" in the HiQ brochure; IT or total not stated.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "HiQ Group",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "no data centre operator named; no application found"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://sunburylife.au/hiq-expands-power-plant-proposal-to-include-data-centre-housing/",
+     "desc": "(accessed 2026-12-23) - A$15bn quarry precinct with waste-to-energy, battery, housing and a data centre of up to 1 GW; no planning or environmental approval"
+    },
+    {
+     "n": 2,
+     "url": "https://datacentremoratorium.net/index.php/Resources:HiQ_Eco-Hub",
+     "desc": "(accessed 2026-12-23) - 1 GW proposed; address and coordinates"
+    }
+   ]
+  },
+  {
+   "id": "pdg-yarraville",
+   "name": "Princeton Digital Group Yarraville",
+   "operator": "Princeton Digital Group",
+   "state": "VIC",
+   "suburb": "Yarraville",
+   "status": "announced",
+   "address": "",
+   "postcode": "3013",
+   "lat": -37.81716,
+   "lon": 144.8851,
+   "geo_note": "suburb centroid; geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Melbourne",
+   "mw": 275.0,
+   "mw_note": "Midpoint of the reported 250-300 MW, in two stages; IT or total not stated.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Princeton Digital Group",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "MW from one press column; street address not published"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://dcinfo.com.au/project-princeton-digital-group-yarraville-site-reported-vic.html",
+     "desc": "(accessed 2026-12-23) - AFR Street Talk 11 Oct 2026: exclusive talks to buy the site for about A$300m; 250-300 MW; not confirmed by the companies"
+    },
+    {
+     "n": 2,
+     "url": "https://greenstreetnews.com/article/warburg-pincus-backed-data-centre-platform-makes-300m-australian-entry/",
+     "desc": "(accessed 2026-12-23) - 8 Oct 2026: PDG Melbourne purchase of A$300m+"
+    }
+   ]
+  },
+  {
+   "id": "aws-171-leakes-road",
+   "name": "171 Leakes Road (AWS, reported)",
+   "operator": "Amazon Web Services (reported)",
+   "state": "VIC",
+   "suburb": "Truganina",
+   "status": "approved",
+   "address": "171 Leakes Road, Truganina VIC 3029",
+   "postcode": "3029",
+   "lat": -37.84036,
+   "lon": 144.75314,
+   "geo_note": "coordinates from the Data Centre Moratorium wiki",
+   "market": "Melbourne",
+   "mw": null,
+   "mw_note": "",
+   "jobs_mw": null,
+   "mw_basis": null,
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Amazon Web Services (reported)",
+   "planning": {
+    "authority": "Minister for Planning (VIC)",
+    "pathway": "Development Facilitation Program",
+    "ref": "PA2403416",
+    "lodged": "2024-12-11",
+    "determined": "2025-04-04",
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "owner and construction start not confirmed; MW not found"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/c8329f5d-6db7-ef11-b8e9-002248967430",
+     "desc": "(accessed 2026-12-23) - ministerial permit PA2403416, data centre, applicant Aurecon"
+    },
+    {
+     "n": 2,
+     "url": "https://dcinfo.com.au/project-171-leakes-road-data-centre-vic.html",
+     "desc": "(accessed 2026-12-23) - lodged 11 Dec 2024, permit issued 4 Apr 2025; owner not confirmed"
+    },
+    {
+     "n": 3,
+     "url": "https://datacentremoratorium.net/index.php/Resources:AWS_Truganina",
+     "desc": "(accessed 2026-12-23) - names AWS and Kapitol; says under construction; A$119m"
+    }
+   ]
+  },
+  {
+   "id": "mab-westmeadows",
+   "name": "MAB Westmeadows (Western Avenue)",
+   "operator": "MAB Corporation",
+   "state": "VIC",
+   "suburb": "Westmeadows",
+   "status": "approved",
+   "address": "140-204 Western Avenue, Westmeadows VIC 3049",
+   "postcode": "3049",
+   "lat": -37.67664,
+   "lon": 144.87032,
+   "geo_note": "coordinates from the Data Centre Moratorium wiki",
+   "market": "Melbourne",
+   "mw": null,
+   "mw_note": "",
+   "jobs_mw": null,
+   "mw_basis": null,
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "MAB Corporation",
+   "planning": {
+    "authority": "Minister for Planning (VIC)",
+    "pathway": "Development Facilitation Program",
+    "ref": "PA2302143",
+    "lodged": "2023-03-29",
+    "determined": "2023-12-21",
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "MW not found; may be under 5 MW"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://dcinfo.com.au/project-mab-westmeadows-data-centre-western-avenue-vic.html",
+     "desc": "(accessed 2026-12-23) - PA2302143 lodged 29 Mar 2023, issued 21 Dec 2023, utility installation (data centre)"
+    }
+   ]
+  },
+  {
+   "id": "nextdc-s1",
+   "name": "S1 Sydney",
+   "operator": "NEXTDC",
+   "state": "NSW",
+   "suburb": "Macquarie Park",
+   "status": "operational",
+   "address": "4 Eden Park Drive, Macquarie Park NSW 2113",
+   "postcode": "2113",
+   "lat": -33.78517,
+   "lon": 151.13145,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 16.0,
+   "mw_note": "NEXTDC tech specs: a 16 MW facility.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "NEXTDC",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2013,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2013",
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.nextdc.com/hubfs/2026_NEXTDC_Tech_Specs_Sydney_Data_Centres%20(1",
+     "desc": ").pdf (accessed 2026-12-23) - S1 is a 16 MW facility"
+    },
+    {
+     "n": 2,
+     "url": "https://en.wikipedia.org/wiki/NextDC",
+     "desc": "(accessed 2026-12-23) - opening years: M1 2012, S1 2013, P1 2014"
+    }
+   ]
+  },
+  {
+   "id": "nextdc-m1",
+   "name": "M1 Melbourne",
+   "operator": "NEXTDC",
+   "state": "VIC",
+   "suburb": "Port Melbourne",
+   "status": "operational",
+   "address": "826 Lorimer Street, Port Melbourne VIC 3207",
+   "postcode": "3207",
+   "lat": -37.82216,
+   "lon": 144.9322,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Melbourne",
+   "mw": 16.0,
+   "mw_note": "NEXTDC tech specs: a 16 MW facility.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "NEXTDC",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2012,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2012",
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.nextdc.com/hubfs/NXT_Tech_Specs_Melbourne_Region_240323.pdf",
+     "desc": "(accessed 2026-12-23) - M1 is a 16 MW facility"
+    },
+    {
+     "n": 2,
+     "url": "https://en.wikipedia.org/wiki/NextDC",
+     "desc": "(accessed 2026-12-23) - opening years: M1 2012, S1 2013, P1 2014"
+    }
+   ]
+  },
+  {
+   "id": "nextdc-p1",
+   "name": "P1 Perth (original building)",
+   "operator": "NEXTDC",
+   "state": "WA",
+   "suburb": "Malaga",
+   "status": "operational",
+   "address": "4 Millrose Drive, Malaga WA 6090",
+   "postcode": "6090",
+   "lat": -31.8644,
+   "lon": 115.89593,
+   "geo_note": "same as nextdc-p1-stage2",
+   "market": "Elsewhere",
+   "mw": 6.0,
+   "mw_note": "Target IT capacity 6 MW (5.5 MW at opening). The 6 MW Stage 2 is a separate row.",
+   "jobs_mw": null,
+   "mw_basis": "it",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "NEXTDC",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2014,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2014",
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://nextdc.com/hubfs/Perth_FacilityOverview.pdf",
+     "desc": "(accessed 2026-12-23) - P1 target IT capacity 6 MW"
+    },
+    {
+     "n": 2,
+     "url": "https://www.itnews.com.au/gallery/preview-nextdcs-perth-data-centre-372986",
+     "desc": "(accessed 2026-12-23) - completed P1 offers 5.5 MW IT over 3,000 m2"
+    },
+    {
+     "n": 3,
+     "url": "https://en.wikipedia.org/wiki/NextDC",
+     "desc": "(accessed 2026-12-23) - opening years: M1 2012, S1 2013, P1 2014"
+    }
+   ]
+  },
+  {
+   "id": "digico-syd1-original",
+   "name": "SYD1 West and East Stage 1 (ex Global Switch)",
+   "operator": "DigiCo Infrastructure REIT",
+   "state": "NSW",
+   "suburb": "Ultimo",
+   "status": "operational",
+   "address": "390-422 Harris Street, Ultimo NSW 2007",
+   "postcode": "2007",
+   "lat": -33.87558,
+   "lon": 151.1977,
+   "geo_note": "same as digico-syd1-expansion",
+   "market": "Sydney",
+   "mw": 29.0,
+   "mw_note": "Site was 42.5 MW IT before the expansion (EIS); minus 13.5 MW for East stages 2-3, which has its own row.",
+   "jobs_mw": null,
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "DigiCo Infrastructure REIT",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2014,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2014",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "installed IT is 26 MW for the whole site against 42.5 MW design"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/digico-syd1-data-centre-expansion",
+     "desc": "(accessed 2026-12-23) - SSD-69637456; EIS states 42.5 MW rising to 88 MW IT"
+    },
+    {
+     "n": 2,
+     "url": "https://www.datacentermap.com/australia/sydney/global-switch-sydney",
+     "desc": "(accessed 2026-12-23) - lists installed IT capacity of 26 MW"
+    }
+   ]
+  },
+  {
+   "id": "digitalrealty-syd10",
+   "name": "SYD10 (Digital Erskine Park I)",
+   "operator": "Digital Realty",
+   "state": "NSW",
+   "suburb": "Erskine Park",
+   "status": "operational",
+   "address": "1-11 Templar Road, Erskine Park NSW 2759",
+   "postcode": "2759",
+   "lat": -33.81615,
+   "lon": 150.79588,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 6.4,
+   "mw_note": "6.4 MW fully built out (Ocolo directory). Another directory gives 10 MW of power.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Digital Realty",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2012,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2012",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.ocolo.io/colocation/digital-realty/sydney-syd10",
+     "desc": "(accessed 2026-12-23) - 6.4 MW fully built-out power"
+    },
+    {
+     "n": 2,
+     "url": "https://baxtel.com/data-center/digital-realty-erskine-park-sydney",
+     "desc": "(accessed 2026-12-23) - built 2012"
+    }
+   ]
+  },
+  {
+   "id": "cdc-ec1",
+   "name": "Eastern Creek 1 (EC1)",
+   "operator": "CDC Data Centres",
+   "state": "NSW",
+   "suburb": "Eastern Creek",
+   "status": "operational",
+   "address": "17 Roberts Road, Eastern Creek NSW 2766",
+   "postcode": "2766",
+   "lat": -33.81826,
+   "lon": 150.83863,
+   "geo_note": "Geocoded from street address via NSW Spatial Services address point for 17 ROBERTS ROAD EASTERN CREEK. Address point, not building centroid; campus spans a larger lot.",
+   "market": "Sydney",
+   "mw": 6.0,
+   "mw_note": "6 MW per CDC Oct 2019 deck; DCD Dec 2022 gives 7 MW (source 7).",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "HP reported initial A$119m build, ~A$200m spent on whole Aurora site by 2012 (source 4); not specific to EC1.",
+   "builder": null,
+   "builder_note": "Original building constructed for HP (Aurora, 2011-12); head contractor not found.",
+   "developer": "Hewlett-Packard (HP Enterprise Services)",
+   "planning": {
+    "authority": "NSW Minister for Planning",
+    "pathway": "Part 3A (Major Project)",
+    "ref": "MP10_0142",
+    "lodged": null,
+    "determined": "2010-12-07",
+    "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330%2120200714T231209.227+GMT"
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": "2011-12",
+    "precision": "month",
+    "note": "EC1 is inferred to be one of the two pre-existing ex-HP/DXC data halls (source 2); HP Aurora first services 1 Dec 2011, formal opening June 2012 (source 3). SSD-10330 Assessment Report: the existing data centre 'has been in operation since 2012' (source 10)."
+   },
+   "year": "2012",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "which of the two ex-HP data storage cells is EC1 vs EC2 is not stated in the planning documents",
+    "builder of the original HP building not found"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://infratil.com/news/cdc-acquires-data-centre-facility-in-sydney-nsw/",
+     "desc": "(accessed 2026-09-27) - Infratil/CDC release 14 Dec 2018: CDC acquired DXC Technology's Eastern Creek data centre facility (~145,000 m2 site) incl. an existing operational data centre with capacity to extend to 19 MW; remainder vacant land. (Read via search snippet; direct fetch blocked by egress proxy.)"
+    },
+    {
+     "n": 2,
+     "url": "https://infratil.com/news/infratil-2019-sydney-investor-day/2019-sydney-investor-day-cdc-data-centres/",
+     "desc": "(accessed 2026-09-27) - CDC Oct 2019 investor presentation: former HP 'Aurora' centre on 15 ha acquired Dec 2018; two existing 6,000 m2 data halls - EC1 6 MW (occupied by enterprise and government clients), EC2 13 MW largely handed over with final delivery Dec 2019. (Search snippet.)"
+    },
+    {
+     "n": 3,
+     "url": "https://www.theregister.com/Print/2012/06/15/hp_aurora_data_centre/",
+     "desc": "(accessed 2026-09-27) - The Register 15 Jun 2012: HP 'Aurora' data centre at the end of Roberts Road, Eastern Creek, formally opened June 2012. (Search snippet.)"
+    },
+    {
+     "n": 4,
+     "url": "https://www.itnews.com.au/news/hp-lifts-lid-on-sydney-data-centre-304750",
+     "desc": "(accessed 2026-09-27) - iTnews 2012: HP Aurora first phase completed, first active services 1 Dec (2011); initial build A$119m, ~A$200m spent on site; plan for three separate buildings, first two with two data halls each. (Search snippet.)"
+    },
+    {
+     "n": 5,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=PDA-575%2120190510T023834.435+GMT",
+     "desc": "(accessed 2026-09-27) - Request for SEARs, 9 May 2019, prepared for Canberra Data Centres Pty Ltd: 17 Roberts Road, Eastern Creek, Lot 2 DP 1159804; SSDA for site preparation, four large warehouse (data centre) buildings, ancillary office; estimated capital investment value $506,109,930. (Search snippet; fetch blocked.) [verified 2026-09-27: PDF read directly; confirms $506,109,930 and 'Four 3 storeys warehouse facilities, providing a total of 42,170sqm'. This four-building scheme included Building E3, later removed from the SSD scope (Sept 2019), and the EIS CIV fell to $291,465,000.]"
+    },
+    {
+     "n": 6,
+     "url": "https://www.planningalerts.org.au/applications/2079307",
+     "desc": "(accessed 2026-09-27) - PlanningAlerts, 12 Aug 2021 (Blacktown City Council): request for comments re EIS, Roberts Road Data Centre SSD-10330 - 4 x 3-storey buildings, 42,170 m2 GFA, 2 office buildings; search summary associates it with Data Centre Building EC4. Postcode 2766. (Search snippet.)"
+    },
+    {
+     "n": 7,
+     "url": "https://www.datacenterdynamics.com/en/news/cdc-planning-two-more-data-center-buildings-at-eastern-creek-campus-in-sydney-australia/",
+     "desc": "(accessed 2026-09-27) - DCD, Dec 2022: EC1 7 MW, EC2 20 MW, EC3 42 MW, EC4 54 MW (total 123 MW); EC5+EC6 to add 108 MW. (Search snippet; fetch blocked.)"
+    },
+    {
+     "n": 8,
+     "url": "https://cdc.com/locations/sydney/",
+     "desc": "(accessed 2026-09-27) - CDC Sydney locations page: Eastern Creek campus has four operational data centres (EC1-EC4) and two under construction (EC5, EC6); >200 MW campus. (Search snippet.) [2026-09-27: this URL now returns 404; current page is https://cdc.com/locations/sydney-and-regional-nsw/ which says 'Eastern Creek has six operational data centres' - see new source below.]"
+    },
+    {
+     "n": 9,
+     "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Geocoded_Addressing_Theme/FeatureServer/1",
+     "desc": "accessed 2026-09-27 - NSW Spatial Services Geocoded Addressing Theme (GNAF-based address points), queried address = '17 ROBERTS ROAD EASTERN CREEK'; supports lat/lon."
+    },
+    {
+     "n": 10,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330%2120200714T231209.227+GMT",
+     "desc": "(accessed 2026-09-27) - DPIE SSD-10330 Assessment Report, July 2020 (PDF, read directly): expansion comprises Building 4 (16,979 m2), Building 5 (12,292 m2), Building 6 (12,358 m2) + outbuildings, total GFA ~42,222 m2, 22.6 m high, built in phases over up to five years (Phase A rooftop plant on Building E3; C/D/E Buildings 4/5/6); CIV $291,465,000; 'Employment 448 construction jobs and 10 operational jobs'; 'a maximum of 350 workers on-site at any given time'; existing data centre 'in operation since 2012' and continues under project approval 10_0142 (the then Minister for Planning, 7 December 2010, 'two data storage cells'); Table 1 lists complying development certificates incl. CDC-19-00160 (internal fit-out of existing facility, 19 Feb 2019), CDC-19-01090 (groundworks and first floor slab for Building E3, 26 Jul 2019), CDC-19-01613 (construction of Building E3 to 15 m, 25 Oct 2019); construction of Building E3 'currently underway'."
+    },
+    {
+     "n": 11,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330-MOD-1%2120240417T064710.248+GMT",
+     "desc": "(accessed 2026-09-27) - SSD-10330-Mod-1 Assessment Report (DPHI, PDF read directly): lodged 8 Dec 2023, approved 17 Apr 2024; Buildings 5 and 6 increased from three to four storeys, GFA Building 5 22,650 -> 27,835 m2 and Building 6 22,636 -> 27,675 m2; 'Phases A, B and G have been fully constructed, whereas Phases C (back-up generator not yet constructed) and E (Building 6 not yet constructed) are partly constructed and operational. Phases D and F have not commenced construction.'; related approvals incl. CDC-21-00315 ('CDC 1 - Extension and internal alterations', 25 Feb 2021), CDC-21-00681 (Building E3 fit out, 20 Apr 2021), CDC-21-00942 ('CDC2 - Completion of Construction including fit out and essential services', 21 May 2021), CDC-21-01145 ('Construction of a Data Center - Building EC3', 23 Jun 2021), CDC-23-01195 (office space in EC1, 10 Aug 2023)."
+    },
+    {
+     "n": 12,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330-MOD-2%2120250924T112520.656+GMT",
+     "desc": "(accessed 2026-09-27) - SSD-10330 Mod 2 Modification Report (Urbis, Sept 2025, PDF read directly): Building 4 'has been constructed'; Buildings 5 and 6 'currently under construction'; generators west of EC6 serving EC5 and EC6; describes original approval as 'Part 3A approval, MP10_0142 (approved 7 December 2012)'."
+    },
+    {
+     "n": 13,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10330%2120191128T052134.408+GMT",
+     "desc": "(accessed 2026-09-27) - SSD-10330 EIS (Urbis, dated 22 Nov 2019, PDF read directly): CIV $291,465,000; staffing 'up to 10 full time equivalent job and 6 contract jobs' (Operational Management Staff 6, Security Guards 4; Maintenance Contractors 6 part-time); 'It is estimated that a total of 448 construction job will be created'; Building E3 removed from SSD scope and built under Complying Development Certificates (groundworks/slab CDC certified by Certis Pty Ltd 26 Jul 2019) 'to facilitate commencement of operation on the 1st of September 2020'; additional electrical demand for Buildings 4, 5 & 6 'approximately 100MVA'; 157.2 MVA load application lodged with Endeavour Energy."
+    },
+    {
+     "n": 14,
+     "url": "https://cdc.com/locations/sydney-and-regional-nsw/",
+     "desc": "(accessed 2026-09-27) - CDC Sydney and regional NSW page (fetched directly; the old /locations/sydney/ URL now returns 404): 'Eastern Creek has six operational data centres'; campus 'over 200 MW of capacity'. No per-building MW or dates."
+    },
+    {
+     "n": 15,
+     "url": "https://www.datacenterdynamics.com/en/news/cdc-planning-two-more-data-center-buildings-at-eastern-creek-campus-in-sydney-australia/",
+     "desc": "(accessed 2026-12-23) - EC1 7 MW (DCD); CDC 2019 deck gives 6 MW"
+    }
+   ]
+  },
+  {
+   "id": "cdc-fy1",
+   "name": "CDC Fyshwick 1 (FY1)",
+   "operator": "CDC Data Centres",
+   "state": "ACT",
+   "suburb": "Fyshwick",
+   "status": "operational",
+   "address": "2 Leonora Street, Fyshwick ACT 2609 (Block 6 Section 85 Fyshwick)",
+   "postcode": "2609",
+   "lat": -35.33755,
+   "lon": 149.18227,
+   "geo_note": "Changed 2026-09-27 to the centroid of ACT cadastre Block 6 Section 85 Fyshwick (2 Leonora St) from ACTmapi ACTGOV_BLOCKS (outSR=4326), because FY1 appears to be on that block. Previous value -35.33804,149.18315 was the ArcGIS geocode of the campus address 11 Tom Price St (Block 7, the FY2 building), ~60 m away",
+   "market": "Elsewhere",
+   "mw": 18.0,
+   "mw_note": "'one Fyshwick facility with 18 MW capacity' (GovTechReview/iTWire/Canberra Times Aug 2017); CDC lists Fyshwick campus FY1+FY2 at 45 MW operating",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": 110.0,
+   "cost_note": "A+P Leemhuis project page lists '$110M' - builder's project value, not confirmed as total capex",
+   "builder": "A+P Leemhuis Builders",
+   "builder_note": "builder's project page: 'Construction of a new purpose built data storage facility for CDC Data Centres. It was the first TIA-942 approved facility in Australia'; supervised all trades",
+   "developer": "CDC Data Centres",
+   "planning": {
+    "authority": "ACT Planning and Land Authority",
+    "pathway": "Development application (ACT Planning and Development Act 2007)",
+    "ref": "DA 201323908",
+    "lodged": "2013-07-24",
+    "determined": "2013-11-11",
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": "2013",
+    "precision": "year",
+    "note": "CDC About us timeline: '2013 Fyshwick campus - Construction of FY1 commences'"
+   },
+   "end": {
+    "value": "2015",
+    "precision": "year",
+    "note": "CDC Mar 2026 investor presentation timeline: '2015 Fyshwick - Fyshwick 1 becomes operational'. Earlier search snippet said January 2014; either way before the 2018-09-01 cutoff"
+   },
+   "year": "2015",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "FY1 address/lat-lon (2 Leonora St, Block 6 Sec 85) inferred from block size and DA register, not confirmed by CDC",
+    "planning DA 201323908 probable only"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://cdc.com/locations/canberra/",
+     "desc": "CDC Data Centres - Canberra locations. (accessed 2026-09-27). Supports: Fyshwick campus (FY1 + FY2) 45 MW operating, developer"
+    },
+    {
+     "n": 2,
+     "url": "https://apleemhuis.com.au/projects/cdc-fyshwick/",
+     "desc": "A+P Leemhuis Builders - Canberra Data Centre, Fyshwick. (accessed 2026-09-27). Supports: builder, '$110M', 12,000 m2 building on 12,000 m2 block (no dates on page)"
+    },
+    {
+     "n": 3,
+     "url": "https://www.datacenterdynamics.com/en/news/canberra-data-centres-breaks-ground-on-20mw-facility/",
+     "desc": "DCD - Canberra Data Centres breaks ground on 20MW facility (2017). (accessed 2026-09-27). Supports: existing Fyshwick 18 MW (search snippet; DCD returns 403)"
+    },
+    {
+     "n": 4,
+     "url": "https://www.govtechreview.com.au/content/gov-datacentre/news/cdc-creates-fifth-act-data-centre-1099261972",
+     "desc": "GovTechReview - CDC creates fifth ACT data centre (28 Aug 2017). (accessed 2026-09-27). Supports: 'one Fyshwick facility with 18 MW capacity'"
+    },
+    {
+     "n": 5,
+     "url": "https://cdc.com/about-us/",
+     "desc": "CDC Data Centres - About us (timeline). (accessed 2026-09-27). Supports: '2012 Fyshwick site acquired', '2013 Construction of FY1 commences'"
+    },
+    {
+     "n": 6,
+     "url": "https://investorpa.com/announcement-pdf/20260326/273536.pdf",
+     "desc": "CDC Investor Presentation, 26 March 2026. (accessed 2026-09-27). Supports: '2015 Fyshwick - Fyshwick 1 becomes operational' (p.6)"
+    },
+    {
+     "n": 7,
+     "url": "https://services1.arcgis.com/E5n4f1VY84i0xSjy/arcgis/rest/services/ACTGOV_BLOCKS/FeatureServer/0/query",
+     "desc": "ACTmapi ArcGIS REST - ACTGOV_BLOCKS and ACTGOV_COMPLETED_DEVELOPMENT_APPLICATIONS layers (Fyshwick Section 85 Blocks 6 and 7). (accessed 2026-09-27). Supports: Block 6 Sec 85 = 2 Leonora St (12,564 sqm) and Block 7 Sec 85 = 11 Tom Price St, block centroid lat/lon, DA 201323908 dates"
+    },
+    {
+     "n": 8,
+     "url": "https://cdc.com/locations/canberra/",
+     "desc": "(accessed 2026-12-23) - Fyshwick campus FY1 and FY2 45 MW operating"
+    }
+   ]
+  },
+  {
+   "id": "cdc-hume-hu1-hu2",
+   "name": "CDC Hume 1 and 2 (HU1, HU2)",
+   "operator": "CDC Data Centres",
+   "state": "ACT",
+   "suburb": "Hume",
+   "status": "operational",
+   "address": "54 Sheppard Street, Hume ACT 2620",
+   "postcode": "2620",
+   "lat": -35.38886,
+   "lon": 149.16782,
+   "geo_note": "same as cdc-hume-hu3",
+   "market": "Elsewhere",
+   "mw": 12.0,
+   "mw_note": "Hume Campus One is 21 MW operating (CDC); minus HU3 at 9 MW. Split between HU1 and HU2 not published.",
+   "jobs_mw": null,
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "CDC Data Centres",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2011,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2011",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://cdc.com/locations/canberra/",
+     "desc": "(accessed 2026-12-23) - Hume Campus One (HU1, HU2, HU3) 21 MW operating"
+    }
+   ]
+  },
+  {
+   "id": "equinix-sy6",
+   "name": "Equinix SY6 (ex Metronode Silverwater)",
+   "operator": "Equinix",
+   "state": "NSW",
+   "suburb": "Silverwater",
+   "status": "operational",
+   "address": "8-14 Egerton Street, Silverwater NSW 2128",
+   "postcode": "2128",
+   "lat": -33.83668,
+   "lon": 151.05328,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 9.0,
+   "mw_note": "Whole site 9 MW IT at full build.",
+   "jobs_mw": null,
+   "mw_basis": "it",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Equinix",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2013,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2013",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.technologydecisions.com.au/content/data-centres/article/nsw-government-expands-silverwater-data-centre-423329573",
+     "desc": "(accessed 2026-12-23) - site 9 MW IT at full build"
+    },
+    {
+     "n": 2,
+     "url": "https://baxtel.com/data-center/equinix-sy6",
+     "desc": "(accessed 2026-12-23) - site record"
+    }
+   ]
+  },
+  {
+   "id": "equinix-me4",
+   "name": "Equinix ME4 (ex Metronode Melbourne 2), original building",
+   "operator": "Equinix",
+   "state": "VIC",
+   "suburb": "Derrimut",
+   "status": "operational",
+   "address": "2 Davis Court, Derrimut VIC 3026",
+   "postcode": "3026",
+   "lat": -37.78837,
+   "lon": 144.78616,
+   "geo_note": "same as equinix-me4-stage2",
+   "market": "Melbourne",
+   "mw": 12.0,
+   "mw_note": "Up to 12 MW IT in 14 modular halls (iTnews, 2012). The 2017 expansion is a separate row.",
+   "jobs_mw": null,
+   "mw_basis": "it",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Equinix",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2012,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2012",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "Icon gives an ultimate designed capacity of 18 MW, possibly for the whole site; then this row would be 10.4 MW"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.itnews.com.au/news/metronode-opens-second-melbourne-data-centre-310603",
+     "desc": "(accessed 2026-12-23) - opened 2012; up to 12 MW IT"
+    }
+   ]
+  },
+  {
+   "id": "equinix-sy3",
+   "name": "Equinix SY3",
+   "operator": "Equinix",
+   "state": "NSW",
+   "suburb": "Alexandria",
+   "status": "operational",
+   "address": "47 Bourke Road, Alexandria NSW 2015",
+   "postcode": "2015",
+   "lat": -33.91174,
+   "lon": 151.19288,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 11.0,
+   "mw_note": "ESTIMATE, not a published figure. 6,894 m2 of colocation space at the density of the neighbouring SY4 (12 MW over 7,445 m2). Low confidence: SY3 is older and may be less dense.",
+   "jobs_mw": null,
+   "mw_basis": "estimate",
+   "mw_est": {
+    "low": 6.0,
+    "high": 13.0,
+    "method": "colocation area x SY4 density"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Equinix",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2014,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2014",
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "mw_it is an estimate; Equinix does not publish MW for SY3"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy3",
+     "desc": "(accessed 2026-12-23) - colocation space 6,894 m2"
+    },
+    {
+     "n": 2,
+     "url": "https://investor.equinix.com/news-events/press-releases/detail/539/equinix-completes-expansion-of-third-sydney-data-center",
+     "desc": "(accessed 2026-12-23) - final phase completed 2014"
+    },
+    {
+     "n": 3,
+     "url": "https://baxtel.com/data-center/equinix-sydney-sy3",
+     "desc": "(accessed 2026-12-23) - built 2011"
+    }
+   ]
+  },
+  {
+   "id": "macquarie-ic2",
+   "name": "Intellicentre 2 (IC2)",
+   "operator": "Macquarie Data Centres",
+   "state": "NSW",
+   "suburb": "Macquarie Park",
+   "status": "operational",
+   "address": "17-23 Talavera Road, Macquarie Park NSW 2113",
+   "postcode": "2113",
+   "lat": -33.78084,
+   "lon": 151.12728,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 6.0,
+   "mw_note": "6 MW IT load; 10 MW total load.",
+   "jobs_mw": null,
+   "mw_basis": "it",
+   "mw_est": null,
+   "mw_grid": 10.0,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Macquarie Data Centres",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2012,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2012",
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.macquariedatacentres.com/data-centres/sydney-ic2-data-centre/",
+     "desc": "(accessed 2026-12-23) - 6 MW IT load"
+    },
+    {
+     "n": 2,
+     "url": "https://www.macquariedatacentres.com/assets/wp-content/uploads/sites/5/2021/03/Data-Centres-Data-Sheet-IC2-Specs.pdf",
+     "desc": "(accessed 2026-12-23) - 10 MW total load"
+    }
+   ]
+  },
+  {
+   "id": "dci-syd01",
+   "name": "DCI SYD01",
+   "operator": "DCI Data Centers",
+   "state": "NSW",
+   "suburb": "Eastern Creek",
+   "status": "operational",
+   "address": "90 Peter Brock Drive, Eastern Creek NSW 2766",
+   "postcode": "2766",
+   "lat": -33.80506,
+   "lon": 150.88637,
+   "geo_note": "same as dci-syd03",
+   "market": "Sydney",
+   "mw": 7.2,
+   "mw_note": "Existing power consumption 7.2 MW per the SSD-21342738 assessment report. Directories say about 11 MW installed.",
+   "jobs_mw": null,
+   "mw_basis": "headline",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "DCI Data Centers",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2010,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2010",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "planning figure is power consumption, not IT load"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-21342738%2120230901T061348.447+GMT",
+     "desc": "(accessed 2026-12-23) - existing 7.2 MW + 32 MW expansion = 39.2 MW"
+    },
+    {
+     "n": 2,
+     "url": "https://baxtel.com/data-center/dci-sydney-eastern-creek",
+     "desc": "(accessed 2026-12-23) - building dated 2010; about 11 MW"
+    }
+   ]
+  },
+  {
+   "id": "dataspace-greystanes",
+   "name": "Dataspace Western Sydney (ex Fujitsu)",
+   "operator": "Dataspace (Next Capital)",
+   "state": "NSW",
+   "suburb": "Greystanes",
+   "status": "operational",
+   "address": "Greystanes NSW 2145",
+   "postcode": "2145",
+   "lat": -33.82435,
+   "lon": 150.94751,
+   "geo_note": "suburb centroid; geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 7.0,
+   "mw_note": "7 MW IT stated at the November 2026 launch. Fujitsu marketed 92 MW as an ultimate capacity.",
+   "jobs_mw": null,
+   "mw_basis": "it",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Dataspace (Next Capital)",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "opening year not confirmed (believed about 2012)"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://capacityglobal.com/news/dataspace-data-centres-australia/",
+     "desc": "(accessed 2026-12-23) - Greystanes 7 MW of 14.5 MW IT"
+    },
+    {
+     "n": 2,
+     "url": "https://datacenterdynamics.com/en/news/next-capital-launches-new-australian-data-center-firm-dataspace",
+     "desc": "(accessed 2026-12-23) - 7 MW over 9,000 m2"
+    }
+   ]
+  },
+  {
+   "id": "telstra-clayton",
+   "name": "Telstra Clayton",
+   "operator": "Telstra InfraCo",
+   "state": "VIC",
+   "suburb": "Clayton",
+   "status": "operational",
+   "address": "1822 Dandenong Road, Clayton VIC 3168",
+   "postcode": "3168",
+   "lat": -37.91815,
+   "lon": 145.13245,
+   "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Melbourne",
+   "mw": 10.0,
+   "mw_note": "Total power capacity 10 MW, dual fed. IT load not published.",
+   "jobs_mw": null,
+   "mw_basis": "total",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Telstra InfraCo",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": 2012,
+    "precision": "year",
+    "note": ""
+   },
+   "year": "2012",
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://infraco.telstra.com.au/content/dam/infraco/pdf/telstra-infraco-data-centre-colocation-datasheet.pdf",
+     "desc": "(accessed 2026-12-23) - 10 MW total, 6,208 m2, PUE 1.62"
+    },
+    {
+     "n": 2,
+     "url": "https://baxtel.com/data-center/telstra-clayton-campus",
+     "desc": "(accessed 2026-12-23) - built 2012"
+    }
+   ]
+  },
+  {
+   "id": "telstra-st-leonards",
+   "name": "Telstra St Leonards",
+   "operator": "Telstra InfraCo",
+   "state": "NSW",
+   "suburb": "St Leonards",
+   "status": "operational",
+   "address": "4A Herbert Street, St Leonards NSW 2065",
+   "postcode": "2065",
+   "lat": -33.82359,
+   "lon": 151.19628,
+   "geo_note": "suburb centroid; geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
+   "market": "Sydney",
+   "mw": 10.0,
+   "mw_note": "Total power capacity 10 MW, dual fed. IT load not published.",
+   "jobs_mw": null,
+   "mw_basis": "total",
+   "mw_est": null,
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "",
+   "builder": null,
+   "builder_note": "",
+   "developer": "Telstra InfraCo",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": ""
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "opening year not found"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://infraco.telstra.com.au/content/dam/infraco/pdf/telstra-infraco-data-centre-colocation-datasheet.pdf",
+     "desc": "(accessed 2026-12-23) - 10 MW, 5,669 m2"
+    },
+    {
+     "n": 2,
+     "url": "https://www.peeringdb.com/fac/15835",
+     "desc": "(accessed 2026-12-23) - address"
     }
    ]
   }

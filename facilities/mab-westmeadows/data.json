@@ -1,0 +1,112 @@
+{
+ "id": "mab-westmeadows",
+ "name": "MAB Westmeadows (Western Avenue)",
+ "operator": "MAB Corporation",
+ "status": "approved",
+ "location": {
+  "address": {
+   "value": "140-204 Western Avenue, Westmeadows VIC 3049",
+   "source": 1,
+   "note": ""
+  },
+  "suburb": "Westmeadows",
+  "state": "VIC",
+  "postcode": {
+   "value": "3049",
+   "source": null,
+   "note": "suburb postcode"
+  },
+  "lat": {
+   "value": -37.67664,
+   "source": null,
+   "note": "coordinates from the Data Centre Moratorium wiki"
+  },
+  "lon": {
+   "value": 144.87032,
+   "source": null,
+   "note": "see lat note"
+  }
+ },
+ "builder": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "developer": {
+  "value": "MAB Corporation",
+  "source": 1,
+  "note": ""
+ },
+ "mw_it": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "mw_grid": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "cost_aud_m": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "planning": {
+  "authority": {
+   "value": "Minister for Planning (VIC)",
+   "source": null,
+   "note": ""
+  },
+  "pathway": {
+   "value": "Development Facilitation Program",
+   "source": null,
+   "note": ""
+  },
+  "reference": {
+   "value": "PA2302143",
+   "source": null,
+   "note": ""
+  },
+  "lodged": {
+   "value": "2023-03-29",
+   "source": null,
+   "note": ""
+  },
+  "determined": {
+   "value": "2023-12-21",
+   "source": null,
+   "note": "",
+   "precision": "day"
+  },
+  "url": null
+ },
+ "jobs_construction": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_construction_other": [],
+ "jobs_operational": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "jobs_operational_other": [],
+ "construction_start": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "precision": null
+ },
+ "construction_end": {
+  "value": null,
+  "source": null,
+  "note": "",
+  "precision": null
+ },
+ "last_checked": "2026-12-23",
+ "open_questions": [
+  "MW not found; may be under 5 MW"
+ ]
+}

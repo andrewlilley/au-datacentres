@@ -253,3 +253,32 @@ cdc-mp5,status-review,mw_it -> 112 (560MW campus split; owner decision),,2026-12
 cdc-beard-be2,status-review,status->approved (DA decision 2026-09-29),,2026-12-23
 cdc-mp1,status-review,row merged into cdc-mp2; MP2-MP5 at 140MW each,,2026-12-23
 cdc-kc1,status-review,mw_it 144->1008 (KC1-KC6),,2026-12-23
+airtrunk-donnybrook-road,melbourne-gap+pre-2016,mw_it 379 -> 1000 (1 GW reported; AirTrunk has not published it),,2026-12-23
+galileo-clyde-north,melbourne-gap+pre-2016,"mw_it 85 -> 488 IT; council refused 8 Dec 2026, developer appealed to VCAT, so kept as lodged",,2026-12-23
+zerra-campbellfield,melbourne-gap+pre-2016,mw_it 83 -> 235 (336 MW total power / 1.43),,2026-12-23
+hyperdc-mbl1,melbourne-gap+pre-2016,renamed; CDC confirmed the project 11 Dec 2026,,2026-12-23
+goodman-craigieburn,melbourne-gap+pre-2016,"200 MW campus figure seen on DCPulse and a campaign wiki; not used, as permit PA2403014 covers only 20,359 m2",,2026-12-23
+aws-ferris-road,melbourne-gap+pre-2016,announced -> under_construction: permit issued 3 Oct 2024 and three trackers report construction; MW not published,,2026-12-23
+coravel-mel11-12,melbourne-gap+pre-2016,"new row: First two buildings; early works under way Dec 2026. End date is the Symal package window (FY28), not an owner date",,2026-12-23
+coravel-truganina-later,melbourne-gap+pre-2016,new row: Rest of the 210 MW IT permit; no sign of a start. A section 72 amendment to reduce building scale is under review,,2026-12-23
+cdc-laverton-later,melbourne-gap+pre-2016,new row: Remainder of the 400 MW campus; not started,,2026-12-23
+hiq-bulla,melbourne-gap+pre-2016,"new row: Speculative: a landowner proposal with no operator, customer or application found",,2026-12-23
+pdg-yarraville,melbourne-gap+pre-2016,new row: Press reports of a site purchase; no application found,,2026-12-23
+aws-171-leakes-road,melbourne-gap+pre-2016,"new row: MW not published. A campaign wiki says construction has started; not confirmed, so listed as approved",,2026-12-23
+mab-westmeadows,melbourne-gap+pre-2016,new row: MW not published; construction status unknown,,2026-12-23
+nextdc-s1,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+nextdc-m1,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+nextdc-p1,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+digico-syd1-original,melbourne-gap+pre-2016,"new row: West opened about 2001, East stage 1 in 2014. DigiCo lists 26 MW installed for the whole site; the register uses design capacity",,2026-12-23
+digitalrealty-syd10,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+cdc-ec1,melbourne-gap+pre-2016,new row: Ex HP Aurora hall. Back in scope when the 2016 cutoff was dropped,,2026-12-23
+cdc-fy1,melbourne-gap+pre-2016,new row: Back in scope when the 2016 cutoff was dropped,,2026-12-23
+cdc-hume-hu1-hu2,melbourne-gap+pre-2016,"new row: HU1 opened 2008, HU2 2011. One row because the split is not published",,2026-12-23
+equinix-sy6,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+equinix-me4,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+equinix-sy3,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+macquarie-ic2,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+dci-syd01,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+dataspace-greystanes,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23
+telstra-clayton,melbourne-gap+pre-2016,"new row: Building owned by Centuria. Older site, added when the 2016 cutoff was dropped",,2026-12-23
+telstra-st-leonards,melbourne-gap+pre-2016,"new row: Older site, added when the 2016 cutoff was dropped",,2026-12-23

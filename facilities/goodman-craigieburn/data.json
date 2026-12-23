@@ -1,126 +1,127 @@
 {
-  "id": "goodman-craigieburn",
-  "name": "80 Kinloch Court",
-  "operator": "Goodman Group",
-  "status": "approved",
-  "location": {
-    "address": {
-      "value": "80 Kinloch Court, Craigieburn VIC 3064",
-      "source": 6,
-      "note": "Lot 18 on PS205835U; site 142,398 sqm (~14 ha) at Kinloch Court / Brookville Drive, within 'Kinetic Business Park' (source 6)"
-    },
-    "suburb": "Craigieburn",
-    "state": "VIC",
-    "postcode": {
-      "value": "3064",
-      "source": 1,
-      "note": ""
-    },
-    "lat": {
-      "value": -37.56478,
-      "source": 5,
-      "note": "geocoded: Nominatim address point 80B Kinloch Court, Craigieburn (nearest match to 80 Kinloch Ct)"
-    },
-    "lon": {
-      "value": 144.95114,
-      "source": 5,
-      "note": "see lat note"
-    }
+ "id": "goodman-craigieburn",
+ "name": "80 Kinloch Court",
+ "operator": "Goodman Group",
+ "status": "approved",
+ "location": {
+  "address": {
+   "value": "80 Kinloch Court, Craigieburn VIC 3064",
+   "source": 6,
+   "note": "Lot 18 on PS205835U; site 142,398 sqm (~14 ha) at Kinloch Court / Brookville Drive, within 'Kinetic Business Park' (source 6)"
   },
-  "builder": {
-    "value": null,
-    "source": null,
-    "note": ""
+  "suburb": "Craigieburn",
+  "state": "VIC",
+  "postcode": {
+   "value": "3064",
+   "source": 1,
+   "note": ""
   },
-  "developer": {
-    "value": "Goodman Group",
-    "source": 2,
-    "note": "attribution from third-party directories only (datacenters.com, Baxtel); applicant redacted in the delegate report. Alternative: Maribyrnong River Waterkeepers position statement (Sep 2025) calls it 'Amazon Planning Permit No. PA2403014' (source 7). Baxtel places its 'Goodman: Craigieburn' in Amaroo Business Park, which may be a different site"
+  "lat": {
+   "value": -37.56478,
+   "source": 5,
+   "note": "geocoded: Nominatim address point 80B Kinloch Court, Craigieburn (nearest match to 80 Kinloch Ct)"
   },
-  "mw_it": {
-    "value": 38,
-    "basis": "estimate",
-    "low": 30,
-    "high": 48,
-    "method": "floor area / 540 m2 per MW",
-    "source": null,
-    "note": "ESTIMATE, not a published figure. Published GFA 20,359 m2 (two data centre buildings 8,449 + 11,910 m2 (delegate report); shared 8,000 m2 substation) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence."
+  "lon": {
+   "value": 144.95114,
+   "source": 5,
+   "note": "see lat note"
+  }
+ },
+ "builder": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "developer": {
+  "value": "Goodman Group",
+  "source": 2,
+  "note": "attribution from third-party directories only (datacenters.com, Baxtel); applicant redacted in the delegate report. Alternative: Maribyrnong River Waterkeepers position statement (Sep 2025) calls it 'Amazon Planning Permit No. PA2403014' (source 7). Baxtel places its 'Goodman: Craigieburn' in Amaroo Business Park, which may be a different site"
+ },
+ "mw_it": {
+  "value": 38,
+  "basis": "estimate",
+  "low": 30,
+  "high": 48,
+  "method": "floor area / 540 m2 per MW",
+  "source": null,
+  "note": "ESTIMATE, not a published figure. Published GFA 20,359 m2 (two data centre buildings 8,449 + 11,910 m2 (delegate report); shared 8,000 m2 substation) divided by ~540 m2 per IT MW (range 421-690, from CDC Maddington and DigiCo SYD1 East). Low confidence."
+ },
+ "mw_grid": {
+  "value": null,
+  "source": null,
+  "note": ""
+ },
+ "cost_aud_m": {
+  "value": null,
+  "source": null,
+  "note": "delegate report only confirms DFP eligibility (cost >= $20m); a Quantity Surveyor Report (Linesight, 15 Mar 2024) was lodged but the figure is not in the report"
+ },
+ "planning": {
+  "authority": {
+   "value": "Minister for Planning (DTP)",
+   "source": 6,
+   "note": "lodged under Clause 53.22 (Significant Economic Development), Category 1; determined under delegation"
   },
-  "mw_grid": {
-    "value": null,
-    "source": null,
-    "note": ""
+  "pathway": {
+   "value": "Development Facilitation Program (DFP)",
+   "source": 6,
+   "note": "DFP enquiry 24 Jan 2024; pre-application meeting 1 Mar 2024"
   },
-  "cost_aud_m": {
-    "value": null,
-    "source": null,
-    "note": "delegate report only confirms DFP eligibility (cost >= $20m); a Quantity Surveyor Report (Linesight, 15 Mar 2024) was lodged but the figure is not in the report"
+  "reference": {
+   "value": "PA2403014",
+   "source": 6,
+   "note": ""
   },
-  "planning": {
-    "authority": {
-      "value": "Minister for Planning (DTP)",
-      "source": 6,
-      "note": "lodged under Clause 53.22 (Significant Economic Development), Category 1; determined under delegation"
-    },
-    "pathway": {
-      "value": "Development Facilitation Program (DFP)",
-      "source": 6,
-      "note": "DFP enquiry 24 Jan 2024; pre-application meeting 1 Mar 2024"
-    },
-    "reference": {
-      "value": "PA2403014",
-      "source": 6,
-      "note": ""
-    },
-    "lodged": {
-      "value": "2024-06-28",
-      "source": 6,
-      "precision": "day",
-      "note": "formal lodgement; further information received 5 Sep 2024"
-    },
-    "determined": {
-      "value": "2024-10-04",
-      "source": 1,
-      "precision": "day",
-      "note": "register decision date 4/10/2024 (search snippet only; register blocked); delegate report records approval to determine under delegation on 9 Sep 2024 and recommends issue; master.csv had 17 Sep 2024; a further decision dated 20/8/2025 (likely amendment)"
-    },
-    "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/2b5ec06b-0b35-ef11-8e4e-002248969b00"
+  "lodged": {
+   "value": "2024-06-28",
+   "source": 6,
+   "precision": "day",
+   "note": "formal lodgement; further information received 5 Sep 2024"
   },
-  "jobs_construction": {
-    "value": null,
-    "source": null,
-    "basis": null,
-    "scope": null,
-    "note": ""
+  "determined": {
+   "value": "2024-10-04",
+   "source": 1,
+   "precision": "day",
+   "note": "register decision date 4/10/2024 (search snippet only; register blocked); delegate report records approval to determine under delegation on 9 Sep 2024 and recommends issue; master.csv had 17 Sep 2024; a further decision dated 20/8/2025 (likely amendment)"
   },
-  "jobs_construction_other": [],
-  "jobs_operational": {
-    "value": null,
-    "source": null,
-    "basis": null,
-    "scope": null,
-    "note": ""
-  },
-  "jobs_operational_other": [],
-  "construction_start": {
-    "value": null,
-    "source": null,
-    "precision": null,
-    "note": ""
-  },
-  "construction_end": {
-    "value": null,
-    "source": null,
-    "precision": null,
-    "note": ""
-  },
-  "last_checked": "2026-11-18",
-  "open_questions": [
-    "developer: Goodman (directories) vs Amazon (Waterkeepers statement); applicant redacted",
-    "exact decision date (4 Oct 2024 vs 17 Sep 2024) unverified; 20 Aug 2025 decision unexplained",
-    "Feb 2026 Craigieburn data centre site sale (~$40m, Green Street) may relate to this site",
-    "MW, cost, jobs not found",
-    "construction status unknown",
-    "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears"
-  ]
+  "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/2b5ec06b-0b35-ef11-8e4e-002248969b00"
+ },
+ "jobs_construction": {
+  "value": null,
+  "source": null,
+  "basis": null,
+  "scope": null,
+  "note": ""
+ },
+ "jobs_construction_other": [],
+ "jobs_operational": {
+  "value": null,
+  "source": null,
+  "basis": null,
+  "scope": null,
+  "note": ""
+ },
+ "jobs_operational_other": [],
+ "construction_start": {
+  "value": null,
+  "source": null,
+  "precision": null,
+  "note": ""
+ },
+ "construction_end": {
+  "value": null,
+  "source": null,
+  "precision": null,
+  "note": ""
+ },
+ "last_checked": "2026-12-23",
+ "open_questions": [
+  "developer: Goodman (directories) vs Amazon (Waterkeepers statement); applicant redacted",
+  "exact decision date (4 Oct 2024 vs 17 Sep 2024) unverified; 20 Aug 2025 decision unexplained",
+  "Feb 2026 Craigieburn data centre site sale (~$40m, Green Street) may relate to this site",
+  "MW, cost, jobs not found",
+  "construction status unknown",
+  "mw_it is an estimate (floor area / 540 m2 per MW); replace with a published IT figure if one appears",
+  "directories give 200 MW for the campus; the permit covers two buildings of 20,359 m2, so the 38 MW estimate is kept until Goodman publishes a figure"
+ ]
 }
