@@ -1,0 +1,112 @@
+{
+  "id": "nextdc-s6-expansion",
+  "name": "NEXTDC S6 Sydney - expansion",
+  "operator": "NEXTDC",
+  "status": "under_construction",
+  "location": {
+    "address": {
+      "value": "3 Broadcast Way, Artarmon NSW 2064",
+      "source": 2,
+      "note": "the address comes from third-party listings (datacentermap, datacenterHawk); NEXTDC's ASX release did not name the address"
+    },
+    "suburb": "Artarmon",
+    "state": "NSW",
+    "postcode": {
+      "value": "2064",
+      "source": 2
+    },
+    "lat": {
+      "value": -33.81944,
+      "source": 5,
+      "note": "geocoded: address point for 3 Broadcast Way"
+    },
+    "lon": {
+      "value": 151.18602,
+      "source": 5,
+      "note": "see lat"
+    }
+  },
+  "builder": {
+    "value": null,
+    "source": null,
+    "note": "core-and-shell builder unknown"
+  },
+  "developer": {
+    "value": "Lindsay Bennelong Developments",
+    "source": 7,
+    "note": "DA 2018/273 applicant (Lindsay Bennelong Developments Pty Ltd). Land owners at lodgement: Gore Hill Developments No 1, 2 and 3 Pty Ltd; owner at the 2019 modification: GH Cloud Management Pty Ltd (source 3). The modification report says the building 'will be operated concurrently with the existing Keppel data centre at 5 Broadcast Way'. Vendor to NEXTDC (Mar 2024) not named"
+  },
+  "mw_it": {
+    "value": 10.8,
+    "source": 9,
+    "basis": "derived",
+    "note": "13.5MW planned minus 2.7MW built; all 10.8MW in progress at 30 Jun 2026"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": "not found separately; see nextdc-s6"
+  },
+  "planning": {
+    "authority": {
+      "value": "Sydney North Planning Panel",
+      "source": 7,
+      "note": "Willoughby Council DA determined by the regional panel (panel ref PPS-2018SNH049; modification PPSSNH-23)"
+    },
+    "pathway": {
+      "value": "Regionally significant DA (council DA determined by planning panel)",
+      "source": 6,
+      "note": "CIV over $30 million"
+    },
+    "reference": {
+      "value": "DA 2018/273",
+      "source": 6,
+      "note": "Willoughby DA for 'construction of a high technology industrial building for use as a purpose built data centre' at 3 Broadcast Way (Lot 3 DP 270714): four-storey building, data halls on floors 1, 2 and 4, 1,802 racks. Modified by DA 2018/273/A (lodged 13 Aug 2019, SNPP meeting 19 Feb 2020). An earlier DA 2014/223 (JRPP, CIV $24.64m) for a data centre on the same lot was superseded"
+    },
+    "lodged": {
+      "value": "2018-08-22",
+      "source": 6,
+      "note": "lodgement date on the planning panel page and in the assessment report"
+    },
+    "determined": {
+      "value": "2018-12-21",
+      "source": 7,
+      "note": "approved by SNPP, papers circulated electronically 14-21 Dec 2018 (Determination and Statement of Reasons)"
+    },
+    "url": "https://www.planningportal.nsw.gov.au/planning-panel/data-centre-1"
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "not found for this phase"
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "not stated; in progress at 30 Jun 2026"
+  },
+  "last_checked": "2026-12-23",
+  "open_questions": []
+}

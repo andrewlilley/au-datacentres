@@ -38,10 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": 225,
-    "source": 1,
-    "note": "current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)",
-    "basis": "it"
+    "value": 60,
+    "source": 14,
+    "basis": "headline",
+    "note": "60MW built at 30 Jun 2026 (NEXTDC 'built' = design power of fitted-out halls). Row split 2026-12-23; before the split: current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)"
   },
   "mw_grid": {
     "value": null,
@@ -51,7 +51,7 @@
   "cost_aud_m": {
     "value": 229,
     "source": 4,
-    "note": "realestatesource (Aug 2021): NEXTDC 'was recently permitted to construct a $229m, 150MW hyperscale data centre - known as M3'. Later media (SMH via source 11; source 10) call it a '$1.5 billion' facility (full campus incl. expansions). 4D Workshop lists its project value as $50m (not $1.5bn as previously recorded; likely a stage/structural scope value)"
+    "note": "realestatesource (Aug 2021): NEXTDC 'was recently permitted to construct a $229m, 150MW hyperscale data centre - known as M3'. Later media (SMH via source 11; source 10) call it a '$1.5 billion' facility (full campus incl. expansions). 4D Workshop lists its project value as $50m (not $1.5bn as previously recorded; likely a stage/structural scope value). Covers the original 150MW proposal, not the 60MW in this row"
   },
   "planning": {
     "authority": {
@@ -97,13 +97,6 @@
       "basis": "unstated",
       "scope": "unstated",
       "note": "Star Weekly (search snippet only, page 403): '$229 million data centre ... applauded for creating 100 jobs' - phase (construction vs ongoing) not stated; original $229m/150MW proposal"
-    },
-    {
-      "value": 1000,
-      "source": 11,
-      "basis": "unstated",
-      "scope": "direct",
-      "note": "SMH report (Feb 2026, via The Daily Perspective): 'Today, more than 1,000 construction workers are transforming...' - point-in-time on-site workforce during the expansion phase, not a stated peak; lower bound ('more than')"
     }
   ],
   "jobs_operational": {
@@ -126,7 +119,7 @@
     "precision": "month",
     "note": "stage 1 completion per Kapitol ('The project was completed in September 2022'); opened Oct 2022 (Built Offsite); further phases ongoing (165MW in progress for FY27 per master.csv)"
   },
-  "last_checked": "2026-09-27",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "council permit number not found (Maribyrnong register not reachable); determined month from Westsider only",
     "phased campus: construction_end refers to stage 1 only; later-phase builder likely Kapitol but unconfirmed",

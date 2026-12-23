@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20",
+ "built": "2026-12-23",
  "facilities": [
   {
    "id": "cdc-beard-be1",
@@ -475,7 +475,7 @@
    "operator": "CDC Data Centres",
    "state": "ACT",
    "suburb": "Hume",
-   "status": "under_construction",
+   "status": "operational",
    "address": "62 Sawmill Circuit, Hume ACT 2620 (Block 99 Section 7 Hume; lease to be consolidated with Block 103, 5 Tralee Street)",
    "postcode": "2620",
    "lat": -35.39711,
@@ -514,11 +514,11 @@
     "note": "under construction by Mar 2026 (CDC investor presentation map shows HU6 as 'Data centre under construction', source 6); start date not found (DA approved Jun 2025)"
    },
    "end": {
-    "value": null,
-    "precision": null,
-    "note": ""
+    "value": "2026",
+    "precision": "year",
+    "note": "Infratil 16 Sep 2026 lists Hume 6 among data centres delivered since FY25; shown as under construction on 26 Mar 2026 (source 6)"
    },
-   "year": null,
+   "year": "2026",
    "confidence": "medium",
    "review": "DA lodged Oct 2024, approval not found",
    "paused": "",
@@ -528,7 +528,7 @@
     "construction start/end dates not found",
     "mw_it is an estimate (total power / 1.43); replace with a published IT figure if one appears"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -559,6 +559,11 @@
      "n": 6,
      "url": "https://investorpa.com/announcement-pdf/20260326/273536.pdf",
      "desc": "CDC Investor Presentation, 26 March 2026. (accessed 2026-09-27). Supports: HU6 shown as 'Data centre under construction' (p.4 map)"
+    },
+    {
+     "n": 7,
+     "url": "https://infratil.com/news-and-insights/data-centre-demand-drives-growth-and-guidance-increase/infratil-investor-day-2026-cdc-update/",
+     "desc": "Infratil Investor Update - CDC, 16 Sep 2026 — accessed 2026-12-23 - supports: Hume 6 delivered and contributing to earnings."
     }
    ]
   },
@@ -7845,8 +7850,8 @@
    "lat": -33.81944,
    "lon": 151.18602,
    "geo_note": "geocoded: address point for 3 Broadcast Way",
-   "mw": 13.5,
-   "mw_note": "ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress",
+   "mw": 2.7,
+   "mw_note": "2.7MW built at 30 Jun 2026. Kept although under 5MW: phase of a 13.5MW building. Row split 2026-12-23; before the split: ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress",
    "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": null,
@@ -7901,7 +7906,7 @@
     "construction start date unknown",
     "NEXTDC fit-out builder and exact opening date (2024) not confirmed"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -7942,6 +7947,114 @@
      "n": 8,
      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPS-2018SNH049!20190615T012027.376%20GMT",
      "desc": "Willoughby City Council, Assessment Report and Attachments, DA 2018/273 (2018). Supports: owners Gore Hill Developments No 1-3 Pty Ltd, applicant Lindsay Bennelong Developments, four-storey data centre, 5,256 sqm GFA, approximately 20 staff."
+    },
+    {
+     "n": 9,
+     "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf",
+     "desc": "NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) — accessed 2026-12-23 - supports: S6 13.5MW planned, 2.7MW built, 10.8MW in progress."
+    }
+   ]
+  },
+  {
+   "id": "nextdc-s6-expansion",
+   "name": "NEXTDC S6 Sydney - expansion",
+   "operator": "NEXTDC",
+   "state": "NSW",
+   "suburb": "Artarmon",
+   "status": "under_construction",
+   "address": "3 Broadcast Way, Artarmon NSW 2064",
+   "postcode": "2064",
+   "lat": -33.81944,
+   "lon": 151.18602,
+   "geo_note": "geocoded: address point for 3 Broadcast Way",
+   "mw": 10.8,
+   "mw_note": "13.5MW planned minus 2.7MW built; all 10.8MW in progress at 30 Jun 2026",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "not found separately; see nextdc-s6",
+   "builder": null,
+   "builder_note": "core-and-shell builder unknown",
+   "developer": "Lindsay Bennelong Developments",
+   "planning": {
+    "authority": "Sydney North Planning Panel",
+    "pathway": "Regionally significant DA (council DA determined by planning panel)",
+    "ref": "DA 2018/273",
+    "lodged": "2018-08-22",
+    "determined": "2018-12-21",
+    "url": "https://www.planningportal.nsw.gov.au/planning-panel/data-centre-1"
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": "not found for this phase"
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": "not stated; in progress at 30 Jun 2026"
+   },
+   "year": null,
+   "confidence": "medium",
+   "review": "",
+   "paused": "",
+   "questions": [],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://announcements.asx.com.au/asxpdf/20240312/pdf/061dqt7v71xh6s.pdf",
+     "desc": "(verified) NEXTDC ASX Release, 12 March 2024, \"Acquisition of New Facility – Sydney S6\". Also Listcorp (https://www.listcorp.com/asx/nxt/nextdc-limited/news/acquisition-of-new-facility-sydney-s6-3006096.html) and DCD \"Australia's NextDC acquires data center in Sydney\" (https://www.datacenterdynamics.com/en/news/australias-nextdc-acquires-data-center-in-sydney/). Supports: A$184m acquisition of land and completed core and shell, core and shell completed 1H CY2022, 13.5 MW, 4,000 sqm data hall, Artarmon near S3."
+    },
+    {
+     "n": 2,
+     "url": "https://www.datacentermap.com/australia/sydney/nextdc-s6-sydney/",
+     "desc": "Data Center Map, \"NEXTDC - S6 Sydney Data Center | 3 Broadcast Way (13.5 MW)\". Also datacenterHawk (https://datacenterhawk.com/marketplace/providers/nextdc/3-broadcast-way/s6). Supports: address, postcode, 13.5 MW."
+    },
+    {
+     "n": 3,
+     "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPSSNH-23!20200205T055149.467%20GMT",
+     "desc": "(verified) SNPP report, PPSSNH-23, DA 2018/273/A, 3 Broadcast Way Artarmon (Feb 2020). Supports: planning authority and possible DA reference, CIV $37,176,000, IN2 zoning, owner GH Cloud Management Pty Ltd, operation alongside the Keppel data centre at 5 Broadcast Way, max 8 day / 4 night occupants, approval of original DA by SNPP on 21 Dec 2018. Address and use match S6."
+    },
+    {
+     "n": 4,
+     "url": "https://en.wikipedia.org/wiki/NextDC",
+     "desc": "Wikipedia, \"NextDC\". Supports: opened 2024 (per master.csv notes)."
+    },
+    {
+     "n": 5,
+     "url": null,
+     "desc": "NSW Spatial Services Address Location service (maps.six.nsw.gov.au/services/public/Address_Location), GDA94 address point - geocoded 2026-09-27 - supports: lat/lon."
+    },
+    {
+     "n": 6,
+     "url": "https://www.planningportal.nsw.gov.au/planning-panel/data-centre-1",
+     "desc": "NSW Planning Portal (planning panels), 'Data Centre' (PPS-2018SNH049, DA 2018/273). Also the earlier DA 2014/223 page (https://www.planningportal.nsw.gov.au/planning-panel/3-broadcast-way-artarmon) and the modification page (https://www.planningportal.nsw.gov.au/planning-panel/section-455-change-floor-space-ratio-changes-building-footprint-internal-and). Supports: CIV $37,176,000, lodged 22/08/2018, Willoughby, 3 Broadcast Way."
+    },
+    {
+     "n": 7,
+     "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPS-2018SNH049!20190615T012028.062%20GMT",
+     "desc": "Sydney North Planning Panel, Determination and Statement of Reasons 2018SNH049, 21 Dec 2018. Supports: approval 21 Dec 2018, applicant/owner Lindsay Bennelong Developments Pty Ltd."
+    },
+    {
+     "n": 8,
+     "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPS-2018SNH049!20190615T012027.376%20GMT",
+     "desc": "Willoughby City Council, Assessment Report and Attachments, DA 2018/273 (2018). Supports: owners Gore Hill Developments No 1-3 Pty Ltd, applicant Lindsay Bennelong Developments, four-storey data centre, 5,256 sqm GFA, approximately 20 staff."
+    },
+    {
+     "n": 9,
+     "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf",
+     "desc": "NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) — accessed 2026-12-23 - supports: S6 13.5MW planned, 2.7MW built, 10.8MW in progress."
     }
    ]
   },
@@ -8465,7 +8578,7 @@
    "operator": "NEXTDC",
    "state": "NT",
    "suburb": "Darwin City",
-   "status": "operational",
+   "status": "under_construction",
    "address": "2 Harvey Street, Darwin NT 0800",
    "postcode": "0800",
    "lat": -12.45675,
@@ -8520,19 +8633,20 @@
     "note": "groundbreaking; construction commenced (source 9)"
    },
    "end": {
-    "value": "2024-08-14",
-    "precision": "day",
-    "note": "official opening; Kapitol says 'completed in July 2024' (source 7)"
+    "value": null,
+    "precision": null,
+    "note": "Opened 14 Aug 2024 with ~1MW of 7MW fitted out (official opening; Kapitol says 'completed in July 2024' (source 7)). No date for the remaining ~6MW"
    },
-   "year": "2024",
+   "year": null,
    "confidence": "medium",
    "review": "designed 7 MW, built ~1 MW",
    "paused": "",
    "questions": [
     "DCA minutes 408 and 440 are behind Cloudflare (403): DP23/0213 number and 18 Aug 2023 consent known only from search snippets",
-    "scope: 7 MW target design but only ~1 MW+ built initially (facility page '1MW+')"
+    "scope: 7 MW target design but only ~1 MW+ built initially (facility page '1MW+')",
+    "status: under_construction by owner decision 2026-12-23 (75% rule); ~1MW is live and no further works were found"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -8914,8 +9028,8 @@
    "lat": -27.53614,
    "lon": 151.84269,
    "geo_note": "Taken 2026-09-27 from the map pin (data-lat/data-lng) on Pulse DC's own contact page (-27.5361436, 151.8426896). Cross-check: ArcGIS World Geocoder 'Pipe Street, Wellcamp QLD 4350' returns the street (StreetName match, score 100) at -27.53621, 151.84258 (~12 m away); QLD cadastre Lot 1 SP353522 centroid -27.53747, 151.84100 (~220 m) and Lot 3 SP329715 -27.53762, 151.84378 (~190 m). Approximate to ~200 m.",
-   "mw": 7.5,
-   "mw_note": "Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW.",
+   "mw": 2.5,
+   "mw_note": "2.5MW IT in the first building (FKG; ECD Online Apr 2018). Kept although under 5MW: first stage of a 7.5MW design. Row split 2026-12-23; before the split: Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW.",
    "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": null,
@@ -8957,7 +9071,102 @@
     "lot: Lot 1 SP353522 vs Lot 3 SP329715 on Pipe Street not confirmed",
     "planning approval (Toowoomba Regional Council) not found"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.fkg.com.au/project/pulse-data-centre",
+     "desc": "FKG Group, \"Pulse Data Centre\", (read in full); Computerworld, \"Regional Australia's 'first Tier III data centre' opens\" (19 Apr 2018), https://www.computerworld.com/article/1659258/regional-australia-s-first-tier-iii-data-centre-opens.html (read in full). Supports: FKG design and construct, completed March 2018, value band $20M-$50M, 2.5 MW IT first building, 720 racks over four stages, Pipe Street Wellcamp; opened 19 Apr 2018, $40m, \"current 10MW\" site supply."
+    },
+    {
+     "n": 2,
+     "url": "https://www.theurbandeveloper.com/articles/construction-on-40m-data-centre-begins",
+     "desc": "The Urban Developer, \"Construction Begins On $40m Regional Data Centre\" (6 Jun 2017), (read in full); DCD, https://www.datacenterdynamics.com/en/news/pulse-begins-construction-on-au40m-data-center/ (not fetchable). Supports: construction begun June 2017, $40m, \"10 megawatt Tier 3 facility\", completion target early 2018, FKG developer."
+    },
+    {
+     "n": 3,
+     "url": "https://www.ecdonline.com.au/content/data-networking-communications/news/-40m-data-centre-opens-in-toowoomba-1459000816",
+     "desc": "ECD Online, \"$40m data centre opens in Toowoomba\" (19 Apr 2018), (read in full); Technology Decisions, https://www.technologydecisions.com.au/content/data-centres/article/toowoomba-gets-first-regional-tier-iii-dc-223914802 (search extract only). Supports: opening April 2018, 2.5 MW IT first building, builder FKG, $40m."
+    },
+    {
+     "n": 4,
+     "url": "https://datacenterhawk.com/marketplace/providers/pulse-data-centre/pipe-st-lot-1/pulsedc",
+     "desc": "datacenterHawk, ; datacentermap, https://www.datacentermap.com/australia/toowoomba/pulse-dc/ (search extracts only). Supports: Pipe St (Lot 1); 2.5 MW (datacentermap)."
+    },
+    {
+     "n": 5,
+     "url": "https://renewmap.com.au/resources/projects/qld/datacentre/",
+     "desc": "RenewMap QLD data centre list, (via master.csv). Supports: 7 MW alternative."
+    },
+    {
+     "n": 6,
+     "url": "https://pulsedc.com.au/",
+     "desc": "Pulse DC website, and https://pulsedc.com.au/contact/ (read in full). Supports: \"Tier III Design up to 7.5MW\", \"29 Hectare Site\", \"Location Pipe Street (Lot 1), Wellcamp, Qld Australia 4350\", map pin -27.5361436, 151.8426896, \"Established in 2018\"."
+    },
+    {
+     "n": 7,
+     "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/PlanningCadastre/LandParcelPropertyFramework/MapServer",
+     "desc": "Geocoding cross-checks (2026-09-27): ArcGIS World Geocoder findAddressCandidates \"Pipe Street, Wellcamp QLD 4350\" (StreetName, score 100, -27.53621, 151.84258); Queensland Government LandParcelPropertyFramework MapServer (addresses layer 0, cadastral parcels layer 4), : Pipe Street Wellcamp parcels Lot 1 SP353522 (21,100 m2, -27.53747, 151.84100) and Lot 3 SP329715 (27,800 m2, -27.53762, 151.84378)."
+    }
+   ]
+  },
+  {
+   "id": "pulse-tw-dc1-expansion",
+   "name": "Pulse TW-DC1 (Wellcamp) Toowoomba - later stages",
+   "operator": "Pulse Data Centre / Centuria",
+   "state": "QLD",
+   "suburb": "Wellcamp",
+   "status": "announced",
+   "address": "Pipe Street (Lot 1), Wellcamp QLD 4350",
+   "postcode": "4350",
+   "lat": -27.53614,
+   "lon": 151.84269,
+   "geo_note": "Taken 2026-09-27 from the map pin (data-lat/data-lng) on Pulse DC's own contact page (-27.5361436, 151.8426896). Cross-check: ArcGIS World Geocoder 'Pipe Street, Wellcamp QLD 4350' returns the street (StreetName match, score 100) at -27.53621, 151.84258 (~12 m away); QLD cadastre Lot 1 SP353522 centroid -27.53747, 151.84100 (~220 m) and Lot 3 SP329715 -27.53762, 151.84378 (~190 m). Approximate to ~200 m.",
+   "mw": 5.0,
+   "mw_note": "7.5MW design minus 2.5MW first stage",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "not found separately; see pulse-tw-dc1",
+   "builder": "FKG Group",
+   "builder_note": "FKG project page: 'Design and Construct Services', 'Completed March 2018', project value '$20M - $50M'.",
+   "developer": "Pulse Data Centre (FKG Group)",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": "not found for this phase"
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": "no works found"
+   },
+   "year": null,
+   "confidence": "low",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "no evidence that the later stages have started or been approved"
+   ],
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -11106,14 +11315,14 @@
    "lat": -37.80478,
    "lon": 144.86562,
    "geo_note": "geocoded: centroid of OSM building \"NEXTDC M3 Melbourne Data Centre\" (building=data_center)",
-   "mw": 225.0,
-   "mw_note": "current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)",
-   "mw_basis": "it",
+   "mw": 60.0,
+   "mw_note": "60MW built at 30 Jun 2026 (NEXTDC 'built' = design power of fitted-out halls). Row split 2026-12-23; before the split: current NEXTDC M3 page: 225MW IT, 41,000 m2 technical space, 23,000 racks (campus master plan). Original permit/launch quoted 150MW (sources 3,4); Westsider says capacity approved at the Feb 2021 council meeting was 13.5MW; Kapitol: stage 1 = 27MW; ITK cites FY25 results 'upsized by 50 MW to 200 MW'. Built capacity lower (+42MW FY26 per master.csv)",
+   "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": 229.0,
-   "cost_note": "realestatesource (Aug 2021): NEXTDC 'was recently permitted to construct a $229m, 150MW hyperscale data centre - known as M3'. Later media (SMH via source 11; source 10) call it a '$1.5 billion' facility (full campus incl. expansions). 4D Workshop lists its project value as $50m (not $1.5bn as previously recorded; likely a stage/structural scope value)",
+   "cost_note": "realestatesource (Aug 2021): NEXTDC 'was recently permitted to construct a $229m, 150MW hyperscale data centre - known as M3'. Later media (SMH via source 11; source 10) call it a '$1.5 billion' facility (full campus incl. expansions). 4D Workshop lists its project value as $50m (not $1.5bn as previously recorded; likely a stage/structural scope value). Covers the original 150MW proposal, not the 60MW in this row",
    "builder": "Kapitol Group",
    "builder_note": "Kapitol page: primary constructor, ECI converted to GMP contract, stage 1 completed Sep 2022. Kapitol also reported as NEXTDC's construction partner on the M3 site in Jan 2026 (EPA Victoria fine for sediment into Stony Creek, per source 10), so likely builder of later phases too - not confirmed by a contractor/operator release",
    "developer": "NEXTDC",
@@ -11133,13 +11342,6 @@
      "scope": "unstated",
      "note": "Star Weekly (search snippet only, page 403): '$229 million data centre ... applauded for creating 100 jobs' - phase (construction vs ongoing) not stated; original $229m/150MW proposal",
      "source": 12
-    },
-    {
-     "value": 1000,
-     "basis": "unstated",
-     "scope": "direct",
-     "note": "SMH report (Feb 2026, via The Daily Perspective): 'Today, more than 1,000 construction workers are transforming...' - point-in-time on-site workforce during the expansion phase, not a stated peak; lower bound ('more than')",
-     "source": 11
     }
    ],
    "jobs_o": null,
@@ -11163,7 +11365,7 @@
     "phased campus: construction_end refers to stage 1 only; later-phase builder likely Kapitol but unconfirmed",
     "jobs: 100-jobs figure only from search snippet (Star Weekly 403)"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -11229,6 +11431,159 @@
      "n": 13,
      "url": "https://itkservices3.com/background/data_centres_australia_top10_construction",
      "desc": "ITK Research - Top 10 data centres under construction in Australia — accessed 2026-09-27 — supports: FY25 upsizing to 200MW, 10 ha site assembly, 133MW Renewmap construction figure (context)"
+    },
+    {
+     "n": 14,
+     "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf",
+     "desc": "NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) — accessed 2026-12-23 - supports: M3 225MW planned, 60MW built, 165MW in progress."
+    },
+    {
+     "n": 15,
+     "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075kx2sf3k54h5.pdf",
+     "desc": "NEXTDC ASX release 21 Oct 2026 — accessed 2026-12-23 (search extract) - supports: next grid increase deferred to FY28; data hall construction continuing."
+    }
+   ]
+  },
+  {
+   "id": "nextdc-m3-expansion",
+   "name": "M3 Melbourne - expansion",
+   "operator": "NEXTDC",
+   "state": "VIC",
+   "suburb": "West Footscray",
+   "status": "under_construction",
+   "address": "25 Indwe Street, West Footscray VIC 3012",
+   "postcode": "3012",
+   "lat": -37.80478,
+   "lon": 144.86562,
+   "geo_note": "geocoded: centroid of OSM building \"NEXTDC M3 Melbourne Data Centre\" (building=data_center)",
+   "mw": 165.0,
+   "mw_note": "165MW in progress at 30 Jun 2026 = 225MW planned minus 60MW built. May include stages 6-7 (nextdc-m3-paramount-road, still awaiting a permit)",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "not found separately; see nextdc-m3",
+   "builder": "Kapitol Group",
+   "builder_note": "Kapitol page: primary constructor, ECI converted to GMP contract, stage 1 completed Sep 2022. Kapitol also reported as NEXTDC's construction partner on the M3 site in Jan 2026 (EPA Victoria fine for sediment into Stony Creek, per source 10), so likely builder of later phases too - not confirmed by a contractor/operator release",
+   "developer": "NEXTDC",
+   "planning": {
+    "authority": "Maribyrnong City Council",
+    "pathway": "local council planning permit",
+    "ref": null,
+    "lodged": null,
+    "determined": "2021-02",
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [
+    {
+     "value": 1000,
+     "basis": "unstated",
+     "scope": "direct",
+     "note": "SMH report (Feb 2026, via The Daily Perspective): 'Today, more than 1,000 construction workers are transforming...' - point-in-time on-site workforce during the expansion phase, not a stated peak; lower bound ('more than')",
+     "source": 11
+    }
+   ],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": "not found for this phase"
+   },
+   "end": {
+    "value": "2028",
+    "precision": "year",
+    "note": "expected: next Jemena grid increase now in FY28 (Jul 2027 - Jun 2028) and staged after that; full 165MW date not given. Hall construction continues in the existing buildings"
+   },
+   "year": "2028",
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "how much of the 165MW needs the stages 6-7 permit (PA2604231) is not stated"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.nextdc.com/data-centres/melbourne-data-centres/m3-melbourne",
+     "desc": "NEXTDC M3 Melbourne data centre page — accessed 2026-09-27 — supports: developer, mw_it (225MW IT, 41,000 m2 technical space, 23,000 racks); location given only as West Footscray"
+    },
+    {
+     "n": 2,
+     "url": "https://www.kapitol.com/our-projects/industrial/nextdc-m3-data-centre-portfolio",
+     "desc": "Kapitol - NEXTDC M3 Data Centre Portfolio — accessed 2026-09-27 — supports: builder (primary constructor, ECI then GMP), construction_end (\"completed in September 2022\"), stage 1 27MW / 15,986 m2 GFA, site designed for 150MW"
+    },
+    {
+     "n": 3,
+     "url": "https://builtoffsite.com.au/news/kapitol-group-relies-on-precast-concrete-megabeams-to-construct-nextdcs-m3-data-hall/",
+     "desc": "Built Offsite - Kapitol Group relies on precast concrete megabeams to construct NEXTDC's M3 — accessed 2026-09-27 — supports: builder, opened Oct 2022, 150MW ultimate capacity"
+    },
+    {
+     "n": 4,
+     "url": "https://www.realestatesource.com.au/nextdc-extends-melbourne-data-centre-plot/",
+     "desc": "realestatesource - NextDC extends Melbourne data centre plot (18 Aug 2021) — accessed 2026-09-27 — supports: cost_aud_m (\"permitted to construct a $229m, 150MW hyperscale data centre\"), address (25-27 Indwe St), extra land 1 and 1-13 Paramount Rd and 39 Indwe St"
+    },
+    {
+     "n": 5,
+     "url": "https://www.datacenterdynamics.com/en/news/nextdc-opens-third-melbourne-data-center/",
+     "desc": "DCD - NEXTDC opens third Melbourne data center — accessed 2026-09-27 — supports: status, opening 2022 (from master.csv; page returned 403, not verified)"
+    },
+    {
+     "n": 6,
+     "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/ef7039bf-cd0b-f111-8407-7c1e5262e60a",
+     "desc": "Ministerial permit PA2604231 (M3 expansion, under assessment) — accessed 2026-09-27 — supports: context: expansion permit (not fetched; register behind bot check)"
+    },
+    {
+     "n": 7,
+     "url": "https://4dworkshop.com.au/project/nextdc-m3-west-footscray/",
+     "desc": "4D Workshop - NextDC M3, West Footscray — accessed 2026-09-27 — supports: builder (Kapitol Group), 150MW; project value listed as $50,000,000 (corrects earlier snippet-based \"$1.5bn\")"
+    },
+    {
+     "n": 8,
+     "url": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1303950840",
+     "desc": "OpenStreetMap geocode (Nominatim/Photon) — accessed 2026-09-27 — supports: lat, lon (centroid of OSM building \"NEXTDC M3 Melbourne Data Centre\" (building=data_center))"
+    },
+    {
+     "n": 9,
+     "url": "https://thewestsider.com.au/how-west-footscray-residents-were-hoodwinked-and-ended-up-in-a-living-nightmare/",
+     "desc": "The Westsider - How West Footscray residents were hoodwinked... (1 Jun 2026) — accessed 2026-09-27 — supports: planning.authority (Maribyrnong City Council), planning.determined (Feb 2021 meeting; 13.5MW approved that day), growth to 225MW under the original council permit"
+    },
+    {
+     "n": 10,
+     "url": "https://stkalki.substack.com/p/a-fact-sheet-on-the-west-footscray",
+     "desc": "Substack (stkalki) - A Fact Sheet on the West Footscray Data Centre — accessed 2026-09-27 — supports: Kapitol as NEXTDC's construction partner on site in Jan 2026 (EPA fine), \"$1.5 billion\" facility, expansion permit PA2604231 (community blog; secondary)"
+    },
+    {
+     "n": 11,
+     "url": "https://thedailyperspective.org/article/2026-02-28-ais-hidden-price-tag-inside-melbournes-data-centre-boom-1cf30cb2",
+     "desc": "The Daily Perspective - AI's hidden price tag: inside Melbourne's data centre boom (28 Feb 2026, SMH report) — accessed 2026-09-27 — supports: jobs_construction_other (\"more than 1,000 construction workers\"), $1.5bn, 10 ha land for $47m"
+    },
+    {
+     "n": 12,
+     "url": "https://maribyrnonghobsonsbay.starweekly.com.au/news/229m-computer-hotel-for-west-footscray/",
+     "desc": "Star Weekly - $229m 'computer hotel' for West Footscray — accessed 2026-09-27 — supports: jobs_construction_other (100 jobs), approval at a Maribyrnong council meeting (search snippet only; page 403)"
+    },
+    {
+     "n": 13,
+     "url": "https://itkservices3.com/background/data_centres_australia_top10_construction",
+     "desc": "ITK Research - Top 10 data centres under construction in Australia — accessed 2026-09-27 — supports: FY25 upsizing to 200MW, 10 ha site assembly, 133MW Renewmap construction figure (context)"
+    },
+    {
+     "n": 14,
+     "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf",
+     "desc": "NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) — accessed 2026-12-23 - supports: M3 225MW planned, 60MW built, 165MW in progress."
+    },
+    {
+     "n": 15,
+     "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075kx2sf3k54h5.pdf",
+     "desc": "NEXTDC ASX release 21 Oct 2026 — accessed 2026-12-23 (search extract) - supports: next grid increase deferred to FY28; data hall construction continuing."
     }
    ]
   },
@@ -13425,8 +13780,8 @@
    "lat": -31.95009,
    "lon": 115.86819,
    "geo_note": "Geocoded 2026-09-27 from '11 Newcastle Street, Perth WA 6000' with the ArcGIS World Geocoder (PointAddress, score 100).",
-   "mw": 20.0,
-   "mw_note": "20 MW design capacity, 10,000 sqm technical space (source 2; source 8 '20MW hyperscale'). Multiplex 2022 fit-out gave 3.9 MW initial IT capacity with 3.5 MW reserved (source 3, search extract); NEXTDC 1H26 release: further 4 MW 'continues to be progressed' at P2 at 31 Dec 2025 (source 10)",
+   "mw": 6.0,
+   "mw_note": "6MW built at 30 Jun 2026. Row split 2026-12-23; before the split: 20 MW design capacity, 10,000 sqm technical space (source 2; source 8 '20MW hyperscale'). Multiplex 2022 fit-out gave 3.9 MW initial IT capacity with 3.5 MW reserved (source 3, search extract); NEXTDC 1H26 release: further 4 MW 'continues to be progressed' at P2 at 31 Dec 2025 (source 10)",
    "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": null,
@@ -13467,7 +13822,7 @@
     "cost not found",
     "jobs not found"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -13523,6 +13878,131 @@
      "n": 11,
      "url": "https://datacenternews.asia/story/nextdc-brings-new-data-centre-to-western-australia-s-perth",
      "desc": "datacenternews.asia, \"NEXTDC brings new data centre to Western Australia's Perth\" (4 Aug 2020). (accessed 2026-09-27). Supports: opening, Multiplex on time and on budget."
+    },
+    {
+     "n": 12,
+     "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf",
+     "desc": "NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) — accessed 2026-12-23 - supports: P2 ~20MW+ planned, 6MW built, 4MW in progress."
+    }
+   ]
+  },
+  {
+   "id": "nextdc-p2-expansion",
+   "name": "NEXTDC P2 Perth - expansion",
+   "operator": "NEXTDC",
+   "state": "WA",
+   "suburb": "Perth",
+   "status": "under_construction",
+   "address": "11 Newcastle Street, Perth WA 6000",
+   "postcode": "6000",
+   "lat": -31.95009,
+   "lon": 115.86819,
+   "geo_note": "Geocoded 2026-09-27 from '11 Newcastle Street, Perth WA 6000' with the ArcGIS World Geocoder (PointAddress, score 100).",
+   "mw": 14.0,
+   "mw_note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
+   "mw_grid": null,
+   "mw_grid_note": "",
+   "cost": null,
+   "cost_note": "not found separately; see nextdc-p2",
+   "builder": "Multiplex",
+   "builder_note": "Multiplex appointed to deliver Stage 1 (announced 26 Aug 2019) after delivering early works including the P2 microsite (source 2); 'completing the project on time and on budget' (source 8). Multiplex also engaged July 2022 for white space/infrastructure fit-out (source 3, search extract)",
+   "developer": "NEXTDC",
+   "planning": {
+    "authority": null,
+    "pathway": null,
+    "ref": null,
+    "lodged": null,
+    "determined": null,
+    "url": null
+   },
+   "jobs_c": null,
+   "jobs_c_other": [],
+   "jobs_o": null,
+   "jobs_o_other": [],
+   "start": {
+    "value": null,
+    "precision": null,
+    "note": "not found for this phase"
+   },
+   "end": {
+    "value": null,
+    "precision": null,
+    "note": "not stated; 4MW in progress at 30 Jun 2026"
+   },
+   "year": null,
+   "confidence": "high",
+   "review": "",
+   "paused": "",
+   "questions": [
+    "10 of the 14MW has no works reported"
+   ],
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.nextdc.com/data-centres/perth-data-centres/p2-perth",
+     "desc": "NEXTDC, \"P2 Perth\" facility page. (accessed 2026-09-27; search extract). Supports: address, postcode, 20MW+ Tier IV."
+    },
+    {
+     "n": 2,
+     "url": "https://www.nextdc.com/news/multiplex-deliver-nextdcs-cutting-edge-p2-perth-data-centre",
+     "desc": "NEXTDC news, \"Multiplex to deliver NEXTDC's cutting edge P2 Perth data centre\" (26 Aug 2019). (accessed 2026-09-27). Supports: builder (Multiplex, Stage 1; earlier early works incl. microsite), developer, 20 MW, 10,000 sqm technical space, Stage 1 targeted mid-2020."
+    },
+    {
+     "n": 3,
+     "url": "https://www.multiplex.global/projects/nextdc-p2-perth-data-centre/",
+     "desc": "Multiplex, \"NEXTDC P2 Perth Data Centre\" project page. (accessed 2026-09-27; search extract - site returns 403/Cloudflare block to fetches). Supports: completion July 2020, 18-month build, 2022 fit-out (3.9 MW initial + 3.5 MW reserved)."
+    },
+    {
+     "n": 4,
+     "url": "https://itwire.com/business-it-news/data-centres/nextdc-opens-p2-data-centre-in-perth",
+     "desc": "iTWire, \"NextDC opens P2 data centre in Perth\" (2020). (accessed 2026-09-27; search extract). Supports: opening, on time and on budget, 12,000 sqm / 20 MW."
+    },
+    {
+     "n": 5,
+     "url": "https://www.datacenterdynamics.com/en/news/australias-nextdc-opens-perth-p2-hyperscale-data-center/",
+     "desc": "DCD, \"Australia's NextDC opens Perth P2 hyperscale data center\". (accessed 2026-09-27; not fetchable, 403). Supports: opening 31 Jul 2020 (from master.csv)."
+    },
+    {
+     "n": 6,
+     "url": "https://www.hamessharley.com.au/project/nextdc-data-centre-p2-perth",
+     "desc": "Hames Sharley, \"NEXTDC Data Centre - P2 Perth\" (architect). (accessed 2026-09-27; 403). Lead only."
+    },
+    {
+     "n": 7,
+     "url": "https://www.nextdc.com/news/nextdc-reports-bumper-1h19-half-year-results",
+     "desc": "NEXTDC, \"NEXTDC reports bumper 1H19 half-year results\" (Feb 2019). (accessed 2026-09-27). Supports: \"P2 ground works begun for the new 20MW Tier IV site\" during 1H19 (Jul-Dec 2018); P2 microsite opened in 1H19."
+    },
+    {
+     "n": 8,
+     "url": "https://www.nextdc.com/news/nextdc-opens-new-20mw-tier-iv-data-centre-perth",
+     "desc": "NEXTDC, \"Accelerating growth in WA with a new digital interconnectivity hub\" (P2 opening, 30 Jul 2020). (accessed 2026-09-27). Supports: official opening July 2020, 20 MW, Multiplex \"on time and on budget\"."
+    },
+    {
+     "n": 9,
+     "url": "https://www.nextdc.com/news/resources-and-insights/news/fy19-record-results-fy20-earnings-guidance",
+     "desc": "NEXTDC, \"FY19 record results, FY20 earnings guidance\" (Aug 2019). (accessed 2026-09-27). Supports: \"P2 stage 1 development is in progress with practical completion of the first tower due in 2H20\"."
+    },
+    {
+     "n": 10,
+     "url": "https://www.nextdc.com/news/asx-release-1h26-record-results",
+     "desc": "NEXTDC, \"ASX release: 1H26 record results\" (Feb 2026). (accessed 2026-09-27). Supports: 4 MW at P2 Perth being progressed at 31 Dec 2025."
+    },
+    {
+     "n": 11,
+     "url": "https://datacenternews.asia/story/nextdc-brings-new-data-centre-to-western-australia-s-perth",
+     "desc": "datacenternews.asia, \"NEXTDC brings new data centre to Western Australia's Perth\" (4 Aug 2020). (accessed 2026-09-27). Supports: opening, Multiplex on time and on budget."
+    },
+    {
+     "n": 12,
+     "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf",
+     "desc": "NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) — accessed 2026-12-23 - supports: P2 ~20MW+ planned, 6MW built, 4MW in progress."
     }
    ]
   },

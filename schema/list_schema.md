@@ -5,6 +5,7 @@ Scope
 - One row per building or phase (e.g. NextDC S1, S2, S3 are separate rows).
 - Status in scope:
   - `operational` — completed/commissioned on or after 2016-01-01 (cutoff moved from 2018-09-01 on 2026-09-27)
+    - 75% rule (2026-12-23): operational only if at least 75% of the row's MW is ready for chips. Otherwise `under_construction`, or split into a completed row and an expansion row. Kept operational by owner decision: Equinix SY5 and the Microsoft sites. A completed row may fall below 5 MW if it was split from a larger site.
   - `under_construction`
   - `approved` — planning approval (DA/SSD/permit) granted, construction not started
 - Also listed but not in scope:

@@ -1,0 +1,116 @@
+{
+  "id": "pulse-tw-dc1-expansion",
+  "name": "Pulse TW-DC1 (Wellcamp) Toowoomba - later stages",
+  "operator": "Pulse Data Centre / Centuria",
+  "status": "announced",
+  "location": {
+    "address": {
+      "value": "Pipe Street (Lot 1), Wellcamp QLD 4350",
+      "source": 6,
+      "note": "Operator contact page: 'Location Pipe Street (Lot 1), Wellcamp, Qld Australia 4350'. FKG: 'Pipe Street, Wellcamp, Queensland'. QLD cadastre (source 7) has two Pipe Street, Wellcamp parcels: Lot 1 SP353522 (2.11 ha) and Lot 3 SP329715 (2.78 ha); which lot holds the DC is not confirmed (the marketing 'Lot 1' may predate the current plan numbering)."
+    },
+    "suburb": "Wellcamp",
+    "state": "QLD",
+    "postcode": {
+      "value": "4350",
+      "source": 6,
+      "note": ""
+    },
+    "lat": {
+      "value": -27.53614,
+      "source": 6,
+      "note": "Taken 2026-09-27 from the map pin (data-lat/data-lng) on Pulse DC's own contact page (-27.5361436, 151.8426896). Cross-check: ArcGIS World Geocoder 'Pipe Street, Wellcamp QLD 4350' returns the street (StreetName match, score 100) at -27.53621, 151.84258 (~12 m away); QLD cadastre Lot 1 SP353522 centroid -27.53747, 151.84100 (~220 m) and Lot 3 SP329715 -27.53762, 151.84378 (~190 m). Approximate to ~200 m."
+    },
+    "lon": {
+      "value": 151.84269,
+      "source": 6,
+      "note": "see lat note"
+    }
+  },
+  "builder": {
+    "value": "FKG Group",
+    "source": 1,
+    "note": "FKG project page: 'Design and Construct Services', 'Completed March 2018', project value '$20M - $50M'."
+  },
+  "developer": {
+    "value": "Pulse Data Centre (FKG Group)",
+    "source": 1,
+    "note": "FKG Group described as developer (source 2). Acquired by Centuria in 2026 per master.csv (not re-verified)."
+  },
+  "mw_it": {
+    "value": 5,
+    "source": 1,
+    "basis": "derived",
+    "note": "7.5MW design minus 2.5MW first stage"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": "not found separately; see pulse-tw-dc1"
+  },
+  "planning": {
+    "authority": {
+      "value": null,
+      "source": null,
+      "note": "presumed Toowoomba Regional Council; approval not found"
+    },
+    "pathway": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "reference": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "lodged": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "determined": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "url": null
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "not found for this phase"
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "no works found"
+  },
+  "last_checked": "2026-12-23",
+  "open_questions": [
+    "no evidence that the later stages have started or been approved"
+  ]
+}

@@ -9,3 +9,7 @@ Accessed 2026-09-27. Sources 1, 2 (Urban Developer), 3, 6 and 7 were read in ful
 5. RenewMap QLD data centre list, https://renewmap.com.au/resources/projects/qld/datacentre/ (via master.csv). Supports: 7 MW alternative.
 6. Pulse DC website, https://pulsedc.com.au/ and https://pulsedc.com.au/contact/ (read in full). Supports: "Tier III Design up to 7.5MW", "29 Hectare Site", "Location Pipe Street (Lot 1), Wellcamp, Qld Australia 4350", map pin -27.5361436, 151.8426896, "Established in 2018".
 7. Geocoding cross-checks (2026-09-27): ArcGIS World Geocoder findAddressCandidates "Pipe Street, Wellcamp QLD 4350" (StreetName, score 100, -27.53621, 151.84258); Queensland Government LandParcelPropertyFramework MapServer (addresses layer 0, cadastral parcels layer 4), https://spatial-gis.information.qld.gov.au/arcgis/rest/services/PlanningCadastre/LandParcelPropertyFramework/MapServer : Pipe Street Wellcamp parcels Lot 1 SP353522 (21,100 m2, -27.53747, 151.84100) and Lot 3 SP329715 (27,800 m2, -27.53762, 151.84378).
+
+## Split 2026-12-23
+
+(No new source; split uses sources 1, 3 and 6 above)

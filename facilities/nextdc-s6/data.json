@@ -37,10 +37,10 @@
     "note": "DA 2018/273 applicant (Lindsay Bennelong Developments Pty Ltd). Land owners at lodgement: Gore Hill Developments No 1, 2 and 3 Pty Ltd; owner at the 2019 modification: GH Cloud Management Pty Ltd (source 3). The modification report says the building 'will be operated concurrently with the existing Keppel data centre at 5 Broadcast Way'. Vendor to NEXTDC (Mar 2024) not named"
   },
   "mw_it": {
-    "value": 13.5,
-    "source": 1,
-    "note": "ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress",
-    "basis": "headline"
+    "value": 2.7,
+    "source": 9,
+    "basis": "headline",
+    "note": "2.7MW built at 30 Jun 2026. Kept although under 5MW: phase of a 13.5MW building. Row split 2026-12-23; before the split: ASX release 12 Mar 2024: 'up to 13.5MW across 4,000m2 of data hall space' (verified); master.csv notes 2.7 MW built and 10.8 MW in progress"
   },
   "mw_grid": {
     "value": null,
@@ -113,7 +113,7 @@
     "precision": "year",
     "note": "ASX release (verified): 'Construction of the facility was completed in 1H of calendar 2022' (core and shell). NEXTDC fit-out and opening followed in 2024 (Wikipedia)"
   },
-  "last_checked": "2026-09-27",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "core-and-shell builder unknown (Lindsay Bennelong was the DA applicant; whether it built the shell is unconfirmed); vendor to NEXTDC not named",
     "construction start date unknown",

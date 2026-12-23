@@ -2,7 +2,7 @@
   "id": "cdc-hume-hu6",
   "name": "CDC Hume 6 (HU6)",
   "operator": "CDC Data Centres",
-  "status": "under_construction",
+  "status": "operational",
   "location": {
     "address": {
       "value": "62 Sawmill Circuit, Hume ACT 2620 (Block 99 Section 7 Hume; lease to be consolidated with Block 103, 5 Tralee Street)",
@@ -108,11 +108,12 @@
     "note": "under construction by Mar 2026 (CDC investor presentation map shows HU6 as 'Data centre under construction', source 6); start date not found (DA approved Jun 2025)"
   },
   "construction_end": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": "2026",
+    "source": 7,
+    "precision": "year",
+    "note": "Infratil 16 Sep 2026 lists Hume 6 among data centres delivered since FY25; shown as under construction on 26 Mar 2026 (source 6)"
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "IT MW unknown (site demand ~20 MVA)",
     "builder unknown",

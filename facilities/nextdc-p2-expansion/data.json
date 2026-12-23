@@ -1,0 +1,116 @@
+{
+  "id": "nextdc-p2-expansion",
+  "name": "NEXTDC P2 Perth - expansion",
+  "operator": "NEXTDC",
+  "status": "under_construction",
+  "location": {
+    "address": {
+      "value": "11 Newcastle Street, Perth WA 6000",
+      "source": 1,
+      "note": ""
+    },
+    "suburb": "Perth",
+    "state": "WA",
+    "postcode": {
+      "value": "6000",
+      "source": 1,
+      "note": ""
+    },
+    "lat": {
+      "value": -31.95009,
+      "source": null,
+      "note": "Geocoded 2026-09-27 from '11 Newcastle Street, Perth WA 6000' with the ArcGIS World Geocoder (PointAddress, score 100)."
+    },
+    "lon": {
+      "value": 115.86819,
+      "source": null,
+      "note": "see lat note"
+    }
+  },
+  "builder": {
+    "value": "Multiplex",
+    "source": 2,
+    "note": "Multiplex appointed to deliver Stage 1 (announced 26 Aug 2019) after delivering early works including the P2 microsite (source 2); 'completing the project on time and on budget' (source 8). Multiplex also engaged July 2022 for white space/infrastructure fit-out (source 3, search extract)"
+  },
+  "developer": {
+    "value": "NEXTDC",
+    "source": 2,
+    "note": ""
+  },
+  "mw_it": {
+    "value": 14,
+    "source": 12,
+    "basis": "derived",
+    "note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": "not found separately; see nextdc-p2"
+  },
+  "planning": {
+    "authority": {
+      "value": null,
+      "source": null,
+      "note": "not found; site in City of Perth (could have been City of Perth, Metro Central JDAP or the then MRA) - not established"
+    },
+    "pathway": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "reference": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "lodged": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "determined": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "url": null
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_construction_other": [],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "not found for this phase"
+  },
+  "construction_end": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "not stated; 4MW in progress at 30 Jun 2026"
+  },
+  "last_checked": "2026-12-23",
+  "open_questions": [
+    "10 of the 14MW has no works reported"
+  ]
+}

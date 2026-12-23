@@ -231,3 +231,13 @@ cdc-mp3,phase2b-status,status->under_construction; start 2026-09 (owner decision
 cdc-mp4,phase2b-status,status->under_construction; start 2026-10 (owner decision),,2026-12-16
 cdc-mp5,phase2b-status,status->under_construction; start 2026-11 (owner decision),,2026-12-16
 nextdc-d1,phase2b-jobs,jobs_construction basis unstated->peak (owner decision),,2026-12-16
+nextdc-m3,status-review,split: 60 MW completed; remainder to nextdc-m3-expansion,,2026-12-23
+nextdc-m3-expansion,status-review,new row 165 MW under_construction,,2026-12-23
+nextdc-p2,status-review,split: 6 MW completed; remainder to nextdc-p2-expansion,,2026-12-23
+nextdc-p2-expansion,status-review,new row 14 MW under_construction,,2026-12-23
+nextdc-s6,status-review,split: 2.7 MW completed; remainder to nextdc-s6-expansion,,2026-12-23
+nextdc-s6-expansion,status-review,new row 10.8 MW under_construction,,2026-12-23
+pulse-tw-dc1,status-review,split: 2.5 MW completed; remainder to pulse-tw-dc1-expansion,,2026-12-23
+pulse-tw-dc1-expansion,status-review,new row 5 MW announced,,2026-12-23
+nextdc-d1,status-review,status->under_construction (owner decision),,2026-12-23
+cdc-hume-hu6,status-review,status->operational,,2026-12-23

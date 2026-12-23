@@ -13,3 +13,7 @@ Sources marked "(search extract)" were seen only as web-search result extracts; 
 9. NEXTDC, "FY19 record results, FY20 earnings guidance" (Aug 2019). https://www.nextdc.com/news/resources-and-insights/news/fy19-record-results-fy20-earnings-guidance (accessed 2026-09-27). Supports: "P2 stage 1 development is in progress with practical completion of the first tower due in 2H20".
 10. NEXTDC, "ASX release: 1H26 record results" (Feb 2026). https://www.nextdc.com/news/asx-release-1h26-record-results (accessed 2026-09-27). Supports: 4 MW at P2 Perth being progressed at 31 Dec 2025.
 11. datacenternews.asia, "NEXTDC brings new data centre to Western Australia's Perth" (4 Aug 2020). https://datacenternews.asia/story/nextdc-brings-new-data-centre-to-western-australia-s-perth (accessed 2026-09-27). Supports: opening, Multiplex on time and on budget.
+
+## Split 2026-12-23
+
+12. NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) - https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf - accessed 2026-12-23 - supports: P2 ~20MW+ planned, 6MW built, 4MW in progress.

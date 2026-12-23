@@ -1,0 +1,126 @@
+{
+  "id": "nextdc-m3-expansion",
+  "name": "M3 Melbourne - expansion",
+  "operator": "NEXTDC",
+  "status": "under_construction",
+  "location": {
+    "address": {
+      "value": "25 Indwe Street, West Footscray VIC 3012",
+      "source": 4,
+      "note": "NEXTDC page gives West Footscray only; realestatesource (fetched) gives 25-27 Indwe Street for the original permit; campus since extended to 1 and 1-13 Paramount Road and 39 Indwe St (ITK: ~10 ha in two tranches)"
+    },
+    "suburb": "West Footscray",
+    "state": "VIC",
+    "postcode": {
+      "value": "3012",
+      "source": 1,
+      "note": ""
+    },
+    "lat": {
+      "value": -37.80478,
+      "source": 8,
+      "note": "geocoded: centroid of OSM building \"NEXTDC M3 Melbourne Data Centre\" (building=data_center)"
+    },
+    "lon": {
+      "value": 144.86562,
+      "source": 8,
+      "note": "see lat note"
+    }
+  },
+  "builder": {
+    "value": "Kapitol Group",
+    "source": 2,
+    "note": "Kapitol page: primary constructor, ECI converted to GMP contract, stage 1 completed Sep 2022. Kapitol also reported as NEXTDC's construction partner on the M3 site in Jan 2026 (EPA Victoria fine for sediment into Stony Creek, per source 10), so likely builder of later phases too - not confirmed by a contractor/operator release"
+  },
+  "developer": {
+    "value": "NEXTDC",
+    "source": 1,
+    "note": ""
+  },
+  "mw_it": {
+    "value": 165,
+    "source": 14,
+    "basis": "derived",
+    "note": "165MW in progress at 30 Jun 2026 = 225MW planned minus 60MW built. May include stages 6-7 (nextdc-m3-paramount-road, still awaiting a permit)"
+  },
+  "mw_grid": {
+    "value": null,
+    "source": null,
+    "note": ""
+  },
+  "cost_aud_m": {
+    "value": null,
+    "source": null,
+    "note": "not found separately; see nextdc-m3"
+  },
+  "planning": {
+    "authority": {
+      "value": "Maribyrnong City Council",
+      "source": 9,
+      "note": "Westsider: in Feb 2021 NEXTDC CEO 'addressed the Maribyrnong City Council seeking approval' for 25-27 Indwe St; growth to 225MW then happened 'stage by stage under the original council permit'. Star Weekly (search snippet only): application 'approved at a meeting of Maribyrnong council'. Expansion PA2604231 is a separate ministerial (DFP) application, under assessment"
+    },
+    "pathway": {
+      "value": "local council planning permit",
+      "source": 9,
+      "note": ""
+    },
+    "reference": {
+      "value": null,
+      "source": null,
+      "note": ""
+    },
+    "lodged": {
+      "value": null,
+      "source": null,
+      "precision": null,
+      "note": ""
+    },
+    "determined": {
+      "value": "2021-02",
+      "source": 9,
+      "precision": "month",
+      "note": "council meeting Feb 2021 per Westsider ('The capacity approved that day was 13.5 megawatts'); exact day and permit number not found"
+    },
+    "url": null
+  },
+  "jobs_construction": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_construction_other": [
+    {
+      "value": 1000,
+      "source": 11,
+      "basis": "unstated",
+      "scope": "direct",
+      "note": "SMH report (Feb 2026, via The Daily Perspective): 'Today, more than 1,000 construction workers are transforming...' - point-in-time on-site workforce during the expansion phase, not a stated peak; lower bound ('more than')"
+    }
+  ],
+  "jobs_operational": {
+    "value": null,
+    "source": null,
+    "basis": null,
+    "scope": null,
+    "note": ""
+  },
+  "jobs_operational_other": [],
+  "construction_start": {
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "not found for this phase"
+  },
+  "construction_end": {
+    "value": "2028",
+    "source": 15,
+    "precision": "year",
+    "note": "expected: next Jemena grid increase now in FY28 (Jul 2027 - Jun 2028) and staged after that; full 165MW date not given. Hall construction continues in the existing buildings"
+  },
+  "last_checked": "2026-12-23",
+  "open_questions": [
+    "how much of the 165MW needs the stages 6-7 permit (PA2604231) is not stated"
+  ]
+}

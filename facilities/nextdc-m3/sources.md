@@ -15,3 +15,8 @@ Second pass 2026-09-27: sources 1-4, 7, 9-11 and 13 fetched and checked; 5 (DCD,
 11. The Daily Perspective - AI's hidden price tag: inside Melbourne's data centre boom (28 Feb 2026, SMH report) — https://thedailyperspective.org/article/2026-02-28-ais-hidden-price-tag-inside-melbournes-data-centre-boom-1cf30cb2 — accessed 2026-09-27 — supports: jobs_construction_other ("more than 1,000 construction workers"), $1.5bn, 10 ha land for $47m
 12. Star Weekly - $229m 'computer hotel' for West Footscray — https://maribyrnonghobsonsbay.starweekly.com.au/news/229m-computer-hotel-for-west-footscray/ — accessed 2026-09-27 — supports: jobs_construction_other (100 jobs), approval at a Maribyrnong council meeting (search snippet only; page 403)
 13. ITK Research - Top 10 data centres under construction in Australia — https://itkservices3.com/background/data_centres_australia_top10_construction — accessed 2026-09-27 — supports: FY25 upsizing to 200MW, 10 ha site assembly, 133MW Renewmap construction figure (context)
+
+## Split 2026-12-23
+
+14. NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) - https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf - accessed 2026-12-23 - supports: M3 225MW planned, 60MW built, 165MW in progress.
+15. NEXTDC ASX release 21 Oct 2026 - https://announcements.asx.com.au/asxpdf/20261021/pdf/075kx2sf3k54h5.pdf - accessed 2026-12-23 (search extract) - supports: next grid increase deferred to FY28; data hall construction continuing.

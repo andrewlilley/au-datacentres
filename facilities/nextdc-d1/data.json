@@ -2,7 +2,7 @@
   "id": "nextdc-d1",
   "name": "NEXTDC D1 Darwin",
   "operator": "NEXTDC",
-  "status": "operational",
+  "status": "under_construction",
   "location": {
     "address": {
       "value": "2 Harvey Street, Darwin NT 0800",
@@ -113,14 +113,15 @@
     "precision": "day"
   },
   "construction_end": {
-    "value": "2024-08-14",
-    "source": 2,
-    "note": "official opening; Kapitol says 'completed in July 2024' (source 7)",
-    "precision": "day"
+    "value": null,
+    "source": null,
+    "precision": null,
+    "note": "Opened 14 Aug 2024 with ~1MW of 7MW fitted out (official opening; Kapitol says 'completed in July 2024' (source 7)). No date for the remaining ~6MW"
   },
-  "last_checked": "2026-09-27",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "DCA minutes 408 and 440 are behind Cloudflare (403): DP23/0213 number and 18 Aug 2023 consent known only from search snippets",
-    "scope: 7 MW target design but only ~1 MW+ built initially (facility page '1MW+')"
+    "scope: 7 MW target design but only ~1 MW+ built initially (facility page '1MW+')",
+    "status: under_construction by owner decision 2026-12-23 (75% rule); ~1MW is live and no further works were found"
   ]
 }

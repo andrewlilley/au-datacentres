@@ -38,10 +38,10 @@
     "note": "FKG Group described as developer (source 2). Acquired by Centuria in 2026 per master.csv (not re-verified)."
   },
   "mw_it": {
-    "value": 7.5,
-    "source": 6,
-    "note": "Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW.",
-    "basis": "headline"
+    "value": 2.5,
+    "source": 1,
+    "basis": "headline",
+    "note": "2.5MW IT in the first building (FKG; ECD Online Apr 2018). Kept although under 5MW: first stage of a 7.5MW design. Row split 2026-12-23; before the split: Operator website: 'Tier III Design up to 7.5MW'. Other figures: '2.5MW of IT load for the first building' (FKG, ECD Online Apr 2018 - first stage as opened; DC1 is 720 racks over four equal stages, first 180 racks); '10 megawatt Tier 3 facility' (Urban Developer, Jun 2017 - likely facility power); Computerworld (Apr 2018) 'supply 100 megawatts up from the current 10MW' (site power); RenewMap 7 MW; datacentermap 2.5 MW."
   },
   "mw_grid": {
     "value": null,
@@ -109,7 +109,7 @@
     "precision": "month",
     "note": "FKG: 'Completed March 2018'. Officially opened 19 April 2018 (Computerworld and ECD Online articles dated 19 Apr 2018). Both before the 2018-09-01 cutoff."
   },
-  "last_checked": "2026-09-27",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "scope: completed Mar 2018 / opened 19 Apr 2018 - inside the 2016 cutoff; remaining question is the 5 MW floor: first building 2.5 MW IT installed vs operator 'design up to 7.5MW' (list_schema counts design/ultimate MW for the building, which would admit it)",
     "MW: 7.5 MW design (operator) vs 2.5 MW first building vs 10 MW (2017, likely facility power)",
