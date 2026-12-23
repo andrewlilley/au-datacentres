@@ -1,13 +1,13 @@
 {
   "id": "cdc-kc1",
-  "name": "CDC Kemps Creek KC1",
+  "name": "CDC Kemps Creek campus (KC1 to KC6)",
   "operator": "CDC Data Centres",
   "status": "lodged",
   "location": {
     "address": {
-      "value": null,
-      "source": null,
-      "note": ""
+      "value": "845-901 Mamre Road, Kemps Creek NSW 2178",
+      "source": 5,
+      "note": "Lots 29-33 DP258414"
     },
     "suburb": "Kemps Creek",
     "state": "NSW",
@@ -38,15 +38,15 @@
     "note": ""
   },
   "mw_it": {
-    "value": 144.0,
-    "source": 1,
-    "note": "headline figure from announcement or application; may be campus total or grid demand, not verified as IT load",
-    "basis": "headline"
+    "value": 1008,
+    "source": 5,
+    "basis": "it",
+    "note": "six two-storey buildings, KC1 to KC6. Replaces 144MW, which was the single-building plan filed in Aug 2026"
   },
   "mw_grid": {
-    "value": null,
-    "source": null,
-    "note": ""
+    "value": 1400,
+    "source": 5,
+    "note": "about 1.4GW total power including cooling"
   },
   "cost_aud_m": {
     "value": null,
@@ -103,9 +103,9 @@
     "source": null,
     "note": ""
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-23",
   "open_questions": [
-    "pipeline record from discovery only; per-facility collection not yet done",
-    "portal status 2026-11-18: Amend SEARs; not determined"
+    "pipeline record; per-facility collection not yet done",
+    "SEARs being amended for the larger campus; EIS not yet lodged"
   ]
 }

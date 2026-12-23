@@ -1,6 +1,6 @@
 {
   "id": "cdc-mp2",
-  "name": "CDC Marsden Park MP2 (DC2)",
+  "name": "CDC Marsden Park MP2",
   "operator": "CDC Data Centres",
   "status": "under_construction",
   "location": {
@@ -37,12 +37,12 @@
     "note": "Applicant CDC Data Centres Pty Ltd (ABN 59125710394) per SSD application form; Patch Planners acted as planning consultant for the EIS/RTS (Mecone lodged the SEARs request)."
   },
   "mw_it": {
-    "value": 112,
+    "value": 140,
     "source": 38,
     "basis": "derived",
     "method": "campus figure split",
-    "note": "Jobs model uses the consent size 84MW, which the published workforce was planned for. 560MW split evenly over the five Marsden Park rows under construction (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; Marsden Park is its only active NSW site. Not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 2 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 2' = MP2 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
-    "jobs_model_mw": 84
+    "note": "560MW split evenly over the four buildings under construction, MP2 to MP5 (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Jobs model uses the consent size 79MW. Numbering follows CDC's Sep 2026 site map. The 2024-25 consent documents number the buildings differently: consent MP1.S2 (79MW) is now MP2, consent MP4 becomes a two-storey administration building with a 5MW hall (Modification 1, undetermined), and consent MP2 and MP3 are inferred to be today's MP3 and MP4. Earlier consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 2 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 2' = MP2 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
+    "jobs_model_mw": 79
   },
   "mw_grid": {
     "value": 120,
@@ -136,10 +136,10 @@
     }
   ],
   "construction_start": {
-    "value": "2026-08",
+    "value": "2026-08-01",
     "source": 29,
-    "precision": "month",
-    "note": "Assumed 2026-08 (register owner's decision, 2026-12-16): the four buildings' starts are spread Aug-Nov 2026; the recorded planned date is 2026-08-01 for all of MP1-MP5. Planned (Stage 1 piling across MP1-MP5 pads). SSD Stage 1-4 works planned to commence from 1 August 2026 per Built's notice to CDC dated 14 Jul 2026 (source 29), 'subject to satisfaction and attainment of the Construction Certificate Approval ... and the completion of the preceding piling complying development works'. Actual commencement not confirmed. Post-approval staging approved by DPHI 24 Apr / 12 Jun 2026 (sources 30-31): Stage 1 piling (MP1-MP5 pads) and Stage 3 construction (MP2). Infratil (6 Jul 2026, source 36): in the Jun-2026 quarter 'development commenced at data centres across CDC's Marsden Park (NSW) and Laverton (VIC) campuses'; NSW under-construction capacity rose from 220MW to 560MW. Buildings not named."
+    "precision": "day",
+    "note": "Planned start of SSD works (MP1.S2): SSD Stage 1-4 works planned to commence from 1 August 2026 per Built's notice to CDC dated 14 Jul 2026 (source 29), 'subject to satisfaction and attainment of the Construction Certificate Approval ... and the completion of the preceding piling complying development works'. Actual commencement not confirmed. Post-approval staging approved by DPHI 24 Apr / 12 Jun 2026 (sources 30-31): Stage 1 piling (MP1-MP5 pads) and Stage 2 construction (substation, MP1, MP4, MP5). Campus ground-breaking was 25 Oct 2024 (source 9) for early works (DA-24-00386, determined 11 Sep 2024) and the 5 MW MP1.S1 building (DA-24-00542); AR (Nov 2025) says the 5 MW building was then under construction. Infratil (6 Jul 2026, source 36): in the Jun-2026 quarter 'development commenced at data centres across CDC's Marsden Park (NSW) and Laverton (VIC) campuses'; NSW under-construction capacity rose from 220MW to 560MW. Buildings not named."
   },
   "construction_end": {
     "value": null,
@@ -149,9 +149,7 @@
   },
   "last_checked": "2026-12-23",
   "open_questions": [
-    "Actual start of piling/SSD works (planned 1 Aug 2026) not confirmed; status left as 'approved' pending evidence (Infratil Apr 2026 says >200 MW commenced at Marsden Park but names no buildings)",
-    "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
     "Per-building IT MW may have increased: CDC Mar 2026 investor day says campus 700MW+ after densification (snippet); consent still caps campus at 720 MW power",
-    "status: Infratil says development commenced at Marsden Park data centres in the Jun-2026 quarter (NSW under construction 220 -> 560MW), which suggests several buildings beyond MP1 are now under construction, but no source names which; set to under_construction 2026-12-16 on the register owner's decision"
+    "per-building MW not published on the current basis"
   ]
 }

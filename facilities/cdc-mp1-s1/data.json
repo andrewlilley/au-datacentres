@@ -1,6 +1,6 @@
 {
   "id": "cdc-mp1-s1",
-  "name": "CDC Marsden Park MP1 Stage 1 (MP1.S1 / MP1.1, 5 MW)",
+  "name": "CDC Marsden Park MP1 (5 MW)",
   "operator": "CDC Data Centres",
   "status": "operational",
   "location": {
@@ -123,6 +123,7 @@
     "Builder: Hindmarsh Constructions per iCost search extract only (page now 404; not on Hindmarsh website) - unverified",
     "Relationship to 'MP1.EXT' (7.5 MW portion on CEMP drawings, under construction by Built in Mar 2026) unclear - may be an extension of this building under the SSD",
     "5 MW treated as IT load by inference from campus arithmetic (504 = 79 + 5x84 + 5); not explicitly labelled IT",
-    "status 'operational' accepted on available evidence (decision 2026-09-27); confirm when a commencement/completion record appears"
+    "status 'operational' accepted on available evidence (decision 2026-09-27); confirm when a commencement/completion record appears",
+    "the former row cdc-mp1 (consent MP1.S2) was merged into cdc-mp2 on 2026-12-23; CDC's MP1 is this building"
   ]
 }

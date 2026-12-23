@@ -51,3 +51,7 @@ All accessed 2026-09-27. Original pass (sources 1-20) was built from web-search 
 ## Update 2026-12-23 (investor update check)
 
 40. CDC - Infratil Investor Update, 16 Sep 2026 (32 pp, read in full incl. site map p6; PDF supplied by register owner) - https://infratil.com/for-investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/ - accessed 2026-12-23 - supports: MP1 operational; MP2-MP5 under construction; MP6 future development; NSW 560MW leasable under construction.
+
+## Update 2026-12-23
+
+41. Certified Strategic, citing the Modification 1 report (Oct 2026) - https://certifiedstrategic.com/insights/cdc-marsden-park-743-5mw-plan ; NSW Planning Portal SSD-70889211-Mod-1 - https://www.planningportal.nsw.gov.au/major-projects/projects/marsden-park-data-centre-modification-1-changes-site-layout - accessed 2026-12-23 - supports: building renumbering, MP4 replaced by an administration building.
