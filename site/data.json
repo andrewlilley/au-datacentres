@@ -11507,7 +11507,7 @@
    "end": {
     "value": "2028",
     "precision": "year",
-    "note": "expected: next Jemena grid increase now in FY28 (Jul 2027 - Jun 2028) and staged after that; full 165MW date not given. Hall construction continues in the existing buildings"
+    "note": "expected: next Jemena grid increase now in FY28 (Jul 2027 - Jun 2028) and staged after that; full 165MW date not given. Hall construction continues in the existing buildings. Revised Jemena power plan published 9 Dec 2026, works due from Feb 2027 (source 16)"
    },
    "year": "2028",
    "confidence": "high",
@@ -11592,6 +11592,11 @@
      "n": 15,
      "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075kx2sf3k54h5.pdf",
      "desc": "NEXTDC ASX release 21 Oct 2026 — accessed 2026-12-23 (search extract) - supports: next grid increase deferred to FY28; data hall construction continuing."
+    },
+    {
+     "n": 16,
+     "url": "https://kelo.com/2026/12/08/data-centre-operator-nextdc-shares-rise-on-revised-melbourne-data-centre-power-plan/",
+     "desc": "Reuters, 9 Dec 2026 (via KELO) — accessed 2026-12-23 - supports: Jemena revised M3 connection plan; works scheduled from Feb 2027, limited early work inside the NEXTDC site mid-Dec 2026."
     }
    ]
   },
@@ -18419,12 +18424,12 @@
    "year": null,
    "confidence": "medium",
    "review": "stages 6-7 likely inside nextdc-m3 225 MW campus figure; MW left blank to avoid double count",
-   "paused": "2026-11-09: NEXTDC paused M3 expansion and all uncontracted projects",
+   "paused": "",
    "questions": [
     "pipeline record from discovery only; per-facility collection not yet done",
     "planning decision on PA2604231 not expected until 2027 (NEXTDC 21 Oct 2026)"
    ],
-   "checked": "2026-11-18",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -18440,6 +18445,11 @@
      "n": 3,
      "url": "https://www.planning.vic.gov.au/planning-approvals/ministerial-permits-register/ministerial-permits/ef7039bf-cd0b-f111-8407-7c1e5262e60a",
      "desc": "Victorian ministerial permits register, PA2604231 (search snippet; site returns 403 to scripts) — accessed 2026-11-18 — supports: received 17 Feb 2026; expansion of M3 campus; no decision shown"
+    },
+    {
+     "n": 4,
+     "url": "https://kelo.com/2026/12/08/data-centre-operator-nextdc-shares-rise-on-revised-melbourne-data-centre-power-plan/",
+     "desc": "Reuters, 9 Dec 2026 (via KELO) — accessed 2026-12-23 - supports: Jemena revised M3 connection plan; works scheduled from Feb 2027, limited early work inside the NEXTDC site mid-Dec 2026."
     }
    ]
   },

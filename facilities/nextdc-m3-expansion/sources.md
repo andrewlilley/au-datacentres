@@ -24,3 +24,7 @@ Second pass 2026-09-27: sources 1-4, 7, 9-11 and 13 fetched and checked; 5 (DCD,
 
 14. NEXTDC FY26 Results Presentation (ASX, 27 Aug 2026) - https://announcements.asx.com.au/asxpdf/20260827/pdf/073c08w3kby6d5.pdf - accessed 2026-12-23 - supports: M3 225MW planned, 60MW built, 165MW in progress.
 15. NEXTDC ASX release 21 Oct 2026 - https://announcements.asx.com.au/asxpdf/20261021/pdf/075kx2sf3k54h5.pdf - accessed 2026-12-23 (search extract) - supports: next grid increase deferred to FY28; data hall construction continuing.
+
+## Update 2026-12-23
+
+16. Reuters, 9 Dec 2026 (via KELO) - https://kelo.com/2026/12/08/data-centre-operator-nextdc-shares-rise-on-revised-melbourne-data-centre-power-plan/ - accessed 2026-12-23 - supports: Jemena revised M3 connection plan; works scheduled from Feb 2027, limited early work inside the NEXTDC site mid-Dec 2026.
