@@ -23964,14 +23964,14 @@
    "lon": 151.18555,
    "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
    "market": "Sydney",
-   "mw": 6.0,
-   "mw_note": "ESTIMATE of fitted capacity. ASX hall up to 4 MW of power, plus four halls at about 1 MW each (iseek had 1 MW in the second largest), is about 8 MW total, divided by 1.43. The building receives 20 MW of power (iTnews), which would imply about 14 MW IT if fully fitted.",
+   "mw": 14.0,
+   "mw_note": "ESTIMATE of design capacity. The building receives 20 MW of power (iTnews, 2012), divided by 1.43, the register's median total-to-IT ratio. Fitted capacity in 2012-2013 was nearer 6 MW IT: ASX hall up to 4 MW of power plus four halls at about 1 MW each. Design figure used by owner decision 2026-12-23.",
    "jobs_mw": null,
    "mw_basis": "estimate",
    "mw_est": {
-    "low": 5.0,
+    "low": 6.0,
     "high": 14.0,
-    "method": "fitted halls, total power / 1.43"
+    "method": "total power / 1.43"
    },
    "mw_grid": null,
    "mw_grid_note": "",
@@ -24047,8 +24047,8 @@
    "lon": 144.91544,
    "geo_note": "geocoded: ArcGIS World Geocoder, score 100 (2026-12-23)",
    "market": "Melbourne",
-   "mw": 5.4,
-   "mw_note": "ESTIMATE, not a published figure. 1,500 cabinets at the 4 kVA minimum, x 0.9 power factor: the method used for ME2. Average density of 3.5 kVA gives 4.7; five 2.25 MVA generators less one spare, / 1.43 and x 0.9, gives about 5.7.",
+   "mw": 5.0,
+   "mw_note": "ESTIMATE, not a published figure; set at 5 MW by owner decision 2026-12-23. 1,500 cabinets at the 4 kVA minimum x 0.9 gives 5.4; at the 3.5 kVA average density, 4.7; from generators, about 5.7.",
    "jobs_mw": null,
    "mw_basis": "estimate",
    "mw_est": {

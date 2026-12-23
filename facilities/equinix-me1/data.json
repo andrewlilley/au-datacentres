@@ -38,9 +38,9 @@
   "note": ""
  },
  "mw_it": {
-  "value": 5.4,
+  "value": 5,
   "source": null,
-  "note": "ESTIMATE, not a published figure. 1,500 cabinets at the 4 kVA minimum, x 0.9 power factor: the method used for ME2. Average density of 3.5 kVA gives 4.7; five 2.25 MVA generators less one spare, / 1.43 and x 0.9, gives about 5.7.",
+  "note": "ESTIMATE, not a published figure; set at 5 MW by owner decision 2026-12-23. 1,500 cabinets at the 4 kVA minimum x 0.9 gives 5.4; at the 3.5 kVA average density, 4.7; from generators, about 5.7.",
   "basis": "estimate",
   "low": 4.7,
   "high": 5.7,

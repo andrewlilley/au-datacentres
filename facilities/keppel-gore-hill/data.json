@@ -38,13 +38,13 @@
   "note": ""
  },
  "mw_it": {
-  "value": 6,
+  "value": 14,
   "source": null,
-  "note": "ESTIMATE of fitted capacity. ASX hall up to 4 MW of power, plus four halls at about 1 MW each (iseek had 1 MW in the second largest), is about 8 MW total, divided by 1.43. The building receives 20 MW of power (iTnews), which would imply about 14 MW IT if fully fitted.",
+  "note": "ESTIMATE of design capacity. The building receives 20 MW of power (iTnews, 2012), divided by 1.43, the register's median total-to-IT ratio. Fitted capacity in 2012-2013 was nearer 6 MW IT: ASX hall up to 4 MW of power plus four halls at about 1 MW each. Design figure used by owner decision 2026-12-23.",
   "basis": "estimate",
-  "low": 5,
+  "low": 6,
   "high": 14,
-  "method": "fitted halls, total power / 1.43"
+  "method": "total power / 1.43"
  },
  "mw_grid": {
   "value": null,
