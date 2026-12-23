@@ -41,7 +41,7 @@
     "value": 14,
     "source": 12,
     "basis": "derived",
-    "note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported"
+    "note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported. All 14MW treated as under construction (owner decision 2026-12-23)"
   },
   "mw_grid": {
     "value": null,
@@ -110,7 +110,5 @@
     "note": "not stated; 4MW in progress at 30 Jun 2026"
   },
   "last_checked": "2026-12-23",
-  "open_questions": [
-    "10 of the 14MW has no works reported"
-  ]
+  "open_questions": []
 }

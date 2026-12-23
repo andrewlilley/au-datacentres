@@ -241,3 +241,5 @@ pulse-tw-dc1,status-review,split: 2.5 MW completed; remainder to pulse-tw-dc1-ex
 pulse-tw-dc1-expansion,status-review,new row 5 MW announced,,2026-12-23
 nextdc-d1,status-review,status->under_construction (owner decision),,2026-12-23
 cdc-hume-hu6,status-review,status->operational,,2026-12-23
+cdc-brooklyn-bk1,status-review,mw_it -> 34,,2026-12-23
+cdc-brooklyn-bk2,status-review,mw_it -> 121,,2026-12-23

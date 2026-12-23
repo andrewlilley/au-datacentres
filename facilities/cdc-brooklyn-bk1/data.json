@@ -38,10 +38,10 @@
     "note": ""
   },
   "mw_it": {
-    "value": 155,
-    "source": 1,
-    "note": "RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building",
-    "basis": "headline"
+    "value": 34,
+    "source": 11,
+    "basis": "headline",
+    "note": "Infratil investor day 1 Sep 2025 names 'BK1 (34MW)', equal to the whole Melbourne operating figure while only BK1 was running. Oct 2022 deck planned 30MW. Built basis: includes redundancy and power losses. On CDC's leasable (ICT) basis BK1 + BK2 = 130MW (30 Sep 2026, rounded to 10MW), split not published. Replaces 155: RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building"
   },
   "mw_grid": {
     "value": null,
@@ -111,10 +111,9 @@
     "precision": "month",
     "note": "Green Civil completion July 2024; Baxtel year built 2024 (src 2); CDC: BK1 operational since 2024 (src 4)"
   },
-  "last_checked": "2026-09-27",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "planning permit P652/2021 decision date not found",
-    "builder Total Construction inferred from subcontractor page only",
-    "mw_it 155 may be campus-stage not building (datacenterHawk 150MW for BK1/2 at full build)"
+    "builder Total Construction inferred from subcontractor page only"
   ]
 }

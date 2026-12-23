@@ -38,10 +38,10 @@
     "note": "Classic Architectural Group names client CDC Data Centres"
   },
   "mw_it": {
-    "value": 200,
-    "source": 7,
-    "note": "RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build",
-    "basis": "headline"
+    "value": 121,
+    "source": 12,
+    "basis": "derived",
+    "note": "155MW under construction in Melbourne in Mar 2024 when BK1 and BK2 were the only builds, minus BK1 34MW. Same 121MW reported as Melbourne development after BK1 opened (DCD May 2026, dated figures). Built basis: includes redundancy and power losses. On CDC's leasable (ICT) basis BK1 + BK2 = 130MW (30 Sep 2026, rounded to 10MW), split not published. Replaces 200: RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build"
   },
   "mw_grid": {
     "value": null,
@@ -111,10 +111,9 @@
     "precision": "month",
     "note": "campus (BK1 + BK2) officially opened Feb 2026 per CDC; Speedpanel gave expected completion 2025 and Interspan 'late 2025'"
   },
-  "last_checked": "2026-09-27",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "P569/2023 decision date not found; confirm it is the BK2 permit",
-    "per-building MW uncertain (200 RenewMap vs ~155 DCD, unverified)",
     "construction start not found"
   ]
 }

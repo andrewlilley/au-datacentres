@@ -10152,8 +10152,8 @@
    "lat": -37.81667,
    "lon": 144.84641,
    "geo_note": "geocoded: OSM address point 598B Geelong Road, Brooklyn (no OSM point for 594); approximate campus location. PeeringDB gives -37.818303, 144.842294 for BK1 (~400 m WSW) - not adopted, precision unclear",
-   "mw": 155.0,
-   "mw_note": "RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building",
+   "mw": 34.0,
+   "mw_note": "Infratil investor day 1 Sep 2025 names 'BK1 (34MW)', equal to the whole Melbourne operating figure while only BK1 was running. Oct 2022 deck planned 30MW. Built basis: includes redundancy and power losses. On CDC's leasable (ICT) basis BK1 + BK2 = 130MW (30 Sep 2026, rounded to 10MW), split not published. Replaces 155: RenewMap 'CDC Brooklyn Campus One' 155MW (operating); datacenterHawk says BK1/2 master-planned for 150,000 kW critical load at full build (src 5); CDC says Brooklyn campus >350MW at completion (src 4). 155 may be a campus-stage figure rather than a single building",
    "mw_basis": "headline",
    "mw_est": null,
    "mw_grid": null,
@@ -10191,10 +10191,9 @@
    "paused": "",
    "questions": [
     "planning permit P652/2021 decision date not found",
-    "builder Total Construction inferred from subcontractor page only",
-    "mw_it 155 may be campus-stage not building (datacenterHawk 150MW for BK1/2 at full build)"
+    "builder Total Construction inferred from subcontractor page only"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -10245,6 +10244,11 @@
      "n": 10,
      "url": "https://cdc.com/resources/news/cdc-opens-its-first-melbourne-data-centre-campus-expanding-australia-s-sovereign-digital-infrastructure/",
      "desc": "CDC — CDC opens its first Melbourne data centre campus (Feb 2026) — accessed 2026-09-27 — supports: two buildings on campus, 'thousands' of jobs (no figure)"
+    },
+    {
+     "n": 11,
+     "url": "https://infratil.com/for-investors/presentations-investor-days/2024-march-investor-day/cdc-update/",
+     "desc": "Infratil / CDC disclosures, accessed 2026-12-23: investor day Mar 2024 ( - Melbourne 155MW under construction, BK1 and BK2); investor day 1 Sep 2025 (https://infratil.com/investors/presentations-investor-days/2025-september-investor-day/cdc-update/ - BK1 34MW, only Melbourne site operating); valuations 30 Jun and 30 Sep 2026 (https://infratil.com/news/cdc-independent-valuation-30-june-2026/cdc-independent-valuation-30-june-2026/ ; https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf - VIC operating 130MW leasable; built vs leasable definitions). Also DCD, Brooklyn opening (campus 155MW) and May 2026 (121MW Melbourne in development)."
     }
    ]
   },
@@ -10260,10 +10264,14 @@
    "lat": -37.81667,
    "lon": 144.84641,
    "geo_note": "geocoded: OSM address point 598B Geelong Road, Brooklyn (sources give 594 or 598; no OSM point for 594); approximate campus location",
-   "mw": 200.0,
-   "mw_note": "RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build",
-   "mw_basis": "headline",
-   "mw_est": null,
+   "mw": 121.0,
+   "mw_note": "155MW under construction in Melbourne in Mar 2024 when BK1 and BK2 were the only builds, minus BK1 34MW. Same 121MW reported as Melbourne development after BK1 opened (DCD May 2026, dated figures). Built basis: includes redundancy and power losses. On CDC's leasable (ICT) basis BK1 + BK2 = 130MW (30 Sep 2026, rounded to 10MW), split not published. Replaces 200: RenewMap 'CDC Brooklyn Campus Two' 200MW (operating), verified; DCD reportedly says Feb 2026 opening added ~155MW (page blocked, unverified); datacenterHawk gives 150MW for BK1/2 at full build",
+   "mw_basis": "derived",
+   "mw_est": {
+    "low": null,
+    "high": null,
+    "method": "derived"
+   },
    "mw_grid": null,
    "mw_grid_note": "",
    "cost": null,
@@ -10299,10 +10307,9 @@
    "paused": "",
    "questions": [
     "P569/2023 decision date not found; confirm it is the BK2 permit",
-    "per-building MW uncertain (200 RenewMap vs ~155 DCD, unverified)",
     "construction start not found"
    ],
-   "checked": "2026-09-27",
+   "checked": "2026-12-23",
    "sources": [
     {
      "n": 1,
@@ -10358,6 +10365,11 @@
      "n": 11,
      "url": "https://www.datacenterdynamics.com/en/news/australias-cdc-opens-data-center-campus-in-melbourne/",
      "desc": "DCD — Australia's CDC opens data center campus in Melbourne — accessed 2026-09-27 — page blocked (HTTP 403); search snippet: ~155MW added Feb 2026 (unverified)"
+    },
+    {
+     "n": 12,
+     "url": "https://infratil.com/for-investors/presentations-investor-days/2024-march-investor-day/cdc-update/",
+     "desc": "Infratil / CDC disclosures, accessed 2026-12-23: investor day Mar 2024 ( - Melbourne 155MW under construction, BK1 and BK2); investor day 1 Sep 2025 (https://infratil.com/investors/presentations-investor-days/2025-september-investor-day/cdc-update/ - BK1 34MW, only Melbourne site operating); valuations 30 Jun and 30 Sep 2026 (https://infratil.com/news/cdc-independent-valuation-30-june-2026/cdc-independent-valuation-30-june-2026/ ; https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf - VIC operating 130MW leasable; built vs leasable definitions). Also DCD, Brooklyn opening (campus 155MW) and May 2026 (121MW Melbourne in development)."
     }
    ]
   },
@@ -13899,7 +13911,7 @@
    "lon": 115.86819,
    "geo_note": "Geocoded 2026-09-27 from '11 Newcastle Street, Perth WA 6000' with the ArcGIS World Geocoder (PointAddress, score 100).",
    "mw": 14.0,
-   "mw_note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported",
+   "mw_note": "20MW planned minus 6MW built. Only 4MW was in progress at 30 Jun 2026; the other 10MW is unfitted space with no works reported. All 14MW treated as under construction (owner decision 2026-12-23)",
    "mw_basis": "derived",
    "mw_est": {
     "low": null,
@@ -13939,9 +13951,7 @@
    "confidence": "high",
    "review": "",
    "paused": "",
-   "questions": [
-    "10 of the 14MW has no works reported"
-   ],
+   "questions": [],
    "checked": "2026-12-23",
    "sources": [
     {
