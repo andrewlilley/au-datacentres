@@ -101,9 +101,9 @@
   "jobs_operational_other": [],
   "construction_start": {
     "value": null,
-    "source": null,
+    "source": 7,
     "precision": null,
-    "note": "no evidence of a start found at 2026-12-23. CDC's Melbourne page says 'the remaining Brooklyn Campus facilities' are under construction, but that text counts only BK1 as operational, so it predates BK2's opening (late 2025) and BK3's permit"
+    "note": "not started: CDC's site map (source 7) shows BK3 as future development, not under construction. no evidence of a start found at 2026-12-23. CDC's Melbourne page says 'the remaining Brooklyn Campus facilities' are under construction, but that text counts only BK1 as operational, so it predates BK2's opening (late 2025) and BK3's permit"
   },
   "construction_end": {
     "value": null,
@@ -113,7 +113,6 @@
   },
   "last_checked": "2026-12-23",
   "open_questions": [
-    "status: check for a construction start; Infratil's Nov 2026 list of sites under construction omits Brooklyn",
     "MW is a campus remainder, not a published BK3 figure"
   ]
 }

@@ -8,3 +8,7 @@ All accessed 2026-12-23.
 4. CDC - Melbourne locations page (undated) - https://cdc.com/locations/melbourne/ - supports: over 350MW at completion; 'remaining' Brooklyn facilities under construction (outdated wording, see data.json).
 5. Infratil FY27 interim results presentation (Nov 2026) - https://infratil.com/news-and-insights/interim-results-for-the-period-ended-30-september-2026/2-infratil-fy27-interim-results-presentation/ - supports: sites under construction are Laverton, Marsden Park and Maddington; Brooklyn not listed.
 6. Certified Strategic - Melbourne map, 1 Dec 2026 - https://certifiedstrategic.com/maps/melbourne - supports: BK3 listed as planned.
+
+## Update 2026-12-23 (investor update check)
+
+7. CDC - Infratil Investor Update, 16 Sep 2026 (32 pp, read in full incl. site map p6; PDF supplied by register owner) - https://infratil.com/for-investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/ - accessed 2026-12-23 - supports: site map shows BK3 as 'Future development - Land secured' (BK1 and BK2 operational); capacity as at 30 Jun 2026.

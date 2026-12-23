@@ -2,7 +2,7 @@
   "id": "cdc-beard-be2",
   "name": "CDC Beard 2 (BE2)",
   "operator": "CDC Data Centres",
-  "status": "lodged",
+  "status": "approved",
   "location": {
     "address": {
       "value": "23 Tantalum Street, Beard ACT 2620 (Block 25 Section 11)",
@@ -70,14 +70,16 @@
       "note": ""
     },
     "lodged": {
-      "value": null,
-      "source": null,
+      "value": "2026-08-20",
+      "source": 5,
+      "precision": "day",
       "note": ""
     },
     "determined": {
-      "value": null,
-      "source": null,
-      "note": "DA 202645149 decision not found as of 2026-11-18 (ACT DA finder 403); the conditional ESO is not the DA decision"
+      "value": "2026-09-29",
+      "source": 5,
+      "precision": "day",
+      "note": "ACT register: 'Approval Conditional'"
     },
     "url": null
   },
@@ -103,7 +105,7 @@
     "source": null,
     "note": ""
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "DA 202645149 decision not found (ESO issued conditionally ~Sep 2026); check ACT DA finder"
   ]

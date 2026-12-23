@@ -104,6 +104,8 @@ def main():
             "geo_note": vn(loc.get("lat")),
             "mw": num(v(d.get("mw_it"))) if d else num(row["mw_it"]),
             "mw_note": vn(d.get("mw_it")),
+            # size the published workforce was planned for, where mw has since been revised
+            "jobs_mw": num(d["mw_it"].get("jobs_model_mw")) if isinstance(d.get("mw_it"), dict) else None,
             "mw_basis": row.get("mw_basis") or None,
             "mw_est": est_range(d.get("mw_it"), row),
             "mw_grid": num(v(d.get("mw_grid"))),
@@ -156,7 +158,7 @@ def main():
     # Construction-jobs model: log-log fit of published peak on-site workforce
     # against design MW (jobs = a * MW^b), used for projects with no peak figure.
     import math
-    pts = [(r["mw"], r["jobs_c"]["value"]) for r in recs
+    pts = [(r["jobs_mw"] or r["mw"], r["jobs_c"]["value"]) for r in recs
            if r.get("mw") and r.get("jobs_c") and r["jobs_c"].get("basis") == "peak" and r["jobs_c"].get("value")]
     jobs_fit = None
     if len(pts) >= 5:

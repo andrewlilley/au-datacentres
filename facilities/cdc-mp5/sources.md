@@ -47,3 +47,7 @@ All accessed 2026-09-27. Original pass (sources 1-20) was built from web-search 
 
 38. Infratil - CDC Independent Valuation 30 Sep 2026 - https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf - accessed 2026-12-23 - supports: 560MW leasable under construction in NSW.
 39. CDC - Marsden Park project update Oct 2026 - https://cdc.com/media/rech42qj/cdc-marsden-park-project-update-oct-2026.pdf - accessed 2026-12-23 - supports: plan to go from 504MW to 743.5MW, determination expected mid-2027.
+
+## Update 2026-12-23 (investor update check)
+
+40. CDC - Infratil Investor Update, 16 Sep 2026 (32 pp, read in full incl. site map p6; PDF supplied by register owner) - https://infratil.com/for-investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/ - accessed 2026-12-23 - supports: MP1 operational; MP2-MP5 under construction; MP6 future development; NSW 560MW leasable under construction.
