@@ -245,3 +245,8 @@ cdc-brooklyn-bk1,status-review,mw_it -> 34,,2026-12-23
 cdc-brooklyn-bk2,status-review,mw_it -> 121,,2026-12-23
 cdc-laverton-lv2,status-review,mw_it 300->80; covers LA2 and LA3,,2026-12-23
 cdc-brooklyn-bk3,status-review,"new row, approved, 195MW derived",,2026-12-23
+cdc-mp1,status-review,mw_it -> 112 (560MW campus split; owner decision),,2026-12-23
+cdc-mp2,status-review,mw_it -> 112 (560MW campus split; owner decision),,2026-12-23
+cdc-mp3,status-review,mw_it -> 112 (560MW campus split; owner decision),,2026-12-23
+cdc-mp4,status-review,mw_it -> 112 (560MW campus split; owner decision),,2026-12-23
+cdc-mp5,status-review,mw_it -> 112 (560MW campus split; owner decision),,2026-12-23

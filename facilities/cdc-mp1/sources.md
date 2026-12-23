@@ -42,3 +42,8 @@ All accessed 2026-09-27. Original pass (sources 1-20) was built from web-search 
 
 36. https://announcements.asx.com.au/asxpdf/20260706/pdf/071dd5v8tlnbsq.pdf - accessed 2026-11-18 - Infratil 'Independent valuation update' for CDC at 30 Jun 2026 (ASX, 6 Jul 2026; PDF read directly): 'Operating capacity increased by 90MW of leasable capacity as data centres became operational at the Eastern Creek (NSW) and Hume (ACT) campuses'; 'Leasable capacity under construction doubled to 810MW, as development commenced at data centres across CDC's Marsden Park (NSW) and Laverton (VIC) campuses'; regional table (rounded to 10MW): NSW operating 220MW (Jun-26) vs 150MW (Mar-26); NSW under construction 560MW (Jun-26) vs 220MW (Mar-26). No building names.
 37. https://ng.investing.com/news/stock-market-news/infratil-hy27-slides-data-center-boom-drives-28-ebitdaf-growth-93CH-2814346 - accessed 2026-11-18 - Investing.com summary of Infratil HY27 results slides (period to 30 Sep 2026, released 17/18 Nov 2026): CDC 350MW deployed (article also says 550MW operating), 810MW under construction, 1.1GW contracted, full deployment of contracted pipeline by end FY29. No campus or building detail. (Infratil's own pages return 403.)
+
+## Update 2026-12-23
+
+38. Infratil - CDC Independent Valuation 30 Sep 2026 - https://announcements.asx.com.au/asxpdf/20261007/pdf/0750mtsg7qq7jv.pdf - accessed 2026-12-23 - supports: 560MW leasable under construction in NSW.
+39. CDC - Marsden Park project update Oct 2026 - https://cdc.com/media/rech42qj/cdc-marsden-park-project-update-oct-2026.pdf - accessed 2026-12-23 - supports: plan to go from 504MW to 743.5MW, determination expected mid-2027.

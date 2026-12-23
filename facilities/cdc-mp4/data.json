@@ -37,10 +37,11 @@
     "note": "Applicant CDC Data Centres Pty Ltd (ABN 59125710394) per SSD application form; Patch Planners acted as planning consultant for the EIS/RTS (Mecone lodged the SEARs request)."
   },
   "mw_it": {
-    "value": 84,
-    "source": 2,
-    "note": "EIS Figure 16 GFA table lists 'Development 4 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 4' = MP4 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise.",
-    "basis": "headline"
+    "value": 112,
+    "source": 38,
+    "basis": "derived",
+    "method": "campus figure split",
+    "note": "560MW split evenly over the five Marsden Park rows under construction (owner decision 2026-12-23). 560MW is CDC's leasable capacity under construction in NSW at 30 Sep 2026; Marsden Park is its only active NSW site. Not a per-building figure. Consent is 504MW for the campus; about 145MW of the 560 appears to rely on CDC's plan for 743.5MW, not yet approved (decision expected mid-2027). Consent-based figure 84MW: EIS Figure 16 GFA table lists 'Development 4 (84MW)' and floor plans are for a 'Typical 84MW Data Centre'; Built's CEMP (source 28) also says each four-storey building has 'a capacity of 84-megawatts'. Assumes EIS 'Development 4' = MP4 (all Developments 2-6 are 84 MW, so value is unaffected). CDC Mar 2026 investor day (source 16, snippet) says campus now 700MW+ after densification, so per-building IT may rise."
   },
   "mw_grid": {
     "value": 120,
@@ -145,7 +146,7 @@
     "precision": null,
     "note": "Not found. Staging: EIS s3.2.3: Stage 2 - MP1.S2 & MP4 (complete 1.5 yrs post approval); AR Table 2 Stage 1 (substation, MP1 and MP4) - 18 months (whole campus over ~5 years). CDC May 2026: 555MW contracted capacity across its campuses under development to become operational over FY28 and FY29 (not building-specific)."
   },
-  "last_checked": "2026-11-18",
+  "last_checked": "2026-12-23",
   "open_questions": [
     "Actual start of piling/SSD works (planned 1 Aug 2026) not confirmed; status left as 'approved' pending evidence (Infratil Apr 2026 says >200 MW commenced at Marsden Park but names no buildings)",
     "Staging plan SYD-MP-SK-14 rev F (source 33) carries hidden 'Now referenced as MP2 / MP3 / MP4 / MPA Zone H' annotations, suggesting buildings may have been renumbered; mapping of current CDC building names to consent names not confirmed",
